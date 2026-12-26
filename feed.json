@@ -1,6 +1,24 @@
 {
   "walls": [
     {
+      "name": "Anime Pirate Queen",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/anime-pirate-queen.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/anime-pirate-queen-thumb.jpg.b64",
+      "date": "2026-12-26",
+      "category": "Anime",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Emerald Hypercar",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/emerald-hypercar.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/emerald-hypercar-thumb.jpg.b64",
+      "date": "2026-12-26",
+      "category": "Supercars",
+      "width": 1056,
+      "height": 2288
+    },
+    {
       "name": "AMOLED Neon Koi",
       "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/amoled-neon-koi.png.b64",
       "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/amoled-neon-koi-thumb.jpg.b64",
