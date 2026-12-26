@@ -1,6 +1,456 @@
 {
   "walls": [
     {
+      "name": "Ruby Rose AMOLED",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/ruby-rose-amoled.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/ruby-rose-amoled-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "AMOLED Dark",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Emerald Peacock AMOLED",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/emerald-peacock-amoled.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/emerald-peacock-amoled-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "AMOLED Dark",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Red Umbrella Minimal",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/red-umbrella-minimal.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/red-umbrella-minimal-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Minimal",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Black Bicycle Minimal",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/black-bicycle-minimal.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/black-bicycle-minimal-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Minimal",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Pastel Rainbow Arch",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pastel-rainbow-arch.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pastel-rainbow-arch-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Pastel",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Pastel Ice Cream",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pastel-ice-cream.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pastel-ice-cream-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Pastel",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Pixel Sunset City",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pixel-sunset-city.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pixel-sunset-city-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Pixel Art",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Pixel Forest Cabin",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pixel-forest-cabin.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pixel-forest-cabin-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Pixel Art",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Abstract Color Blocks",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/abstract-color-blocks.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/abstract-color-blocks-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Abstract",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Abstract Ink Swirl",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/abstract-ink-swirl.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/abstract-ink-swirl-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Abstract",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Purple Gradient Waves",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/purple-gradient-waves.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/purple-gradient-waves-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Gradients",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Sunset Gradient Blend",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/sunset-gradient-blend.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/sunset-gradient-blend-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Gradients",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Blue Fluid Marble",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/blue-fluid-marble.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/blue-fluid-marble-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Fluid",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Pink Fluid Smoke",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pink-fluid-smoke.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pink-fluid-smoke-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Fluid",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Japanese Wave Pattern",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/japanese-wave-pattern.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/japanese-wave-pattern-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Patterns",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Botanical Leaf Pattern",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/botanical-leaf-pattern.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/botanical-leaf-pattern-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Patterns",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "3D Glass Heart",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/3d-glass-heart.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/3d-glass-heart-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "3D",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "3D Balloon Dog",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/3d-balloon-dog.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/3d-balloon-dog-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "3D",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Anime Dragon Boy",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/anime-dragon-boy.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/anime-dragon-boy-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Anime",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Anime Cat Cafe Girl",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/anime-cat-cafe-girl.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/anime-cat-cafe-girl-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Anime",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Red Panda Portrait",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/red-panda-portrait.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/red-panda-portrait-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Animals",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "White Owl Portrait",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/white-owl-portrait.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/white-owl-portrait-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Animals",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Pink Peony Bloom",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pink-peony-bloom.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/pink-peony-bloom-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Flowers",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Purple Lavender Bloom",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/purple-lavender-bloom.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/purple-lavender-bloom-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Flowers",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Emerald Pine Valley",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/emerald-pine-valley.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/emerald-pine-valley-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Nature",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Golden Wheat Field",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/golden-wheat-field.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/golden-wheat-field-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Nature",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Misty Dark Forest",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/misty-dark-forest.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/misty-dark-forest-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Dark Nature",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Dark Emerald Jungle",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/dark-emerald-jungle.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/dark-emerald-jungle-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Dark Nature",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Turquoise Wave Curl",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/turquoise-wave-curl.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/turquoise-wave-curl-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Ocean",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Deep Sea Turtle",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/deep-sea-turtle.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/deep-sea-turtle-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Ocean",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Nebula Cloud Colors",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/nebula-cloud-colors.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/nebula-cloud-colors-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Space",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Moon Surface Earthrise",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/moon-surface-earthrise.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/moon-surface-earthrise-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Space",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Red Sports Car Front",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/red-sports-car-front.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/red-sports-car-front-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Vehicles",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Orange Muscle Car",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/orange-muscle-car.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/orange-muscle-car-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Vehicles",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Circuit Board Macro",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/circuit-board-macro.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/circuit-board-macro-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Tech",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Robot Hand Touch",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/robot-hand-touch.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/robot-hand-touch-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Tech",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Space Shooter Game",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/space-shooter-game.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/space-shooter-game-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Gaming",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Fantasy Castle Game",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/fantasy-castle-game.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/fantasy-castle-game-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Gaming",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Neon Palm Sunset",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/neon-palm-sunset.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/neon-palm-sunset-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Neon",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Neon Wolf Outline",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/neon-wolf-outline.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/neon-wolf-outline-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Neon",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Modern Glass Towers",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/modern-glass-towers.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/modern-glass-towers-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "City & Architecture",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Old Town Alley",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/old-town-alley.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/old-town-alley-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "City & Architecture",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Retro Cassette Player",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/retro-cassette-player.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/retro-cassette-player-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Retro Vintage",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Vintage Film Camera",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/vintage-film-camera.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/vintage-film-camera-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Retro Vintage",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Watercolor Mountain Lake",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/watercolor-mountain-lake.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/watercolor-mountain-lake-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Watercolor Art",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Watercolor Fox Portrait",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/watercolor-fox-portrait.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/watercolor-fox-portrait-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Watercolor Art",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Coffee Cup Art",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/coffee-cup-art.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/coffee-cup-art-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Food & Coffee",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Strawberry Cake Slice",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/strawberry-cake-slice.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/strawberry-cake-slice-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Food & Coffee",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Snow Peak Sunrise",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/snow-peak-sunrise.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/snow-peak-sunrise-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Mountains",
+      "width": 1056,
+      "height": 2288
+    },
+    {
+      "name": "Alpine Lake Reflection",
+      "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/alpine-lake-reflection.webp.b64",
+      "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/alpine-lake-reflection-thumb.jpg.b64",
+      "date": "2026-12-27",
+      "category": "Mountains",
+      "width": 1056,
+      "height": 2288
+    },
+    {
       "name": "Origami Crane",
       "url": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/origami-crane.png.b64",
       "thumb": "https://raw.githubusercontent.com/harshhc12301-cmd/canvawalls-feed/main/walls/origami-crane-thumb.jpg.b64",
