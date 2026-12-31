@@ -5216,6 +5216,334 @@
   },
   {
    "category": {
+    "en": "Imp News — Industry",
+    "hg": "Imp News — Industry",
+    "hi": "ख़ास ख़बर — उद्योग"
+   },
+   "date": "2026-12-31",
+   "id": "gwalior-telecom-manufacturing-zone",
+   "intro": {
+    "en": "A plug-and-play telecom manufacturing cluster at Gwalior, Madhya Pradesh, officially described as Asia's first Telecom Manufacturing Zone. Bhoomipujan was performed on 24 December 2026; investment and job figures are proposals/commitments, not money already spent.",
+    "hg": "Gwalior, Madhya Pradesh me plug-and-play telecom manufacturing cluster, jise sarkari roop se Asia ka pehla Telecom Manufacturing Zone kaha gaya hai. Bhoomipujan 24 December 2026 ko hua; nivesh aur naukri ke aankde prastav/pratibaddhata hain, kharch ho chuka paisa nahi.",
+    "hi": "ग्वालियर, मध्य प्रदेश में प्लग-एंड-प्ले दूरसंचार विनिर्माण समूह, जिसे सरकारी रूप से एशिया का पहला दूरसंचार विनिर्माण क्षेत्र कहा गया है। भूमिपूजन 24 दिसंबर 2026 को हुआ; निवेश और नौकरी के आँकड़े प्रस्ताव/प्रतिबद्धता हैं, खर्च हो चुका पैसा नहीं।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ ₹493 crore — central assistance for Phase-I infrastructure, 100% funding support for that phase.",
+      "✗ 170 is the land area in acres given free by Madhya Pradesh, not crore rupees.",
+      "✗ About ₹5,000 crore is the investment proposals from 29 companies (December 2026), not government assistance.",
+      "✗ ₹5,500 crore was the earlier investor-commitment figure from the New Delhi and Mumbai meets.",
+      "★ Extra: the SPV equity split is Madhya Pradesh 51% and DoT 49%."
+     ],
+     "hg": [
+      "✓ ₹493 crore — Phase-I buniyadi dhanche ke liye kendriya sahayata, us charan ke liye 100% funding support.",
+      "✗ 170 Madhya Pradesh dwara muft di gayi zameen ka kshetra acre me hai, crore rupaye nahi.",
+      "✗ Lagbhag ₹5,000 crore 29 companyon ke nivesh prastav hain (December 2026), sarkari sahayata nahi.",
+      "✗ ₹5,500 crore New Delhi aur Mumbai meet se aaya pehla pratibaddhata aankda tha.",
+      "★ Extra: SPV hissedari Madhya Pradesh 51% aur DoT 49% hai."
+     ],
+     "hi": [
+      "✓ ₹493 करोड़ — चरण-I बुनियादी ढाँचे के लिए केंद्रीय सहायता, उस चरण के लिए 100% वित्तपोषण समर्थन।",
+      "✗ 170 मध्य प्रदेश द्वारा मुफ़्त दी गई ज़मीन का क्षेत्र एकड़ में है, करोड़ रुपये नहीं।",
+      "✗ लगभग ₹5,000 करोड़ 29 कंपनियों के निवेश प्रस्ताव हैं (दिसंबर 2026), सरकारी सहायता नहीं।",
+      "✗ ₹5,500 करोड़ नई दिल्ली और मुंबई बैठकों से आया पहला प्रतिबद्धता आँकड़ा था।",
+      "★ अतिरिक्त: SPV हिस्सेदारी मध्य प्रदेश 51% और DoT 49% है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹493 crore",
+      "hg": "₹493 crore",
+      "hi": "₹493 करोड़"
+     },
+     {
+      "en": "₹170 crore",
+      "hg": "₹170 crore",
+      "hi": "₹170 करोड़"
+     },
+     {
+      "en": "₹5,000 crore",
+      "hg": "₹5,000 crore",
+      "hi": "₹5,000 करोड़"
+     },
+     {
+      "en": "₹5,500 crore",
+      "hg": "₹5,500 crore",
+      "hi": "₹5,500 करोड़"
+     }
+    ],
+    "question": {
+     "en": "For Phase-I infrastructure of the Gwalior Telecom Manufacturing Zone, the Government of India is providing financial assistance of:",
+     "hg": "Gwalior Telecom Manufacturing Zone ke Phase-I buniyadi dhanche ke liye Bharat Sarkar kitni vittiya sahayata de rahi hai?",
+     "hi": "ग्वालियर दूरसंचार विनिर्माण क्षेत्र के चरण-I बुनियादी ढाँचे के लिए भारत सरकार कितनी वित्तीय सहायता दे रही है?"
+    }
+   },
+   "order": 7,
+   "sections": [
+    {
+     "label": {
+      "en": "At a glance",
+      "hg": "Ek nazar me",
+      "hi": "एक नज़र में"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "What is TMZ?",
+        "hg": "TMZ kya hai?",
+        "hi": "TMZ क्या है?"
+       },
+       "value": {
+        "en": "An integrated industrial ecosystem bringing telecom manufacturing, R&D, testing, innovation and advanced technology together in one zone.",
+        "hg": "Ek integrated industrial ecosystem jisme telecom manufacturing, R&D, testing, innovation aur advanced technology ek hi zone me hain.",
+        "hi": "एक एकीकृत औद्योगिक तंत्र जिसमें दूरसंचार विनिर्माण, अनुसंधान-विकास, परीक्षण, नवाचार और उन्नत प्रौद्योगिकी एक ही क्षेत्र में हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Asia's first claim",
+        "hg": "Asia ka pehla wala daava",
+        "hi": "एशिया का पहला वाला दावा"
+       },
+       "value": {
+        "en": "The Government of India officially calls it Asia's first Telecom Manufacturing Zone, and also India's first dedicated TMZ. In the exam, remember it as the official description.",
+        "hg": "Bharat Sarkar ise aadhikarik roop se Asia ka pehla Telecom Manufacturing Zone kehti hai, aur Bharat ka pehla samarpit TMZ bhi. Exam me ise sarkari varnan ke roop me yaad rakho.",
+        "hi": "भारत सरकार इसे आधिकारिक रूप से एशिया का पहला दूरसंचार विनिर्माण क्षेत्र कहती है, और भारत का पहला समर्पित TMZ भी। परीक्षा में इसे सरकारी वर्णन के रूप में याद रखो।"
+       }
+      },
+      {
+       "name": {
+        "en": "Location",
+        "hg": "Sthan",
+        "hi": "स्थान"
+       },
+       "value": {
+        "en": "Shrimant Madhavrao Scindia Counter Magnet City (SADA area), Gwalior, Madhya Pradesh.",
+        "hg": "Shrimant Madhavrao Scindia Counter Magnet City (SADA kshetra), Gwalior, Madhya Pradesh.",
+        "hi": "श्रीमंत माधवराव सिंधिया काउंटर मैग्नेट सिटी (SADA क्षेत्र), ग्वालियर, मध्य प्रदेश।"
+       }
+      },
+      {
+       "name": {
+        "en": "Partners and SPV",
+        "hg": "Sajhedar aur SPV",
+        "hi": "साझेदार और SPV"
+       },
+       "value": {
+        "en": "Department of Telecommunications (DoT) + Government of Madhya Pradesh. Implementation through a Special Purpose Vehicle: Madhya Pradesh 51% equity, DoT 49%.",
+        "hg": "Department of Telecommunications (DoT) + Madhya Pradesh Sarkar. Karyanvayan Special Purpose Vehicle se: Madhya Pradesh 51% hissedari, DoT 49%.",
+        "hi": "दूरसंचार विभाग (DoT) + मध्य प्रदेश सरकार। कार्यान्वयन विशेष प्रयोजन वाहन से: मध्य प्रदेश 51% हिस्सेदारी, DoT 49%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Plug-and-play model",
+        "hg": "Plug-and-play model",
+        "hi": "प्लग-एंड-प्ले मॉडल"
+       },
+       "value": {
+        "en": "Companies get developed infrastructure and common facilities ready, so units can be set up faster.",
+        "hg": "Companyon ko vikasit buniyadi dhancha aur sajha suvidhayein taiyaar milti hain, isliye unit jaldi lag sakti hai.",
+        "hi": "कंपनियों को विकसित बुनियादी ढाँचा और साझा सुविधाएँ तैयार मिलती हैं, इसलिए इकाई जल्दी लग सकती है।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Phase-I numbers",
+      "hg": "Phase-I ke aankde",
+      "hi": "चरण-I के आँकड़े"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Land",
+        "hg": "Zameen",
+        "hi": "ज़मीन"
+       },
+       "value": {
+        "en": "About 170 acres for Phase-I, made available free of cost by the Madhya Pradesh government.",
+        "hg": "Phase-I ke liye lagbhag 170 acre, Madhya Pradesh sarkar ne muft uplabdh karayi.",
+        "hi": "चरण-I के लिए लगभग 170 एकड़, मध्य प्रदेश सरकार ने मुफ़्त उपलब्ध कराई।"
+       }
+      },
+      {
+       "name": {
+        "en": "Central support",
+        "hg": "Kendra ki sahayata",
+        "hi": "केंद्र की सहायता"
+       },
+       "value": {
+        "en": "₹493 crore financial assistance from the Government of India for Phase-I infrastructure — 100% funding support for that phase.",
+        "hg": "Phase-I buniyadi dhanche ke liye Bharat Sarkar ki ₹493 crore vittiya sahayata — us charan ke liye 100% funding support.",
+        "hi": "चरण-I बुनियादी ढाँचे के लिए भारत सरकार की ₹493 करोड़ वित्तीय सहायता — उस चरण के लिए 100% वित्तपोषण समर्थन।"
+       }
+      },
+      {
+       "name": {
+        "en": "Companies and investment (December 2026)",
+        "hg": "Company aur nivesh (December 2026)",
+        "hi": "कंपनी और निवेश (दिसंबर 2026)"
+       },
+       "value": {
+        "en": "29 companies gave investment proposals of about ₹5,000 crore through three investor roundtables. These are proposals, not investment already made.",
+        "hg": "29 companyon ne teen investor roundtable se lagbhag ₹5,000 crore ke nivesh prastav diye. Ye prastav hain, ho chuka nivesh nahi.",
+        "hi": "29 कंपनियों ने तीन निवेशक गोलमेज़ बैठकों से लगभग ₹5,000 करोड़ के निवेश प्रस्ताव दिए। ये प्रस्ताव हैं, हो चुका निवेश नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Employment potential",
+        "hg": "Rozgaar ki sambhavna",
+        "hi": "रोज़गार की संभावना"
+       },
+       "value": {
+        "en": "About 17,000–19,000 employment opportunities expected in Phase-I (December 2026 official figure).",
+        "hg": "Phase-I me lagbhag 17,000–19,000 rozgaar avsaron ki ummeed (December 2026 ka sarkari aankda).",
+        "hi": "चरण-I में लगभग 17,000–19,000 रोज़गार अवसरों की उम्मीद (दिसंबर 2026 का सरकारी आँकड़ा)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Earlier commitment figure",
+        "hg": "Pehla pratibaddhata aankda",
+        "hi": "पहला प्रतिबद्धता आँकड़ा"
+       },
+       "value": {
+        "en": "Earlier investor meets in New Delhi and Mumbai had brought commitments of ₹5,500 crore with nearly 20,000 jobs — that is where the ₹5,500 crore / 20,000 figure comes from. Do not mix the two stages.",
+        "hg": "Pehle New Delhi aur Mumbai investor meet se ₹5,500 crore ki pratibaddhata aur lagbhag 20,000 naukriyon ki sambhavna aayi thi — ₹5,500 crore / 20,000 wala aankda wahin ka hai. Dono charan mat milao.",
+        "hi": "पहले नई दिल्ली और मुंबई निवेशक बैठकों से ₹5,500 करोड़ की प्रतिबद्धता और लगभग 20,000 नौकरियों की संभावना आई थी — ₹5,500 करोड़ / 20,000 वाला आँकड़ा वहीं का है। दोनों चरण मत मिलाओ।"
+       }
+      },
+      {
+       "name": {
+        "en": "Letters of Intent",
+        "hg": "Letters of Intent (LoI)",
+        "hi": "आशय पत्र (LoI)"
+       },
+       "value": {
+        "en": "LoI distribution ceremony for 25 companies was held in Bhopal in November 2026; Phase-II of the TMZ was also announced there.",
+        "hg": "25 companyon ke liye LoI vitran samaroh November 2026 me Bhopal me hua; wahin TMZ ke Phase-II ki ghoshna bhi hui.",
+        "hi": "25 कंपनियों के लिए आशय पत्र वितरण समारोह नवंबर 2026 में भोपाल में हुआ; वहीं TMZ के चरण-II की घोषणा भी हुई।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Timeline",
+      "hg": "Ghatna-kram",
+      "hi": "घटना-क्रम"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "30 July 2026 — MoU",
+        "hg": "30 July 2026 — MoU",
+        "hi": "30 जुलाई 2026 — समझौता ज्ञापन"
+       },
+       "value": {
+        "en": "MoU signed between DoT, Government of India and the Government of Madhya Pradesh to set up the TMZ in Gwalior.",
+        "hg": "Gwalior me TMZ sthapit karne ke liye DoT, Bharat Sarkar aur Madhya Pradesh Sarkar ke beech MoU par hastakshar hue.",
+        "hi": "ग्वालियर में TMZ स्थापित करने के लिए DoT, भारत सरकार और मध्य प्रदेश सरकार के बीच समझौता ज्ञापन पर हस्ताक्षर हुए।"
+       }
+      },
+      {
+       "name": {
+        "en": "24 December 2026 — Bhoomipujan",
+        "hg": "24 December 2026 — Bhoomipujan",
+        "hi": "24 दिसंबर 2026 — भूमिपूजन"
+       },
+       "value": {
+        "en": "Ground-breaking performed by Union Home Minister Amit Shah, in the presence of Communications Minister Jyotiraditya M. Scindia and MP Chief Minister Mohan Yadav.",
+        "hg": "Kendriya Grih Mantri Amit Shah ne bhoomipujan kiya, Sanchar Mantri Jyotiraditya M. Scindia aur MP ke Mukhyamantri Mohan Yadav upasthit the.",
+        "hi": "केंद्रीय गृह मंत्री अमित शाह ने भूमिपूजन किया, संचार मंत्री ज्योतिरादित्य एम. सिंधिया और मध्य प्रदेश के मुख्यमंत्री मोहन यादव उपस्थित थे।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Focus areas and purpose",
+      "hg": "Focus kshetra aur uddeshya",
+      "hi": "केंद्र क्षेत्र और उद्देश्य"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "What will be made",
+        "hg": "Kya banega",
+        "hi": "क्या बनेगा"
+       },
+       "value": {
+        "en": "Telecom equipment and components, optical fibre, telecom software, passive infrastructure, mobile devices and electronic components/semiconductors.",
+        "hg": "Telecom upkaran aur component, optical fibre, telecom software, passive infrastructure, mobile device aur electronic component/semiconductor.",
+        "hi": "दूरसंचार उपकरण और घटक, ऑप्टिकल फ़ाइबर, दूरसंचार सॉफ़्टवेयर, निष्क्रिय बुनियादी ढाँचा, मोबाइल उपकरण और इलेक्ट्रॉनिक घटक/सेमीकंडक्टर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Advanced technology",
+        "hg": "Unnat technology",
+        "hi": "उन्नत प्रौद्योगिकी"
+       },
+       "value": {
+        "en": "Next-generation 5G/6G technologies, with R&D, testing and innovation facilities inside the same ecosystem.",
+        "hg": "Agli peedhi ki 5G/6G technology, saath me usi ecosystem me R&D, testing aur innovation suvidhayein.",
+        "hi": "अगली पीढ़ी की 5G/6G प्रौद्योगिकी, साथ में उसी तंत्र में अनुसंधान-विकास, परीक्षण और नवाचार सुविधाएँ।"
+       }
+      },
+      {
+       "name": {
+        "en": "Why it matters",
+        "hg": "Mahatva kyun hai",
+        "hi": "महत्व क्यों है"
+       },
+       "value": {
+        "en": "Aligned with Aatmanirbhar Bharat and Make in India, Make for the World: stronger domestic supply chains, less import dependence, more indigenous research and exports.",
+        "hg": "Aatmanirbhar Bharat aur Make in India, Make for the World se juda: majboot gharelu supply chain, kam aayat nirbharta, zyada desi anusandhan aur niryaat.",
+        "hi": "आत्मनिर्भर भारत और मेक इन इंडिया, मेक फ़ॉर द वर्ल्ड से जुड़ा: मज़बूत घरेलू आपूर्ति श्रृंखला, कम आयात निर्भरता, ज़्यादा देसी अनुसंधान और निर्यात।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Gwalior TMZ: officially Asia's first Telecom Manufacturing Zone, at Counter Magnet City (SADA), Madhya Pradesh.",
+     "Phase-I: 170 acres free land from MP + ₹493 crore central assistance; SPV equity MP 51%, DoT 49%.",
+     "December 2026: 29 companies, about ₹5,000 crore proposals, 17,000–19,000 jobs; ₹5,500 crore/20,000 was the earlier commitment stage.",
+     "MoU 30 July 2026, LoI to 25 companies in November 2026, Bhoomipujan 24 December 2026."
+    ],
+    "hg": [
+     "Gwalior TMZ: sarkari roop se Asia ka pehla Telecom Manufacturing Zone, Counter Magnet City (SADA), Madhya Pradesh me.",
+     "Phase-I: MP se 170 acre muft zameen + ₹493 crore kendriya sahayata; SPV hissedari MP 51%, DoT 49%.",
+     "December 2026: 29 company, lagbhag ₹5,000 crore prastav, 17,000–19,000 naukri; ₹5,500 crore/20,000 pehle pratibaddhata charan ka aankda tha.",
+     "MoU 30 July 2026, November 2026 me 25 companyon ko LoI, Bhoomipujan 24 December 2026."
+    ],
+    "hi": [
+     "ग्वालियर TMZ: सरकारी रूप से एशिया का पहला दूरसंचार विनिर्माण क्षेत्र, काउंटर मैग्नेट सिटी (SADA), मध्य प्रदेश में।",
+     "चरण-I: मध्य प्रदेश से 170 एकड़ मुफ़्त ज़मीन + ₹493 करोड़ केंद्रीय सहायता; SPV हिस्सेदारी मध्य प्रदेश 51%, DoT 49%।",
+     "दिसंबर 2026: 29 कंपनी, लगभग ₹5,000 करोड़ प्रस्ताव, 17,000–19,000 नौकरी; ₹5,500 करोड़/20,000 पहले प्रतिबद्धता चरण का आँकड़ा था।",
+     "समझौता ज्ञापन 30 जुलाई 2026, नवंबर 2026 में 25 कंपनियों को आशय पत्र, भूमिपूजन 24 दिसंबर 2026।"
+    ]
+   },
+   "title": {
+    "en": "Gwalior Telecom Manufacturing Zone (TMZ)",
+    "hg": "Gwalior Telecom Manufacturing Zone (TMZ)",
+    "hi": "ग्वालियर दूरसंचार विनिर्माण क्षेत्र (TMZ)"
+   },
+   "trick": {
+    "en": "Gwalior TMZ: 170 acre zameen, 493 kendra, 51 MP–49 DoT, 24 Dec bhoomipujan.",
+    "hg": "Gwalior TMZ: 170 acre zameen, 493 kendra, 51 MP–49 DoT, 24 Dec bhoomipujan.",
+    "hi": "ग्वालियर TMZ: 170 एकड़ ज़मीन, 493 केंद्र, 51 मध्य प्रदेश–49 DoT, 24 दिसंबर भूमिपूजन।"
+   }
+  },
+  {
+   "category": {
     "en": "Imp News — Banking",
     "hg": "Imp News — Banking",
     "hi": "ख़ास ख़बर — बैंकिंग"
