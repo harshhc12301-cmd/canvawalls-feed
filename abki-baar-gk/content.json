@@ -1,0 +1,4801 @@
+{
+ "important": [
+  {
+   "category": {
+    "en": "Important — Banking",
+    "hg": "Important — Banking",
+    "hi": "महत्वपूर्ण — बैंकिंग"
+   },
+   "date": "2026-12-31",
+   "id": "global-fintech-fest-2026",
+   "intro": {
+    "en": "7th edition, 8–11 September 2026, Jio World Centre, Mumbai, inaugurated by PM Narendra Modi. Theme: 'Potential to Impact: Agentic AI | Tokenisation | Quantum — Trusted, Connected, Global Systems for Inclusive Finance'.",
+    "hg": "7vaan sanskaran, 8–11 September 2026, Jio World Centre, Mumbai, PM Narendra Modi ne udghatan kiya. Vishay: 'Potential to Impact: Agentic AI | Tokenisation | Quantum — Trusted, Connected, Global Systems for Inclusive Finance'.",
+    "hi": "7वाँ संस्करण, 8–11 सितंबर 2026, जियो वर्ल्ड सेंटर, मुंबई, प्रधानमंत्री नरेंद्र मोदी ने उद्घाटन किया। विषय: 'पोटेंशियल टू इम्पैक्ट: एजेंटिक AI | टोकनाइज़ेशन | क्वांटम — ट्रस्टेड, कनेक्टेड, ग्लोबल सिस्टम्स फ़ॉर इन्क्लूसिव फ़ाइनेंस'।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ ₹5,000 PIN-less; above that the UPI PIN is entered on the POS terminal.",
+      "✗ ₹2,000 is the UPI MDR free limit for merchant payments, not Tap & Pay.",
+      "✗ ₹10,000 is not the Tap & Pay PIN-less limit.",
+      "✗ There is a limit — ₹5,000.",
+      "★ Extra: MyUPI, launched the same day, runs on NPCI's FiMI model."
+     ],
+     "hg": [
+      "✓ ₹5,000 bina PIN; usse upar POS terminal par UPI PIN dalna padta hai.",
+      "✗ ₹2,000 vyapari bhugtan ke liye UPI MDR muft seema hai, Tap & Pay ki nahi.",
+      "✗ ₹10,000 Tap & Pay ki bina-PIN seema nahi hai.",
+      "✗ Seema hai — ₹5,000.",
+      "★ Extra: Usi din shuru MyUPI NPCI ke FiMI model par chalta hai."
+     ],
+     "hi": [
+      "✓ ₹5,000 बिना PIN; उससे ऊपर POS टर्मिनल पर UPI PIN डालना पड़ता है।",
+      "✗ ₹2,000 व्यापारी भुगतान के लिए UPI MDR मुफ़्त सीमा है, टैप एंड पे की नहीं।",
+      "✗ ₹10,000 टैप एंड पे की बिना-PIN सीमा नहीं है।",
+      "✗ सीमा है — ₹5,000।",
+      "★ अतिरिक्त: उसी दिन शुरू MyUPI NPCI के FiMI मॉडल पर चलता है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹2,000",
+      "hg": "₹2,000",
+      "hi": "₹2,000"
+     },
+     {
+      "en": "₹5,000",
+      "hg": "₹5,000",
+      "hi": "₹5,000"
+     },
+     {
+      "en": "₹10,000",
+      "hg": "₹10,000",
+      "hi": "₹10,000"
+     },
+     {
+      "en": "No limit",
+      "hg": "Koi seema nahi",
+      "hi": "कोई सीमा नहीं"
+     }
+    ],
+    "question": {
+     "en": "UPI Tap & Pay launched at GFF 2026 allows PIN-less transactions up to:",
+     "hg": "GFF 2026 me shuru UPI Tap & Pay me bina PIN len-den kitni rakam tak hota hai?",
+     "hi": "GFF 2026 में शुरू UPI टैप एंड पे में बिना PIN लेन-देन कितनी रकम तक होता है?"
+    }
+   },
+   "order": 1,
+   "sections": [
+    {
+     "label": {
+      "en": "RBI / NPCI announcements",
+      "hg": "RBI / NPCI ki ghoshnaayein",
+      "hi": "RBI / NPCI की घोषणाएँ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "UPI Tap & Pay",
+        "hg": "UPI Tap & Pay",
+        "hi": "UPI टैप एंड पे"
+       },
+       "value": {
+        "en": "Launched 10 September 2026 by RBI Governor Sanjay Malhotra. Tap an unlocked NFC phone on an NFC POS terminal — no UPI app, no phone internet needed. PIN-less up to ₹5,000; above that, PIN on the POS. RuPay Credit Card on UPI also works.",
+        "hg": "10 September 2026 ko RBI Governor Sanjay Malhotra ne shuru kiya. Unlock NFC phone ko NFC POS terminal par tap karo — UPI app nahi, phone internet bhi nahi chahiye. ₹5,000 tak bina PIN; usse upar POS par PIN. RuPay Credit Card on UPI bhi chalta hai.",
+        "hi": "10 सितंबर 2026 को RBI गवर्नर संजय मल्होत्रा ने शुरू किया। अनलॉक NFC फ़ोन को NFC POS टर्मिनल पर टैप करो — UPI ऐप नहीं, फ़ोन इंटरनेट भी नहीं चाहिए। ₹5,000 तक बिना PIN; उससे ऊपर POS पर PIN। RuPay क्रेडिट कार्ड ऑन UPI भी चलता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "MyUPI (FiMI)",
+        "hg": "MyUPI (FiMI)",
+        "hi": "MyUPI (FiMI)"
+       },
+       "value": {
+        "en": "AI-powered UPI support platform on NPCI's small language model FiMI (Finance Model for India). One view of transactions and AutoPay mandates across banks/apps, Safety Switch to block UPI debits, mobile-number unlinking, automated chargebacks.",
+        "hg": "NPCI ke chhote bhasha model FiMI (Finance Model for India) par AI-powered UPI sahayata platform. Bank/app ke paar len-den aur AutoPay mandate ka ek drishya, UPI debit rokne ka Safety Switch, mobile number unlink, svachalit chargeback.",
+        "hi": "NPCI के छोटे भाषा मॉडल FiMI (फ़ाइनेंस मॉडल फ़ॉर इंडिया) पर AI-संचालित UPI सहायता प्लेटफ़ॉर्म। बैंक/ऐप के पार लेन-देन और ऑटोपे मैंडेट का एक दृश्य, UPI डेबिट रोकने का सेफ़्टी स्विच, मोबाइल नंबर अनलिंक, स्वचालित चार्जबैक।"
+       }
+      },
+      {
+       "name": {
+        "en": "Biometric UPI payments",
+        "hg": "Biometric UPI payments",
+        "hi": "बायोमेट्रिक UPI भुगतान"
+       },
+       "value": {
+        "en": "Fingerprint/face instead of PIN (launched at GFF 2025). Biometric-authenticated UPI transactions crossed 6.29 billion by 31 August 2026.",
+        "hg": "PIN ki jagah fingerprint/chehra (GFF 2025 me shuru). 31 August 2026 tak biometric se hue UPI len-den 6.29 arab paar kar gaye.",
+        "hi": "PIN की जगह फ़िंगरप्रिंट/चेहरा (GFF 2025 में शुरू)। 31 अगस्त 2026 तक बायोमेट्रिक से हुए UPI लेन-देन 6.29 अरब पार कर गए।"
+       }
+      },
+      {
+       "name": {
+        "en": "Multicurrency forex on Bharat Connect",
+        "hg": "Multicurrency forex on Bharat Connect",
+        "hi": "भारत कनेक्ट पर बहु-मुद्रा विदेशी विनिमय"
+       },
+       "value": {
+        "en": "Forex services expanded beyond USD to 6 currencies: USD, EUR, GBP, CAD, CHF and AED.",
+        "hg": "Forex seva USD se aage badhkar 6 mudraon tak: USD, EUR, GBP, CAD, CHF aur AED.",
+        "hi": "विदेशी विनिमय सेवा USD से आगे बढ़कर 6 मुद्राओं तक: USD, EUR, GBP, CAD, CHF और AED।"
+       }
+      },
+      {
+       "name": {
+        "en": "Demat 2.0 pilot",
+        "hg": "Demat 2.0 pilot",
+        "hi": "डीमैट 2.0 पायलट"
+       },
+       "value": {
+        "en": "SEBI pilot for tokenisation of corporate bonds using Distributed Ledger Technology (DLT), linked to RBI's wholesale CBDC (e₹).",
+        "hg": "Distributed Ledger Technology (DLT) se corporate bond tokenisation ka SEBI pilot, RBI ke wholesale CBDC (e₹) se juda.",
+        "hi": "डिस्ट्रिब्यूटेड लेजर प्रौद्योगिकी (DLT) से कॉर्पोरेट बॉन्ड टोकनाइज़ेशन का SEBI पायलट, RBI के थोक CBDC (e₹) से जुड़ा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Unified Fintech Forum (UFF) as SRO",
+        "hg": "Unified Fintech Forum (UFF) as SRO",
+        "hi": "यूनिफाइड फिनटेक फ़ोरम (UFF) SRO बना"
+       },
+       "value": {
+        "en": "RBI recognised UFF as the second Self-Regulatory Organisation (SRO) for India's fintech sector.",
+        "hg": "RBI ne UFF ko Bharat ke fintech kshetra ka dusra Swa-Niyamak Sangathan (SRO) maana.",
+        "hi": "RBI ने UFF को भारत के फिनटेक क्षेत्र का दूसरा स्व-नियामक संगठन (SRO) माना।"
+       }
+      },
+      {
+       "name": {
+        "en": "Quantum-secure financial ecosystem",
+        "hg": "Quantum-secure financial ecosystem",
+        "hi": "क्वांटम-सुरक्षित वित्तीय तंत्र"
+       },
+       "value": {
+        "en": "RBI expert committee (Q-SAFE) on quantum-safe encryption for banks/fintechs; report released December 2026 with a 2029 full-adoption roadmap.",
+        "hg": "Bank/fintech ke liye quantum-surakshit encryption par RBI visheshagya samiti (Q-SAFE); report December 2026 me aayi, 2029 tak poora apnane ka roadmap.",
+        "hi": "बैंक/फिनटेक के लिए क्वांटम-सुरक्षित एन्क्रिप्शन पर RBI विशेषज्ञ समिति (Q-SAFE); रिपोर्ट दिसंबर 2026 में आई, 2029 तक पूरा अपनाने का रोडमैप।"
+       }
+      },
+      {
+       "name": {
+        "en": "Digital Payments Intelligence Platform (DPIP)",
+        "hg": "Digital Payments Intelligence Platform (DPIP)",
+        "hi": "डिजिटल भुगतान खुफ़िया प्लेटफ़ॉर्म (DPIP)"
+       },
+       "value": {
+        "en": "RBI Innovation Hub platform using AI/ML to detect digital payment fraud; its MuleHunter.AI identifies mule accounts.",
+        "hg": "RBI Innovation Hub ka platform jo AI/ML se digital bhugtan dhokhadhadi pakadta hai; iska MuleHunter.AI mule account pehchanta hai.",
+        "hi": "RBI इनोवेशन हब का प्लेटफ़ॉर्म जो AI/ML से डिजिटल भुगतान धोखाधड़ी पकड़ता है; इसका MuleHunter.AI म्यूल खाते पहचानता है।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Company launches (verified)",
+      "hg": "Company launches (verify kiye hue)",
+      "hi": "कंपनी लॉन्च (सत्यापित)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Amazon Pay Smart Wallet",
+        "hg": "Amazon Pay Smart Wallet",
+        "hi": "Amazon Pay स्मार्ट वॉलेट"
+       },
+       "value": {
+        "en": "AI agents make UPI payments on behalf of users, starting with flight ticket booking.",
+        "hg": "AI agent upyogkarta ki taraf se UPI bhugtan karte hain, shuruaat flight ticket booking se.",
+        "hi": "AI एजेंट उपयोगकर्ता की तरफ़ से UPI भुगतान करते हैं, शुरुआत फ़्लाइट टिकट बुकिंग से।"
+       }
+      },
+      {
+       "name": {
+        "en": "Amazon Pay + Kotak Mahindra credit card",
+        "hg": "Amazon Pay + Kotak Mahindra credit card",
+        "hi": "Amazon Pay + कोटक महिंद्रा क्रेडिट कार्ड"
+       },
+       "value": {
+        "en": "Co-branded credit card for Amazon Business merchants/MSMEs.",
+        "hg": "Amazon Business vyapariyon/MSME ke liye saha-brand credit card.",
+        "hi": "Amazon Business व्यापारियों/MSME के लिए सह-ब्रांड क्रेडिट कार्ड।"
+       }
+      },
+      {
+       "name": {
+        "en": "PhonePe + Visa cardless payments",
+        "hg": "PhonePe + Visa cardless payments",
+        "hi": "PhonePe + Visa कार्डरहित भुगतान"
+       },
+       "value": {
+        "en": "Tap to Pay (tokenised Visa card on phone), Cross Border Scan to Pay in 14 markets, Smart Accept (phone as POS for small merchants).",
+        "hg": "Tap to Pay (phone par tokenised Visa card), 14 bazaaron me Cross Border Scan to Pay, Smart Accept (chhote vyapari ke liye phone hi POS).",
+        "hi": "टैप टू पे (फ़ोन पर टोकनाइज़्ड Visa कार्ड), 14 बाज़ारों में क्रॉस बॉर्डर स्कैन टू पे, स्मार्ट एक्सेप्ट (छोटे व्यापारी के लिए फ़ोन ही POS)।"
+       }
+      },
+      {
+       "name": {
+        "en": "BharatPe agentic AI + BharatPeX",
+        "hg": "BharatPe agentic AI + BharatPeX",
+        "hi": "BharatPe एजेंटिक AI + BharatPeX"
+       },
+       "value": {
+        "en": "Agentic AI assistant for merchants; BharatPeX enterprise payment gateway (UPI, cards, net banking, IMPS/RTGS in one integration).",
+        "hg": "Vyapariyon ke liye agentic AI sahayak; BharatPeX enterprise payment gateway (UPI, card, net banking, IMPS/RTGS ek hi integration me).",
+        "hi": "व्यापारियों के लिए एजेंटिक AI सहायक; BharatPeX एंटरप्राइज़ पेमेंट गेटवे (UPI, कार्ड, नेट बैंकिंग, IMPS/RTGS एक ही इंटीग्रेशन में)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Protean KYC Search & Reporting",
+        "hg": "Protean KYC Search & Reporting",
+        "hi": "Protean KYC खोज और रिपोर्टिंग"
+       },
+       "value": {
+        "en": "Digital KYC search and reporting solution for stronger compliance and verification.",
+        "hg": "Majboot anupalan aur satyapan ke liye digital KYC khoj aur reporting samadhan.",
+        "hi": "मज़बूत अनुपालन और सत्यापन के लिए डिजिटल KYC खोज और रिपोर्टिंग समाधान।"
+       }
+      },
+      {
+       "name": {
+        "en": "Razorpay Vulcan",
+        "hg": "Razorpay Vulcan",
+        "hi": "Razorpay Vulcan"
+       },
+       "value": {
+        "en": "AI foundation model for payments, built with Nvidia and AWS.",
+        "hg": "Bhugtan ke liye AI foundation model, Nvidia aur AWS ke saath bana.",
+        "hi": "भुगतान के लिए AI फ़ाउंडेशन मॉडल, Nvidia और AWS के साथ बना।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "GFF 2026: 7th edition, 8–11 Sept 2026, Mumbai, inaugurated by PM Modi; theme Agentic AI | Tokenisation | Quantum.",
+     "Two headline UPI launches by RBI Governor Sanjay Malhotra on 10 Sept: Tap & Pay (PIN-less up to ₹5,000) and MyUPI on FiMI.",
+     "UFF became the second fintech SRO; Bharat Connect forex reached 6 currencies; SEBI started Demat 2.0 bond tokenisation pilot.",
+     "Biometric UPI crossed 6.29 billion transactions by 31 August 2026."
+    ],
+    "hg": [
+     "GFF 2026: 7vaan sanskaran, 8–11 Sept 2026, Mumbai, PM Modi ne udghatan kiya; vishay Agentic AI | Tokenisation | Quantum.",
+     "10 Sept ko RBI Governor Sanjay Malhotra ke do bade UPI launch: Tap & Pay (₹5,000 tak bina PIN) aur FiMI par MyUPI.",
+     "UFF dusra fintech SRO bana; Bharat Connect forex 6 mudraon tak pahuncha; SEBI ne Demat 2.0 bond tokenisation pilot shuru kiya.",
+     "Biometric UPI 31 August 2026 tak 6.29 arab len-den paar kar gaya."
+    ],
+    "hi": [
+     "GFF 2026: 7वाँ संस्करण, 8–11 सितंबर 2026, मुंबई, प्रधानमंत्री मोदी ने उद्घाटन किया; विषय एजेंटिक AI | टोकनाइज़ेशन | क्वांटम।",
+     "10 सितंबर को RBI गवर्नर संजय मल्होत्रा के दो बड़े UPI लॉन्च: टैप एंड पे (₹5,000 तक बिना PIN) और FiMI पर MyUPI।",
+     "UFF दूसरा फिनटेक SRO बना; भारत कनेक्ट विदेशी विनिमय 6 मुद्राओं तक पहुँचा; SEBI ने डीमैट 2.0 बॉन्ड टोकनाइज़ेशन पायलट शुरू किया।",
+     "बायोमेट्रिक UPI 31 अगस्त 2026 तक 6.29 अरब लेन-देन पार कर गया।"
+    ]
+   },
+   "title": {
+    "en": "Global Fintech Fest 2026 — Key Announcements",
+    "hg": "Global Fintech Fest 2026 — Mukhya Ghoshnaayein",
+    "hi": "ग्लोबल फिनटेक फेस्ट 2026 — मुख्य घोषणाएँ"
+   },
+   "trick": {
+    "en": "GFF 2026: Tap & Pay 5,000 bina PIN, MyUPI FiMI par, UFF dusra SRO, forex 6 mudra.",
+    "hg": "GFF 2026: Tap & Pay 5,000 bina PIN, MyUPI FiMI par, UFF dusra SRO, forex 6 mudra.",
+    "hi": "GFF 2026: टैप एंड पे 5,000 बिना PIN, MyUPI FiMI पर, UFF दूसरा SRO, विदेशी विनिमय 6 मुद्रा।"
+   }
+  },
+  {
+   "category": {
+    "en": "Important — Sports",
+    "hg": "Important — Sports",
+    "hi": "महत्वपूर्ण — खेल"
+   },
+   "date": "2026-12-31",
+   "id": "tennis-grand-slam-2026",
+   "intro": {
+    "en": "Four Grand Slams, eight singles titles. Two names repeat — Zverev and Rybakina won two each. Venue and surface are asked as often as the winners.",
+    "hg": "Chaar Grand Slam, aath singles khitaab. Do naam dohraaye gaye — Zverev aur Rybakina ne do-do jeete. Sthan aur surface bhi vijeta jitna hi pucha jata hai.",
+    "hi": "चार ग्रैंड स्लैम, आठ एकल खिताब। दो नाम दोहराए गए — ज़्वेरेव और रिबाकिना ने दो-दो जीते। स्थान और सतह भी विजेता जितना ही पूछा जाता है।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ Jannik Sinner (Italy) won Wimbledon 2026 on grass.",
+      "✗ Carlos Alcaraz won the Australian Open 2026.",
+      "✗ Alexander Zverev won the French Open and US Open 2026.",
+      "✗ Novak Djokovic did not win a Grand Slam in 2026.",
+      "★ Extra: Linda Noskova won the Wimbledon women's title; Wimbledon is the only grass-court Slam."
+     ],
+     "hg": [
+      "✓ Jannik Sinner (Italy) ne Wimbledon 2026 grass par jeeta.",
+      "✗ Carlos Alcaraz ne Australian Open 2026 jeeta.",
+      "✗ Alexander Zverev ne French Open aur US Open 2026 jeete.",
+      "✗ Novak Djokovic ne 2026 me koi Grand Slam nahi jeeta.",
+      "★ Extra: Linda Noskova ne Wimbledon mahila khitaab jeeta; Wimbledon ekmatra grass-court Slam hai."
+     ],
+     "hi": [
+      "✓ यानिक सिनर (इटली) ने विंबलडन 2026 घास पर जीता।",
+      "✗ कार्लोस अल्काराज़ ने ऑस्ट्रेलियन ओपन 2026 जीता।",
+      "✗ अलेक्ज़ेंडर ज़्वेरेव ने फ़्रेंच ओपन और US ओपन 2026 जीते।",
+      "✗ नोवाक जोकोविच ने 2026 में कोई ग्रैंड स्लैम नहीं जीता।",
+      "★ अतिरिक्त: लिंडा नोस्कोवा ने विंबलडन महिला खिताब जीता; विंबलडन एकमात्र घास-कोर्ट स्लैम है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Carlos Alcaraz",
+      "hg": "Carlos Alcaraz",
+      "hi": "Carlos Alcaraz"
+     },
+     {
+      "en": "Alexander Zverev",
+      "hg": "Alexander Zverev",
+      "hi": "Alexander Zverev"
+     },
+     {
+      "en": "Jannik Sinner",
+      "hg": "Jannik Sinner",
+      "hi": "Jannik Sinner"
+     },
+     {
+      "en": "Novak Djokovic",
+      "hg": "Novak Djokovic",
+      "hi": "Novak Djokovic"
+     }
+    ],
+    "question": {
+     "en": "Who won the men's singles title at Wimbledon 2026?",
+     "hg": "Wimbledon 2026 me purush singles khitaab kisne jeeta?",
+     "hi": "विंबलडन 2026 में पुरुष एकल खिताब किसने जीता?"
+    }
+   },
+   "order": 2,
+   "sections": [
+    {
+     "label": {
+      "en": "Australian Open — Melbourne, hard court",
+      "hg": "Australian Open — Melbourne, hard court",
+      "hi": "ऑस्ट्रेलियन ओपन — मेलबर्न, हार्ड कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Carlos Alcaraz (Spain)",
+        "hg": "Carlos Alcaraz (Spain)",
+        "hi": "कार्लोस अल्काराज़ (स्पेन)"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Elena Rybakina (Kazakhstan)",
+        "hg": "Elena Rybakina (Kazakhstan)",
+        "hi": "एलेना रिबाकिना (कज़ाख़स्तान)"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "French Open — Paris, clay court",
+      "hg": "French Open — Paris, clay court",
+      "hi": "फ़्रेंच ओपन — पेरिस, क्ले कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Alexander Zverev (Germany)",
+        "hg": "Alexander Zverev (Germany)",
+        "hi": "अलेक्ज़ेंडर ज़्वेरेव (जर्मनी)"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Mirra Andreeva (Russia)",
+        "hg": "Mirra Andreeva (Russia)",
+        "hi": "मिर्रा आंद्रेयेवा (रूस)"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Wimbledon — London, grass court",
+      "hg": "Wimbledon — London, grass court",
+      "hi": "विंबलडन — लंदन, घास कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Jannik Sinner (Italy)",
+        "hg": "Jannik Sinner (Italy)",
+        "hi": "यानिक सिनर (इटली)"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Linda Noskova (Czech Republic)",
+        "hg": "Linda Noskova (Czech Republic)",
+        "hi": "लिंडा नोस्कोवा (चेक गणराज्य)"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "US Open — New York, hard court",
+      "hg": "US Open — New York, hard court",
+      "hi": "US ओपन — न्यूयॉर्क, हार्ड कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Alexander Zverev (Germany) — his second Slam of 2026",
+        "hg": "Alexander Zverev (Germany) — 2026 ka unka dusra Slam",
+        "hi": "अलेक्ज़ेंडर ज़्वेरेव (जर्मनी) — 2026 का उनका दूसरा स्लैम"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Elena Rybakina (Kazakhstan) — her second Slam of 2026",
+        "hg": "Elena Rybakina (Kazakhstan) — 2026 ka unka dusra Slam",
+        "hi": "एलेना रिबाकिना (कज़ाख़स्तान) — 2026 का उनका दूसरा स्लैम"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Double winners of 2026: Alexander Zverev (French + US) and Elena Rybakina (Australian + US).",
+     "Surfaces: Australian and US Open = hard, French Open = clay, Wimbledon = grass.",
+     "Order through the year: Australian (Jan) → French (May–Jun) → Wimbledon (Jun–Jul) → US Open (Aug–Sep).",
+     "Alcaraz took Melbourne, Sinner took Wimbledon — the two young rivals split the year with Zverev."
+    ],
+    "hg": [
+     "2026 ke dohre vijeta: Alexander Zverev (French + US) aur Elena Rybakina (Australian + US).",
+     "Surface: Australian aur US Open = hard, French Open = clay, Wimbledon = grass.",
+     "Saal ka kram: Australian (Jan) → French (May–Jun) → Wimbledon (Jun–Jul) → US Open (Aug–Sep).",
+     "Alcaraz ne Melbourne liya, Sinner ne Wimbledon — do yuva pratidwandiyon ne Zverev ke saath saal baanta."
+    ],
+    "hi": [
+     "2026 के दोहरे विजेता: अलेक्ज़ेंडर ज़्वेरेव (फ़्रेंच + US) और एलेना रिबाकिना (ऑस्ट्रेलियन + US)।",
+     "सतह: ऑस्ट्रेलियन और US ओपन = हार्ड, फ़्रेंच ओपन = क्ले, विंबलडन = घास।",
+     "साल का क्रम: ऑस्ट्रेलियन (जनवरी) → फ़्रेंच (मई–जून) → विंबलडन (जून–जुलाई) → US ओपन (अगस्त–सितंबर)।",
+     "अल्काराज़ ने मेलबर्न लिया, सिनर ने विंबलडन — दो युवा प्रतिद्वंद्वियों ने ज़्वेरेव के साथ साल बाँटा।"
+    ]
+   },
+   "title": {
+    "en": "Tennis Grand Slam Winners 2026",
+    "hg": "Tennis Grand Slam Vijeta 2026",
+    "hi": "टेनिस ग्रैंड स्लैम विजेता 2026"
+   },
+   "trick": {
+    "en": "Zverev–Rybakina double-double: he took Paris+New York, she took Melbourne+New York.",
+    "hg": "Zverev–Rybakina double-double: unhone Paris+New York liya, inhone Melbourne+New York.",
+    "hi": "ज़्वेरेव–रिबाकिना डबल-डबल: उन्होंने पेरिस+न्यूयॉर्क लिया, इन्होंने मेलबर्न+न्यूयॉर्क।"
+   }
+  },
+  {
+   "category": {
+    "en": "Important — Banking",
+    "hg": "Important — Banking",
+    "hi": "महत्वपूर्ण — बैंकिंग"
+   },
+   "date": "2026-12-31",
+   "id": "upi-mdr-2026",
+   "intro": {
+    "en": "Announced 15 September 2026 (PIB/NPCI), planned from 15 October 2026 — but implementation was deferred, and by December 2026 the government told Parliament no fresh date had been announced. Learn the framework, and remember it had not started.",
+    "hg": "15 September 2026 ko ghoshit (PIB/NPCI), 15 October 2026 se lagu hona tha — lekin lagu karna taal diya gaya, aur December 2026 tak sarkar ne Sansad ko bataya ki nayi tareekh ghoshit nahi hui. Framework yaad rakho, aur ye bhi ki wo shuru nahi hua tha.",
+    "hi": "15 सितंबर 2026 को घोषित (PIB/NPCI), 15 अक्टूबर 2026 से लागू होना था — लेकिन लागू करना टाल दिया गया, और दिसंबर 2026 तक सरकार ने संसद को बताया कि नई तारीख़ घोषित नहीं हुई। ढाँचा याद रखो, और यह भी कि वह शुरू नहीं हुआ था।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ ₹40 — 0.4% of ₹10,000, split ₹16 issuing bank, ₹12 acquiring bank, ₹8 UPI app, ₹4 PSP bank.",
+      "✗ ₹0 applies up to ₹2,000 and to small merchants up to ₹1 lakh/month, not here.",
+      "✗ ₹300 is the cap, reached at ₹75,000 and above.",
+      "✗ ₹400 would be 4%, ten times the proposed rate.",
+      "★ Extra: the framework was deferred and had not started by December 2026."
+     ],
+     "hg": [
+      "✓ ₹40 — ₹10,000 ka 0.4%, bantwara ₹16 jaari-karta bank, ₹12 adhigrahan bank, ₹8 UPI app, ₹4 PSP bank.",
+      "✗ ₹0 ₹2,000 tak aur mahine ₹1 lakh tak ke chhote vyapariyon par hai, yahan nahi.",
+      "✗ ₹300 adhiktam seema hai, ₹75,000 aur usse upar par aati hai.",
+      "✗ ₹400 matlab 4%, prastavit dar ka das guna.",
+      "★ Extra: framework tala gaya tha aur December 2026 tak shuru nahi hua tha."
+     ],
+     "hi": [
+      "✓ ₹40 — ₹10,000 का 0.4%, बँटवारा ₹16 जारीकर्ता बैंक, ₹12 अधिग्रहण बैंक, ₹8 UPI ऐप, ₹4 PSP बैंक।",
+      "✗ ₹0 ₹2,000 तक और महीने ₹1 लाख तक के छोटे व्यापारियों पर है, यहाँ नहीं।",
+      "✗ ₹300 अधिकतम सीमा है, ₹75,000 और उससे ऊपर पर आती है।",
+      "✗ ₹400 मतलब 4%, प्रस्तावित दर का दस गुना।",
+      "★ अतिरिक्त: ढाँचा टाला गया था और दिसंबर 2026 तक शुरू नहीं हुआ था।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹0",
+      "hg": "₹0",
+      "hi": "₹0"
+     },
+     {
+      "en": "₹40",
+      "hg": "₹40",
+      "hi": "₹40"
+     },
+     {
+      "en": "₹300",
+      "hg": "₹300",
+      "hi": "₹300"
+     },
+     {
+      "en": "₹400",
+      "hg": "₹400",
+      "hi": "₹400"
+     }
+    ],
+    "question": {
+     "en": "Under the proposed UPI MDR framework, a merchant payment of ₹10,000 would attract MDR of:",
+     "hg": "Prastavit UPI MDR framework ke tahat ₹10,000 ke vyapari bhugtan par MDR kitna hoga?",
+     "hi": "प्रस्तावित UPI MDR ढाँचे के तहत ₹10,000 के व्यापारी भुगतान पर MDR कितना होगा?"
+    }
+   },
+   "order": 3,
+   "sections": [
+    {
+     "label": {
+      "en": "What remains free",
+      "hg": "Kya muft rehta hai",
+      "hi": "क्या मुफ़्त रहता है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "P2P — person to person",
+        "hg": "P2P — person to person",
+        "hi": "P2P — व्यक्ति से व्यक्ति"
+       },
+       "value": {
+        "en": "Completely free, whatever the amount. No fee, no platform charge.",
+        "hg": "Poori tarah muft, rakam chahe kitni bhi ho. Koi shulk nahi, koi platform charge nahi.",
+        "hi": "पूरी तरह मुफ़्त, रकम चाहे कितनी भी हो। कोई शुल्क नहीं, कोई प्लेटफ़ॉर्म शुल्क नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "P2M up to ₹2,000",
+        "hg": "P2M up to ₹2,000",
+        "hi": "₹2,000 तक P2M"
+       },
+       "value": {
+        "en": "Merchant payments up to ₹2,000 carry zero MDR. Over 95% of merchant UPI volume is at or below ₹2,000.",
+        "hg": "₹2,000 tak ke vyapari bhugtan par zero MDR. Vyapari UPI matra ka 95% se zyada hissa ₹2,000 ya usse kam ka hai.",
+        "hi": "₹2,000 तक के व्यापारी भुगतान पर शून्य MDR। व्यापारी UPI मात्रा का 95% से ज़्यादा हिस्सा ₹2,000 या उससे कम का है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Small merchants (P2PM)",
+        "hg": "Small merchants (P2PM)",
+        "hi": "छोटे व्यापारी (P2PM)"
+       },
+       "value": {
+        "en": "Small merchants receiving up to ₹1 lakh per month through UPI QR stay at zero MDR on all transactions.",
+        "hg": "UPI QR se mahine me ₹1 lakh tak pane wale chhote vyapariyon par sab len-den me zero MDR rehta hai.",
+        "hi": "UPI QR से महीने में ₹1 लाख तक पाने वाले छोटे व्यापारियों पर सब लेन-देन में शून्य MDR रहता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Customers never pay MDR",
+        "hg": "Customers never pay MDR",
+        "hi": "ग्राहक कभी MDR नहीं देता"
+       },
+       "value": {
+        "en": "MDR is borne inside the merchant payment ecosystem; merchants cannot pass it to customers and UPI apps cannot add platform fees.",
+        "hg": "MDR vyapari bhugtan tantra ke andar rehta hai; vyapari use grahak par nahi daal sakta aur UPI app platform shulk nahi jod sakte.",
+        "hi": "MDR व्यापारी भुगतान तंत्र के अंदर रहता है; व्यापारी उसे ग्राहक पर नहीं डाल सकता और UPI ऐप प्लेटफ़ॉर्म शुल्क नहीं जोड़ सकते।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Proposed MDR rates (above ₹2,000)",
+      "hg": "Prastavit MDR darein (₹2,000 se upar)",
+      "hi": "प्रस्तावित MDR दरें (₹2,000 से ऊपर)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Standard merchant transactions",
+        "hg": "Standard merchant transactions",
+        "hi": "सामान्य व्यापारी लेन-देन"
+       },
+       "value": {
+        "en": "0.4% (40 bps), capped at ₹300 per transaction for payments of ₹75,000 and above.",
+        "hg": "0.4% (40 bps), ₹75,000 aur usse upar ke bhugtan par prati len-den ₹300 ki adhiktam seema.",
+        "hi": "0.4% (40 bps), ₹75,000 और उससे ऊपर के भुगतान पर प्रति लेन-देन ₹300 की अधिकतम सीमा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Essential sectors — flat ₹5",
+        "hg": "Essential sectors — flat ₹5",
+        "hi": "आवश्यक क्षेत्र — सपाट ₹5"
+       },
+       "value": {
+        "en": "Railways, telecommunications, insurance, fuel and agricultural inputs: flat ₹5 per transaction above ₹2,000.",
+        "hg": "Railway, door-sanchar, beema, indhan aur krishi input: ₹2,000 se upar prati len-den sapaat ₹5.",
+        "hi": "रेलवे, दूरसंचार, बीमा, ईंधन और कृषि इनपुट: ₹2,000 से ऊपर प्रति लेन-देन सपाट ₹5।"
+       }
+      },
+      {
+       "name": {
+        "en": "Capital market transactions",
+        "hg": "Capital market transactions",
+        "hi": "पूँजी बाज़ार लेन-देन"
+       },
+       "value": {
+        "en": "Mutual funds, securities and stockbrokers: 0.02% MDR, capped at ₹300.",
+        "hg": "Mutual fund, pratibhutiyan aur stockbroker: 0.02% MDR, adhiktam ₹300.",
+        "hi": "म्यूचुअल फ़ंड, प्रतिभूतियाँ और स्टॉकब्रोकर: 0.02% MDR, अधिकतम ₹300।"
+       }
+      },
+      {
+       "name": {
+        "en": "Share of transactions affected",
+        "hg": "Share of transactions affected",
+        "hi": "प्रभावित लेन-देन का हिस्सा"
+       },
+       "value": {
+        "en": "About 96% of merchant transactions remain unaffected; MDR would apply to roughly 4%.",
+        "hg": "Lagbhag 96% vyapari len-den aprabhavit rehte hain; MDR lagbhag 4% par lagta.",
+        "hi": "लगभग 96% व्यापारी लेन-देन अप्रभावित रहते हैं; MDR लगभग 4% पर लगता।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Where the MDR money goes",
+      "hg": "MDR ka paisa kahan jata hai",
+      "hi": "MDR का पैसा कहाँ जाता है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Issuing bank (customer's bank)",
+        "hg": "Issuing bank (customer's bank)",
+        "hi": "जारीकर्ता बैंक (ग्राहक का बैंक)"
+       },
+       "value": {
+        "en": "40% of MDR = 16 bps. On ₹10,000 payment, MDR ₹40, issuing bank gets ₹16.",
+        "hg": "MDR ka 40% = 16 bps. ₹10,000 bhugtan par MDR ₹40, jaari-karta bank ko ₹16.",
+        "hi": "MDR का 40% = 16 bps। ₹10,000 भुगतान पर MDR ₹40, जारीकर्ता बैंक को ₹16।"
+       }
+      },
+      {
+       "name": {
+        "en": "Acquiring bank (merchant's bank)",
+        "hg": "Acquiring bank (merchant's bank)",
+        "hi": "अधिग्रहण बैंक (व्यापारी का बैंक)"
+       },
+       "value": {
+        "en": "30% of MDR = 12 bps (₹12 on ₹10,000).",
+        "hg": "MDR ka 30% = 12 bps (₹10,000 par ₹12).",
+        "hi": "MDR का 30% = 12 bps (₹10,000 पर ₹12)।"
+       }
+      },
+      {
+       "name": {
+        "en": "UPI app provider",
+        "hg": "UPI app provider",
+        "hi": "UPI ऐप प्रदाता"
+       },
+       "value": {
+        "en": "20% of MDR = 8 bps (₹8 on ₹10,000).",
+        "hg": "MDR ka 20% = 8 bps (₹10,000 par ₹8).",
+        "hi": "MDR का 20% = 8 bps (₹10,000 पर ₹8)।"
+       }
+      },
+      {
+       "name": {
+        "en": "PSP / partner bank",
+        "hg": "PSP / partner bank",
+        "hi": "PSP / साझेदार बैंक"
+       },
+       "value": {
+        "en": "10% of MDR = 4 bps (₹4 on ₹10,000).",
+        "hg": "MDR ka 10% = 4 bps (₹10,000 par ₹4).",
+        "hi": "MDR का 10% = 4 bps (₹10,000 पर ₹4)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Small merchant fund",
+        "hg": "Small merchant fund",
+        "hi": "छोटे व्यापारी कोष"
+       },
+       "value": {
+        "en": "5% of total MDR collections to a fund promoting UPI acceptance among small merchants.",
+        "hg": "Kul MDR sangrah ka 5% chhote vyapariyon me UPI apnane ko badhava dene wale kosh me.",
+        "hi": "कुल MDR संग्रह का 5% छोटे व्यापारियों में UPI अपनाने को बढ़ावा देने वाले कोष में।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Status and exam points",
+      "hg": "Sthiti aur exam bindu",
+      "hi": "स्थिति और परीक्षा बिंदु"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Announcement and planned start",
+        "hg": "Announcement and planned start",
+        "hi": "घोषणा और नियोजित शुरुआत"
+       },
+       "value": {
+        "en": "Announced 15 September 2026; planned effective 15 October 2026.",
+        "hg": "15 September 2026 ko ghoshit; 15 October 2026 se lagu hona tha.",
+        "hi": "15 सितंबर 2026 को घोषित; 15 अक्टूबर 2026 से लागू होना था।"
+       }
+      },
+      {
+       "name": {
+        "en": "Deferred — not started",
+        "hg": "Deferred — not started",
+        "hi": "टाला गया — शुरू नहीं हुआ"
+       },
+       "value": {
+        "en": "NPCI deferred rollout (first past Diwali); in December 2026 the Finance Ministry told Rajya Sabha implementation is deferred with no fresh date. Zero-MDR regime since January 2020 continued.",
+        "hg": "NPCI ne lagu karna taala (pehle Diwali ke baad); December 2026 me Vittta Mantralaya ne Rajya Sabha ko bataya ki lagu karna tala hai aur nayi tareekh nahi hai. January 2020 se chala zero-MDR jaari raha.",
+        "hi": "NPCI ने लागू करना टाला (पहले दिवाली के बाद); दिसंबर 2026 में वित्त मंत्रालय ने राज्यसभा को बताया कि लागू करना टला है और नई तारीख़ नहीं है। जनवरी 2020 से चला शून्य-MDR जारी रहा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Daily limits are not charges",
+        "hg": "Daily limits are not charges",
+        "hi": "दैनिक सीमा शुल्क नहीं है"
+       },
+       "value": {
+        "en": "Daily UPI limits (₹1–5 lakh range) are security limits, not charging thresholds. No monthly quota for individuals.",
+        "hg": "Roz ki UPI seema (₹1–5 lakh dayra) suraksha seema hai, shulk ki chaukhat nahi. Vyaktiyon ke liye mahine ka kota nahi.",
+        "hi": "रोज़ की UPI सीमा (₹1–5 लाख दायरा) सुरक्षा सीमा है, शुल्क की चौखट नहीं। व्यक्तियों के लिए महीने का कोटा नहीं।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Free forever in the framework: all P2P, merchant payments up to ₹2,000, small merchants up to ₹1 lakh/month — about 96% of merchant transactions.",
+     "Above ₹2,000: 0.4% capped ₹300; essential sectors flat ₹5; capital markets 0.02% capped ₹300.",
+     "Split 40-30-20-10: issuing bank, acquiring bank, UPI app, PSP bank. Example ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40.",
+     "Status trap: announced Sept 2026, planned 15 Oct 2026, but deferred — not in force in December 2026."
+    ],
+    "hg": [
+     "Framework me hamesha muft: saara P2P, ₹2,000 tak vyapari bhugtan, mahine ₹1 lakh tak chhote vyapari — lagbhag 96% vyapari len-den.",
+     "₹2,000 se upar: 0.4% adhiktam ₹300; aavashyak kshetra sapaat ₹5; poonji bazaar 0.02% adhiktam ₹300.",
+     "Bantwara 40-30-20-10: jaari-karta bank, adhigrahan bank, UPI app, PSP bank. Udaharan ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40.",
+     "Sthiti ka jaal: Sept 2026 ghoshit, 15 Oct 2026 se hona tha, par tala gaya — December 2026 me lagu nahi tha."
+    ],
+    "hi": [
+     "ढाँचे में हमेशा मुफ़्त: सारा P2P, ₹2,000 तक व्यापारी भुगतान, महीने ₹1 लाख तक छोटे व्यापारी — लगभग 96% व्यापारी लेन-देन।",
+     "₹2,000 से ऊपर: 0.4% अधिकतम ₹300; आवश्यक क्षेत्र सपाट ₹5; पूँजी बाज़ार 0.02% अधिकतम ₹300।",
+     "बँटवारा 40-30-20-10: जारीकर्ता बैंक, अधिग्रहण बैंक, UPI ऐप, PSP बैंक। उदाहरण ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40।",
+     "स्थिति का जाल: सितंबर 2026 घोषित, 15 अक्टूबर 2026 से होना था, पर टाला गया — दिसंबर 2026 में लागू नहीं था।"
+    ]
+   },
+   "title": {
+    "en": "UPI MDR Framework 2026 — What Is Free, What Is Charged",
+    "hg": "UPI MDR Framework 2026 — Kya Muft, Kya Charge",
+    "hi": "UPI MDR ढाँचा 2026 — क्या मुफ़्त, क्या शुल्क"
+   },
+   "trick": {
+    "en": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
+    "hg": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
+    "hi": "40 bps = 16+12+8+4। आवश्यक याद: R-T-I-F-A = रेलवे, टेलीकॉम, बीमा, ईंधन, कृषि।"
+   }
+  }
+ ],
+ "oneliner": [
+  {
+   "category": {
+    "en": "One Liner",
+    "hg": "One Liner",
+    "hi": "वन लाइनर"
+   },
+   "date": "2026-12-31",
+   "id": "one-liner-revision-1",
+   "intro": {
+    "en": "Banking, schemes, economy, space, awards, agriculture and sports — the one-line facts examiners pick up first. Search any word to jump to it.",
+    "hg": "Banking, yojana, arthavyavastha, antariksh, puraskar, krishi aur khel — wo one-line tathya jo examiner sabse pehle uthata hai. Koi shabd search karke seedha wahan pahuncho.",
+    "hi": "बैंकिंग, योजना, अर्थव्यवस्था, अंतरिक्ष, पुरस्कार, कृषि और खेल — वे वन-लाइन तथ्य जो परीक्षक सबसे पहले उठाता है। कोई शब्द खोजकर सीधे वहाँ पहुँचो।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Centre 50 : Sponsor Bank 35 : State Government 15.",
+      "✗ State and Sponsor are swapped — the sponsor bank holds 35%, the state only 15%.",
+      "✗ The Centre holds the largest share, 50%, not 35%.",
+      "✗ 60:25:15 is not the RRB pattern at all.",
+      "★ Extra: RRBs are now 28 after the 'One State–One RRB' consolidation of 1 May 2025."
+     ],
+     "hg": [
+      "✓ Kendra 50 : Sponsor Bank 35 : Rajya Sarkar 15.",
+      "✗ Rajya aur Sponsor ulta hai — sponsor bank ke paas 35%, rajya ke paas sirf 15%.",
+      "✗ Kendra ke paas sabse badi hissedari 50% hai, 35% nahi.",
+      "✗ 60:25:15 RRB pattern hai hi nahi.",
+      "★ Extra: 1 May 2025 ke 'One State–One RRB' vilay ke baad RRB ab 28 hain."
+     ],
+     "hi": [
+      "✓ केंद्र 50 : प्रायोजक बैंक 35 : राज्य सरकार 15।",
+      "✗ राज्य और प्रायोजक उल्टा है — प्रायोजक बैंक के पास 35%, राज्य के पास सिर्फ़ 15%।",
+      "✗ केंद्र के पास सबसे बड़ी हिस्सेदारी 50% है, 35% नहीं।",
+      "✗ 60:25:15 RRB पैटर्न है ही नहीं।",
+      "★ अतिरिक्त: 1 मई 2025 के 'एक राज्य–एक RRB' विलय के बाद RRB अब 28 हैं।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Centre 50% : State 35% : Sponsor 15%",
+      "hg": "Kendra 50% : Rajya 35% : Sponsor 15%",
+      "hi": "केंद्र 50% : राज्य 35% : प्रायोजक 15%"
+     },
+     {
+      "en": "Centre 50% : Sponsor 35% : State 15%",
+      "hg": "Kendra 50% : Sponsor 35% : Rajya 15%",
+      "hi": "केंद्र 50% : प्रायोजक 35% : राज्य 15%"
+     },
+     {
+      "en": "Centre 35% : Sponsor 50% : State 15%",
+      "hg": "Kendra 35% : Sponsor 50% : Rajya 15%",
+      "hi": "केंद्र 35% : प्रायोजक 50% : राज्य 15%"
+     },
+     {
+      "en": "Centre 60% : Sponsor 25% : State 15%",
+      "hg": "Kendra 60% : Sponsor 25% : Rajya 15%",
+      "hi": "केंद्र 60% : प्रायोजक 25% : राज्य 15%"
+     }
+    ],
+    "question": {
+     "en": "What is the shareholding pattern of Regional Rural Banks?",
+     "hg": "Kshetriya Gramin Bankon ki hissedari ka pattern kya hai?",
+     "hi": "क्षेत्रीय ग्रामीण बैंकों की हिस्सेदारी का पैटर्न क्या है?"
+    }
+   },
+   "order": 1,
+   "sections": [
+    {
+     "label": {
+      "en": "Banking",
+      "hg": "Banking",
+      "hi": "बैंकिंग"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Regional Rural Banks (RRBs)",
+        "hg": "Regional Rural Banks (RRBs)",
+        "hi": "क्षेत्रीय ग्रामीण बैंक (RRB)"
+       },
+       "value": {
+        "en": "28 now; earlier 43. 'One State–One RRB' consolidation from 1 May 2025.",
+        "hg": "Ab 28; pehle 43. 'One State–One RRB' vilay 1 May 2025 se.",
+        "hi": "अब 28; पहले 43। 'एक राज्य–एक RRB' विलय 1 मई 2025 से।"
+       }
+      },
+      {
+       "name": {
+        "en": "RRB shareholding",
+        "hg": "RRB shareholding",
+        "hi": "RRB हिस्सेदारी"
+       },
+       "value": {
+        "en": "Centre 50% : Sponsor Bank 35% : State Government 15%.",
+        "hg": "Kendra 50% : Sponsor Bank 35% : Rajya Sarkar 15%.",
+        "hi": "केंद्र 50% : प्रायोजक बैंक 35% : राज्य सरकार 15%।"
+       }
+      },
+      {
+       "name": {
+        "en": "First RRB",
+        "hg": "First RRB",
+        "hi": "पहला RRB"
+       },
+       "value": {
+        "en": "Prathama Bank, 2 October 1975 (HQ Moradabad, sponsor Syndicate Bank). Five RRBs started that day.",
+        "hg": "Prathama Bank, 2 October 1975 (HQ Moradabad, sponsor Syndicate Bank). Usi din kul 5 RRB bane.",
+        "hi": "प्रथमा बैंक, 2 अक्टूबर 1975 (मुख्यालय मुरादाबाद, प्रायोजक सिंडिकेट बैंक)। उसी दिन कुल 5 RRB बने।"
+       }
+      },
+      {
+       "name": {
+        "en": "Brass City",
+        "hg": "Brass City",
+        "hi": "पीतल नगरी"
+       },
+       "value": {
+        "en": "Moradabad (Peetal Nagri).",
+        "hg": "Moradabad (Peetal Nagri).",
+        "hi": "मुरादाबाद (पीतल नगरी)।"
+       }
+      },
+      {
+       "name": {
+        "en": "SIDBI",
+        "hg": "SIDBI",
+        "hi": "SIDBI"
+       },
+       "value": {
+        "en": "Headquarters Lucknow; established 2 April 1990.",
+        "hg": "Mukhyalaya Lucknow; sthapna 2 April 1990.",
+        "hi": "मुख्यालय लखनऊ; स्थापना 2 अप्रैल 1990।"
+       }
+      },
+      {
+       "name": {
+        "en": "UPI operator and launch",
+        "hg": "UPI operator and launch",
+        "hi": "UPI संचालक और शुरुआत"
+       },
+       "value": {
+        "en": "NPCI operates UPI; launched in 2016. UPI ID is called VPA (Virtual Payment Address).",
+        "hg": "NPCI UPI chalata hai; shuruaat 2016 me. UPI ID ko VPA (Virtual Payment Address) kehte hain.",
+        "hi": "NPCI UPI चलाता है; शुरुआत 2016 में। UPI ID को VPA (वर्चुअल पेमेंट एड्रेस) कहते हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "IMPS",
+        "hg": "IMPS",
+        "hi": "IMPS"
+       },
+       "value": {
+        "en": "Immediate Payment Service, launched 2010 by NPCI. UPI is built on IMPS infrastructure.",
+        "hg": "Immediate Payment Service, NPCI ne 2010 me shuru kiya. UPI IMPS ke dhaanche par bana hai.",
+        "hi": "इमीडिएट पेमेंट सर्विस, NPCI ने 2010 में शुरू किया। UPI IMPS के ढाँचे पर बना है।"
+       }
+      },
+      {
+       "name": {
+        "en": "NPCI",
+        "hg": "NPCI",
+        "hi": "NPCI"
+       },
+       "value": {
+        "en": "National Payments Corporation of India, established 2008.",
+        "hg": "National Payments Corporation of India, sthapna 2008.",
+        "hi": "नेशनल पेमेंट्स कॉर्पोरेशन ऑफ़ इंडिया, स्थापना 2008।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Government Schemes",
+      "hg": "Sarkari Yojanayein",
+      "hi": "सरकारी योजनाएँ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "PMJDY",
+        "hg": "PMJDY",
+        "hi": "PMJDY"
+       },
+       "value": {
+        "en": "Pradhan Mantri Jan Dhan Yojana, launched 28 August 2014. Tagline: 'Mera Khata, Bhagya Vidhata'.",
+        "hg": "Pradhan Mantri Jan Dhan Yojana, shuruaat 28 August 2014. Tagline: 'Mera Khata, Bhagya Vidhata'.",
+        "hi": "प्रधानमंत्री जन धन योजना, शुरुआत 28 अगस्त 2014। टैगलाइन: 'मेरा खाता, भाग्य विधाता'।"
+       }
+      },
+      {
+       "name": {
+        "en": "PM SVANidhi",
+        "hg": "PM SVANidhi",
+        "hi": "PM SVANidhi"
+       },
+       "value": {
+        "en": "PM Street Vendor's AtmaNirbhar Nidhi, launched 1 June 2020. Ministry: Housing and Urban Affairs (MoHUA).",
+        "hg": "PM Street Vendor's AtmaNirbhar Nidhi, shuruaat 1 June 2020. Mantralaya: Awas aur Shahari Mamle (MoHUA).",
+        "hi": "PM स्ट्रीट वेंडर आत्मनिर्भर निधि, शुरुआत 1 जून 2020। मंत्रालय: आवास और शहरी मामले (MoHUA)।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Economy",
+      "hg": "Arthavyavastha",
+      "hi": "अर्थव्यवस्था"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "FCNR",
+        "hg": "FCNR",
+        "hi": "FCNR"
+       },
+       "value": {
+        "en": "Foreign Currency Non-Resident. FCNR(B) term deposit tenure 1–5 years.",
+        "hg": "Foreign Currency Non-Resident. FCNR(B) term deposit avadhi 1–5 saal.",
+        "hi": "फ़ॉरेन करेंसी नॉन-रेज़िडेंट। FCNR(B) सावधि जमा अवधि 1–5 साल।"
+       }
+      },
+      {
+       "name": {
+        "en": "ADB Chennai water loan",
+        "hg": "ADB Chennai water loan",
+        "hi": "ADB चेन्नई जल ऋण"
+       },
+       "value": {
+        "en": "USD 230 million for the Chennai Climate-Resilient Water Security and Sewerage Project (approved July 2026).",
+        "hg": "Chennai Climate-Resilient Water Security and Sewerage Project ke liye USD 230 million (July 2026 me manzoor).",
+        "hi": "चेन्नई क्लाइमेट-रेज़िलिएंट वॉटर सिक्योरिटी एंड सीवरेज परियोजना के लिए USD 230 मिलियन (जुलाई 2026 में मंज़ूर)।"
+       }
+      },
+      {
+       "name": {
+        "en": "IDFC FIRST foreign currency bond",
+        "hg": "IDFC FIRST foreign currency bond",
+        "hi": "IDFC FIRST विदेशी मुद्रा बॉन्ड"
+       },
+       "value": {
+        "en": "USD 500 million, 3-year tenure (2026, via GIFT City IFSC unit).",
+        "hg": "USD 500 million, 3 saal avadhi (2026, GIFT City IFSC unit se).",
+        "hi": "USD 500 मिलियन, 3 साल अवधि (2026, GIFT सिटी IFSC इकाई से)।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Space",
+      "hg": "Antariksh",
+      "hi": "अंतरिक्ष"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "National Space Day",
+        "hg": "National Space Day",
+        "hi": "राष्ट्रीय अंतरिक्ष दिवस"
+       },
+       "value": {
+        "en": "23 August — Chandrayaan-3 landed on 23 August 2023 at Shiv Shakti Point.",
+        "hg": "23 August — Chandrayaan-3 23 August 2023 ko Shiv Shakti Point par utra tha.",
+        "hi": "23 अगस्त — चंद्रयान-3 23 अगस्त 2023 को शिव शक्ति बिंदु पर उतरा था।"
+       }
+      },
+      {
+       "name": {
+        "en": "Sagittarius A*",
+        "hg": "Sagittarius A*",
+        "hi": "सैजिटेरियस A*"
+       },
+       "value": {
+        "en": "The supermassive black hole at the centre of our Milky Way galaxy.",
+        "hg": "Hamari Milky Way galaxy ke kendra me sthit vishal black hole.",
+        "hi": "हमारी मिल्की वे आकाशगंगा के केंद्र में स्थित विशाल ब्लैक होल।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Awards",
+      "hg": "Puraskar",
+      "hi": "पुरस्कार"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "47th Sarala Award (2026)",
+        "hg": "47th Sarala Award (2026)",
+        "hi": "47वाँ सरला पुरस्कार (2026)"
+       },
+       "value": {
+        "en": "Ashutosh Parida, for the Odia poetry collection 'Bishwas De Pruthwi'.",
+        "hg": "Ashutosh Parida, Odia kavita sangrah 'Bishwas De Pruthwi' ke liye.",
+        "hi": "आशुतोष परिडा, ओडिया कविता संग्रह 'विश्वास दे पृथ्वी' के लिए।"
+       }
+      },
+      {
+       "name": {
+        "en": "60th Jnanpith Award (2025)",
+        "hg": "60th Jnanpith Award (2025)",
+        "hi": "60वाँ ज्ञानपीठ पुरस्कार (2025)"
+       },
+       "value": {
+        "en": "R. Vairamuthu (Tamil). Award year 2025, announced in 2026.",
+        "hg": "R. Vairamuthu (Tamil). Puraskar varsh 2025, ghoshna 2026 me.",
+        "hi": "आर. वैरामुथु (तमिल)। पुरस्कार वर्ष 2025, घोषणा 2026 में।"
+       }
+      },
+      {
+       "name": {
+        "en": "Saraswati Samman (2025)",
+        "hg": "Saraswati Samman (2025)",
+        "hi": "सरस्वती सम्मान (2025)"
+       },
+       "value": {
+        "en": "Ramkumar Mukhopadhyay, for the Bengali novel 'Hara Parbati Katha' (35th).",
+        "hg": "Ramkumar Mukhopadhyay, Bangla upanyas 'Hara Parbati Katha' ke liye (35vaan).",
+        "hi": "रामकुमार मुखोपाध्याय, बांग्ला उपन्यास 'हारा पार्वती कथा' के लिए (35वाँ)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Lokmanya Tilak National Award (2026)",
+        "hg": "Lokmanya Tilak National Award (2026)",
+        "hi": "लोकमान्य तिलक राष्ट्रीय पुरस्कार (2026)"
+       },
+       "value": {
+        "en": "Ajit Doval.",
+        "hg": "Ajit Doval.",
+        "hi": "अजित डोभाल।"
+       }
+      },
+      {
+       "name": {
+        "en": "Dirac Medal (2026)",
+        "hg": "Dirac Medal (2026)",
+        "hi": "डिराक पदक (2026)"
+       },
+       "value": {
+        "en": "Deepak Dhar — only the second Indian after Ashoke Sen.",
+        "hg": "Deepak Dhar — Ashoke Sen ke baad dusre Bharatiya.",
+        "hi": "दीपक धर — अशोक सेन के बाद दूसरे भारतीय।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Agriculture",
+      "hg": "Krishi",
+      "hi": "कृषि"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Digital Soil Texture Map",
+        "hg": "Digital Soil Texture Map",
+        "hi": "डिजिटल मृदा बनावट मानचित्र"
+       },
+       "value": {
+        "en": "India's first, released 16 July 2026 by ICAR–NBSS&LUP, Nagpur (1-hectare resolution).",
+        "hg": "Bharat ka pehla, 16 July 2026 ko ICAR–NBSS&LUP, Nagpur ne jaari kiya (1-hectare resolution).",
+        "hi": "भारत का पहला, 16 जुलाई 2026 को ICAR–NBSS&LUP, नागपुर ने जारी किया (1-हेक्टेयर रिज़ॉल्यूशन)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Sugarcane production",
+        "hg": "Sugarcane production",
+        "hi": "गन्ना उत्पादन"
+       },
+       "value": {
+        "en": "Uttar Pradesh is No. 1, Maharashtra No. 2 in cane production. (In sugar production Maharashtra led in 2025–26 — do not mix the two.)",
+        "hg": "Ganna utpadan me Uttar Pradesh No. 1, Maharashtra No. 2. (Chini utpadan me 2025–26 me Maharashtra aage raha — dono ko mat milao.)",
+        "hi": "गन्ना उत्पादन में उत्तर प्रदेश नंबर 1, महाराष्ट्र नंबर 2। (चीनी उत्पादन में 2025–26 में महाराष्ट्र आगे रहा — दोनों को मत मिलाओ।)"
+       }
+      },
+      {
+       "name": {
+        "en": "Maize research institute",
+        "hg": "Maize research institute",
+        "hi": "मक्का अनुसंधान संस्थान"
+       },
+       "value": {
+        "en": "ICAR–Indian Institute of Maize Research (IIMR), Ludhiana.",
+        "hg": "ICAR–Indian Institute of Maize Research (IIMR), Ludhiana.",
+        "hi": "ICAR–भारतीय मक्का अनुसंधान संस्थान (IIMR), लुधियाना।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Sports",
+      "hg": "Khel",
+      "hi": "खेल"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Durand Cup",
+        "hg": "Durand Cup",
+        "hi": "डूरंड कप"
+       },
+       "value": {
+        "en": "Football. East Bengal won the 135th edition in 2026 (beat Mohun Bagan 4–1 in the final).",
+        "hg": "Football. East Bengal ne 2026 me 135vaan sanskaran jeeta (final me Mohun Bagan ko 4–1 haraya).",
+        "hi": "फ़ुटबॉल। ईस्ट बंगाल ने 2026 में 135वाँ संस्करण जीता (फ़ाइनल में मोहन बागान को 4–1 हराया)।"
+       }
+      },
+      {
+       "name": {
+        "en": "BWF",
+        "hg": "BWF",
+        "hi": "BWF"
+       },
+       "value": {
+        "en": "Badminton World Federation. HQ Kuala Lumpur, founded 1934, renamed from IBF in 2006.",
+        "hg": "Badminton World Federation. HQ Kuala Lumpur, sthapna 1934, 2006 me IBF se naam badla.",
+        "hi": "बैडमिंटन वर्ल्ड फ़ेडरेशन। मुख्यालय कुआलालंपुर, स्थापना 1934, 2006 में IBF से नाम बदला।"
+       }
+      },
+      {
+       "name": {
+        "en": "India Open 2028",
+        "hg": "India Open 2028",
+        "hi": "इंडिया ओपन 2028"
+       },
+       "value": {
+        "en": "Badminton (BWF Super 750) will be held in Guwahati in January 2028, shifting from Delhi for one year.",
+        "hg": "Badminton (BWF Super 750) January 2028 me Guwahati me hoga, ek saal ke liye Delhi se hata.",
+        "hi": "बैडमिंटन (BWF सुपर 750) जनवरी 2028 में गुवाहाटी में होगा, एक साल के लिए दिल्ली से हटा।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "RRB order trap: Centre 50 : Sponsor 35 : State 15 — sponsor comes before state.",
+     "Jnanpith (60th) and Saraswati Samman are 2025 awards announced in 2026; Sarala, Tilak and Dirac are 2026 awards.",
+     "Sugarcane: UP No. 1 in cane, Maharashtra led in sugar (2025–26) — the classic swap.",
+     "NPCI family: NPCI 2008 → IMPS 2010 → UPI 2016, and UPI ID = VPA."
+    ],
+    "hg": [
+     "RRB kram ka jaal: Kendra 50 : Sponsor 35 : Rajya 15 — sponsor rajya se pehle aata hai.",
+     "Jnanpith (60vaan) aur Saraswati Samman 2025 ke puraskar hain, ghoshna 2026 me; Sarala, Tilak aur Dirac 2026 ke hain.",
+     "Ganna: UP ganna me No. 1, Maharashtra chini me aage (2025–26) — classic ulta-phulta.",
+     "NPCI parivaar: NPCI 2008 → IMPS 2010 → UPI 2016, aur UPI ID = VPA."
+    ],
+    "hi": [
+     "RRB क्रम का जाल: केंद्र 50 : प्रायोजक 35 : राज्य 15 — प्रायोजक राज्य से पहले आता है।",
+     "ज्ञानपीठ (60वाँ) और सरस्वती सम्मान 2025 के पुरस्कार हैं, घोषणा 2026 में; सरला, तिलक और डिराक 2026 के हैं।",
+     "गन्ना: UP गन्ने में नंबर 1, महाराष्ट्र चीनी में आगे (2025–26) — क्लासिक उलट-पुलट।",
+     "NPCI परिवार: NPCI 2008 → IMPS 2010 → UPI 2016, और UPI ID = VPA।"
+    ]
+   },
+   "title": {
+    "en": "One-Liner Revision — All Major Topics",
+    "hg": "One-Liner Revision — Sab Bade Topic",
+    "hi": "वन-लाइनर पुनरावृत्ति — सब बड़े विषय"
+   },
+   "trick": {
+    "en": "NPCI 2008, IMPS 2010, UPI 2016. RRB: Centre 50, Sponsor 35, State 15.",
+    "hg": "NPCI 2008, IMPS 2010, UPI 2016. RRB: Kendra 50, Sponsor 35, Rajya 15.",
+    "hi": "NPCI 2008, IMPS 2010, UPI 2016। RRB: केंद्र 50, प्रायोजक 35, राज्य 15।"
+   }
+  }
+ ],
+ "schemes": [
+  {
+   "category": {
+    "en": "Govt Scheme",
+    "hg": "Sarkari Yojana",
+    "hi": "सरकारी योजना"
+   },
+   "date": "2026-12-31",
+   "id": "sarthak-pds",
+   "intro": {
+    "en": "The ration shop system gets money plus technology: assured support for moving foodgrains and paying fair price shop dealers, and a smart digital PDS across all 36 states and UTs.",
+    "hg": "Ration dukaan vyavastha ko paisa aur technology dono milte hain: anaaj dhone aur uchit moolya dukaan ke vyapariyon ko bhugtan ka pakka sahara, aur sab 36 rajya/UT me smart digital PDS.",
+    "hi": "राशन दुकान व्यवस्था को पैसा और प्रौद्योगिकी दोनों मिलते हैं: अनाज ढोने और उचित मूल्य दुकान के व्यापारियों को भुगतान का पक्का सहारा, और सब 36 राज्य/UT में स्मार्ट डिजिटल PDS।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ ₹25,530 crore for five years up to 31 March 2031, approved by CCEA on 27 May 2026.",
+      "✗ ₹10,000 crore for 3 years is not this scheme's figure.",
+      "✗ The amount is right but duration is 5 years, not 10.",
+      "✗ ₹50,000 crore doubles the actual outlay.",
+      "★ Extra: SARTHAK-PDS merges NFSA assistance and SMART-PDS under one umbrella."
+     ],
+     "hg": [
+      "✓ ₹25,530 crore paanch saal ke liye 31 March 2031 tak, CCEA manzoori 27 May 2026.",
+      "✗ ₹10,000 crore 3 saal is yojana ka ank nahi hai.",
+      "✗ Rakam sahi hai par avadhi 5 saal hai, 10 nahi.",
+      "✗ ₹50,000 crore asal parivyay ka doguna hai.",
+      "★ Extra: SARTHAK-PDS NFSA sahayata aur SMART-PDS ko ek chhatri ke neeche jodta hai."
+     ],
+     "hi": [
+      "✓ ₹25,530 करोड़ पाँच साल के लिए 31 मार्च 2031 तक, CCEA मंज़ूरी 27 मई 2026।",
+      "✗ ₹10,000 करोड़ 3 साल इस योजना का अंक नहीं है।",
+      "✗ रकम सही है पर अवधि 5 साल है, 10 नहीं।",
+      "✗ ₹50,000 करोड़ असल परिव्यय का दोगुना है।",
+      "★ अतिरिक्त: SARTHAK-PDS NFSA सहायता और SMART-PDS को एक छतरी के नीचे जोड़ता है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹25,530 crore, 5 years up to 31 March 2031",
+      "hg": "₹25,530 crore, 5 saal 31 March 2031 tak",
+      "hi": "₹25,530 करोड़, 5 साल 31 मार्च 2031 तक"
+     },
+     {
+      "en": "₹10,000 crore, 3 years",
+      "hg": "₹10,000 crore, 3 saal",
+      "hi": "₹10,000 करोड़, 3 साल"
+     },
+     {
+      "en": "₹25,530 crore, 10 years",
+      "hg": "₹25,530 crore, 10 saal",
+      "hi": "₹25,530 करोड़, 10 साल"
+     },
+     {
+      "en": "₹50,000 crore, 5 years",
+      "hg": "₹50,000 crore, 5 saal",
+      "hi": "₹50,000 करोड़, 5 साल"
+     }
+    ],
+    "question": {
+     "en": "What is the central outlay and duration of the SARTHAK-PDS scheme?",
+     "hg": "SARTHAK-PDS yojana ka kendriya parivyay aur avadhi kya hai?",
+     "hi": "SARTHAK-PDS योजना का केंद्रीय परिव्यय और अवधि क्या है?"
+    }
+   },
+   "order": 1,
+   "sections": [
+    {
+     "label": {
+      "en": "Scheme at a glance",
+      "hg": "Yojana ek nazar me",
+      "hi": "योजना एक नज़र में"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Full name",
+        "hg": "Full name",
+        "hi": "पूरा नाम"
+       },
+       "value": {
+        "en": "Scheme for Assistance in Ration Transport and Handling-Income with Automation in PDS.",
+        "hg": "Scheme for Assistance in Ration Transport and Handling-Income with Automation in PDS.",
+        "hi": "स्कीम फ़ॉर असिस्टेंस इन राशन ट्रांसपोर्ट एंड हैंडलिंग-इनकम विद ऑटोमेशन इन PDS।"
+       }
+      },
+      {
+       "name": {
+        "en": "Approved by",
+        "hg": "Approved by",
+        "hi": "मंज़ूरी किसने दी"
+       },
+       "value": {
+        "en": "Cabinet Committee on Economic Affairs (CCEA), chaired by the Prime Minister, on 27 May 2026.",
+        "hg": "Aarthik Mamlo ki Cabinet Samiti (CCEA) ne, Pradhan Mantri ki adhyakshata me, 27 May 2026 ko.",
+        "hi": "आर्थिक मामलों की कैबिनेट समिति (CCEA) ने, प्रधानमंत्री की अध्यक्षता में, 27 मई 2026 को।"
+       }
+      },
+      {
+       "name": {
+        "en": "Central outlay",
+        "hg": "Central outlay",
+        "hi": "केंद्रीय परिव्यय"
+       },
+       "value": {
+        "en": "₹25,530 crore as Central share.",
+        "hg": "₹25,530 crore kendriya hissa.",
+        "hi": "₹25,530 करोड़ केंद्रीय हिस्सा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Duration",
+        "hg": "Duration",
+        "hi": "अवधि"
+       },
+       "value": {
+        "en": "Five years, up to 31 March 2031 (16th Finance Commission award period).",
+        "hg": "Paanch saal, 31 March 2031 tak (16vein Vittta Aayog ki avadhi).",
+        "hi": "पाँच साल, 31 मार्च 2031 तक (16वें वित्त आयोग की अवधि)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Ministry",
+        "hg": "Ministry",
+        "hi": "मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Consumer Affairs, Food and Public Distribution (Department of Food and Public Distribution implements).",
+        "hg": "Upbhokta Mamle, Khadya aur Sarvajanik Vitaran Mantralaya (Khadya aur Sarvajanik Vitaran Vibhag lagu karta hai).",
+        "hi": "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय (खाद्य और सार्वजनिक वितरण विभाग लागू करता है)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Coverage",
+        "hg": "Coverage",
+        "hi": "कवरेज"
+       },
+       "value": {
+        "en": "81.35 crore NFSA beneficiaries across all 36 states and Union Territories.",
+        "hg": "Sab 36 rajya aur kendra shasit pradeshon me 81.35 crore NFSA labharthi.",
+        "hi": "सब 36 राज्य और केंद्र शासित प्रदेशों में 81.35 करोड़ NFSA लाभार्थी।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Two schemes merged into one umbrella",
+      "hg": "Do yojanayein ek chhatri ke neeche",
+      "hi": "दो योजनाएँ एक छतरी के नीचे"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Merged scheme 1",
+        "hg": "Merged scheme 1",
+        "hi": "विलय योजना 1"
+       },
+       "value": {
+        "en": "Assistance to State Agencies for intra-state movement of foodgrains and Fair Price Shop (FPS) dealers' margin under NFSA, 2013.",
+        "hg": "NFSA, 2013 ke tahat rajya ke andar anaaj dhone aur Uchit Moolya Dukaan (FPS) vyapariyon ke margin ke liye rajya agencies ko sahayata.",
+        "hi": "NFSA, 2013 के तहत राज्य के अंदर अनाज ढोने और उचित मूल्य दुकान (FPS) व्यापारियों के मार्जिन के लिए राज्य एजेंसियों को सहायता।"
+       }
+      },
+      {
+       "name": {
+        "en": "Merged scheme 2",
+        "hg": "Merged scheme 2",
+        "hi": "विलय योजना 2"
+       },
+       "value": {
+        "en": "SMART-PDS: Scheme for Modernization and Reforms through Technology in Public Distribution System.",
+        "hg": "SMART-PDS: Sarvajanik Vitaran Pranali me Technology dwara Aadhunikikaran aur Sudhaar Yojana.",
+        "hi": "SMART-PDS: सार्वजनिक वितरण प्रणाली में प्रौद्योगिकी द्वारा आधुनिकीकरण और सुधार योजना।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Key features and significance",
+      "hg": "Mukhya visheshtayein aur mahatva",
+      "hi": "मुख्य विशेषताएँ और महत्व"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Assured financial support",
+        "hg": "Assured financial support",
+        "hi": "पक्का वित्तीय सहारा"
+       },
+       "value": {
+        "en": "Central assistance norms revised for intra-state movement, handling of foodgrains and FPS dealers' margin — higher dealer commission.",
+        "hg": "Rajya ke andar dhulai, anaaj sambhalne aur FPS vyapari margin ke liye kendriya sahayata ke maan badle gaye — vyapari commission zyada.",
+        "hi": "राज्य के अंदर ढुलाई, अनाज सँभालने और FPS व्यापारी मार्जिन के लिए केंद्रीय सहायता के मान बदले गए — व्यापारी कमीशन ज़्यादा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Technology push",
+        "hg": "Technology push",
+        "hi": "प्रौद्योगिकी पर ज़ोर"
+       },
+       "value": {
+        "en": "AI, Machine Learning, Natural Language Processing and Blockchain to optimise PDS operations, cut leakages and ensure transparency.",
+        "hg": "PDS sanchalan behtar karne, risaav rokne aur pardarshita ke liye AI, Machine Learning, Natural Language Processing aur Blockchain.",
+        "hi": "PDS संचालन बेहतर करने, रिसाव रोकने और पारदर्शिता के लिए AI, मशीन लर्निंग, नेचुरल लैंग्वेज प्रोसेसिंग और ब्लॉकचेन।"
+       }
+      },
+      {
+       "name": {
+        "en": "Last-mile delivery",
+        "hg": "Last-mile delivery",
+        "hi": "अंतिम छोर तक पहुँच"
+       },
+       "value": {
+        "en": "Unified, citizen-centric, interoperable PDS architecture — from beneficiary identification to transport to citizen feedback.",
+        "hg": "Ekikrit, nagrik-kendrit, aapas me judne wala PDS dhaancha — labharthi pehchan se dhulai aur nagrik pratikriya tak.",
+        "hi": "एकीकृत, नागरिक-केंद्रित, आपस में जुड़ने वाला PDS ढाँचा — लाभार्थी पहचान से ढुलाई और नागरिक प्रतिक्रिया तक।"
+       }
+      },
+      {
+       "name": {
+        "en": "Legal backbone",
+        "hg": "Legal backbone",
+        "hi": "कानूनी आधार"
+       },
+       "value": {
+        "en": "Strengthens the National Food Security Act, 2013 (NFSA) commitment of subsidised foodgrains.",
+        "hg": "Rashtriya Khadya Suraksha Adhiniyam, 2013 (NFSA) ke sasti anaaj wale vaade ko majboot karta hai.",
+        "hi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 (NFSA) के सस्ते अनाज वाले वादे को मज़बूत करता है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "SARTHAK-PDS = ₹25,530 crore, 5 years, till 31 March 2031, approved by CCEA on 27 May 2026.",
+     "It merges two schemes: NFSA movement/FPS margin assistance + SMART-PDS technology reforms.",
+     "81.35 crore beneficiaries, 36 states/UTs — the NFSA numbers examiners pair with this scheme.",
+     "Technology trio to remember: AI/ML, NLP and Blockchain in ration distribution."
+    ],
+    "hg": [
+     "SARTHAK-PDS = ₹25,530 crore, 5 saal, 31 March 2031 tak, CCEA manzoori 27 May 2026.",
+     "Ye do yojanaon ka vilay hai: NFSA dhulai/FPS margin sahayata + SMART-PDS technology sudhaar.",
+     "81.35 crore labharthi, 36 rajya/UT — ye NFSA wale ank examiner is yojana ke saath jodta hai.",
+     "Technology tikdi yaad rakho: ration vitaran me AI/ML, NLP aur Blockchain."
+    ],
+    "hi": [
+     "SARTHAK-PDS = ₹25,530 करोड़, 5 साल, 31 मार्च 2031 तक, CCEA मंज़ूरी 27 मई 2026।",
+     "यह दो योजनाओं का विलय है: NFSA ढुलाई/FPS मार्जिन सहायता + SMART-PDS प्रौद्योगिकी सुधार।",
+     "81.35 करोड़ लाभार्थी, 36 राज्य/UT — ये NFSA वाले अंक परीक्षक इस योजना के साथ जोड़ता है।",
+     "प्रौद्योगिकी तिकड़ी याद रखो: राशन वितरण में AI/ML, NLP और ब्लॉकचेन।"
+    ]
+   },
+   "title": {
+    "en": "SARTHAK-PDS Scheme — ₹25,530 Crore for Food Distribution",
+    "hg": "SARTHAK-PDS Yojana — Khadya Vitaran ke liye ₹25,530 Crore",
+    "hi": "SARTHAK-PDS योजना — खाद्य वितरण के लिए ₹25,530 करोड़"
+   },
+   "trick": {
+    "en": "SARTHAK = 25,530 crore, 2031 tak, 81.35 crore log. Paisa + technology, ration smart.",
+    "hg": "SARTHAK = 25,530 crore, 2031 tak, 81.35 crore log. Paisa + technology, ration smart.",
+    "hi": "SARTHAK = 25,530 करोड़, 2031 तक, 81.35 करोड़ लोग। पैसा + प्रौद्योगिकी, राशन स्मार्ट।"
+   }
+  }
+ ],
+ "static": [
+  {
+   "category": {
+    "en": "Static GK",
+    "hg": "Static GK",
+    "hi": "स्थैतिक GK"
+   },
+   "date": "2026-12-31",
+   "id": "famous-nicknames",
+   "intro": {
+    "en": "The nicknames examiners love to ask — world, India and more, in one list.",
+    "hg": "Exam me sabse zyada puche jaane wale upnaam — world, India aur bhi, ek hi list me.",
+    "hi": "परीक्षा में सबसे ज़्यादा पूछे जाने वाले उपनाम — विश्व, भारत और अन्य, एक ही सूची में।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Laos — its old name Lan Xang means a million elephants.",
+      "✗ Thailand is the Land of White Elephants and Smiles.",
+      "✗ Myanmar is the Land of Golden Pagodas.",
+      "✗ Bhutan is the Land of the Thunder Dragon.",
+      "★ Extra: Finland is the Land of a Thousand Lakes — thousand belongs to lakes, million to elephants."
+     ],
+     "hg": [
+      "✓ Laos — uska purana naam Lan Xang matlab das lakh haathi.",
+      "✗ Thailand Land of White Elephants aur Smiles hai.",
+      "✗ Myanmar Land of Golden Pagodas hai.",
+      "✗ Bhutan Land of the Thunder Dragon hai.",
+      "★ Extra: Finland Land of a Thousand Lakes hai — thousand lakes ka, million haathiyon ka."
+     ],
+     "hi": [
+      "✓ लाओस — उसका पुराना नाम लान सांग का मतलब दस लाख हाथी है।",
+      "✗ थाईलैंड सफ़ेद हाथियों और मुस्कानों की भूमि है।",
+      "✗ म्यांमार सुनहरे पगोडों की भूमि है।",
+      "✗ भूटान गरजते ड्रैगन की भूमि है।",
+      "★ अतिरिक्त: फ़िनलैंड हज़ार झीलों की भूमि है — हज़ार झीलों का, दस लाख हाथियों का।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Thailand",
+      "hg": "Thailand",
+      "hi": "Thailand"
+     },
+     {
+      "en": "Laos",
+      "hg": "Laos",
+      "hi": "Laos"
+     },
+     {
+      "en": "Myanmar",
+      "hg": "Myanmar",
+      "hi": "Myanmar"
+     },
+     {
+      "en": "Bhutan",
+      "hg": "Bhutan",
+      "hi": "Bhutan"
+     }
+    ],
+    "question": {
+     "en": "Which country is called the Land of a Million Elephants?",
+     "hg": "Kis desh ko Land of a Million Elephants kaha jata hai?",
+     "hi": "किस देश को दस लाख हाथियों की भूमि कहा जाता है?"
+    }
+   },
+   "order": 1,
+   "sections": [
+    {
+     "label": {
+      "en": "World — Important",
+      "hg": "World — Important",
+      "hi": "विश्व — महत्वपूर्ण"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Japan",
+        "hg": "Japan",
+        "hi": "जापान"
+       },
+       "value": {
+        "en": "Land of the Rising Sun",
+        "hg": "Land of the Rising Sun",
+        "hi": "उगते सूरज की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Norway",
+        "hg": "Norway",
+        "hi": "नॉर्वे"
+       },
+       "value": {
+        "en": "Land of the Midnight Sun",
+        "hg": "Land of the Midnight Sun",
+        "hi": "मध्यरात्रि के सूरज की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Finland",
+        "hg": "Finland",
+        "hi": "फ़िनलैंड"
+       },
+       "value": {
+        "en": "Land of a Thousand Lakes",
+        "hg": "Land of a Thousand Lakes",
+        "hi": "हज़ार झीलों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "South Korea",
+        "hg": "South Korea",
+        "hi": "दक्षिण कोरिया"
+       },
+       "value": {
+        "en": "Land of the Morning Calm",
+        "hg": "Land of the Morning Calm",
+        "hi": "सुबह की शांति की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Myanmar",
+        "hg": "Myanmar",
+        "hi": "म्यांमार"
+       },
+       "value": {
+        "en": "Land of Golden Pagodas",
+        "hg": "Land of Golden Pagodas",
+        "hi": "सुनहरे पगोडों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Bhutan",
+        "hg": "Bhutan",
+        "hi": "भूटान"
+       },
+       "value": {
+        "en": "Land of the Thunder Dragon",
+        "hg": "Land of the Thunder Dragon",
+        "hi": "गरजते ड्रैगन की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Thailand",
+        "hg": "Thailand",
+        "hi": "थाईलैंड"
+       },
+       "value": {
+        "en": "Land of White Elephants / Land of Smiles",
+        "hg": "Land of White Elephants / Land of Smiles",
+        "hi": "सफ़ेद हाथियों की भूमि / मुस्कानों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "New Zealand",
+        "hg": "New Zealand",
+        "hi": "न्यूज़ीलैंड"
+       },
+       "value": {
+        "en": "Land of the Long White Cloud",
+        "hg": "Land of the Long White Cloud",
+        "hi": "लंबे सफ़ेद बादल की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Australia",
+        "hg": "Australia",
+        "hi": "ऑस्ट्रेलिया"
+       },
+       "value": {
+        "en": "Land of Kangaroos / Land of the Golden Fleece",
+        "hg": "Land of Kangaroos / Land of the Golden Fleece",
+        "hi": "कंगारुओं की भूमि / सुनहरी ऊन की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Canada",
+        "hg": "Canada",
+        "hi": "कनाडा"
+       },
+       "value": {
+        "en": "Land of the Maple Leaf",
+        "hg": "Land of the Maple Leaf",
+        "hi": "मेपल पत्ते की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Netherlands",
+        "hg": "Netherlands",
+        "hi": "नीदरलैंड"
+       },
+       "value": {
+        "en": "Land of Windmills and Tulips",
+        "hg": "Land of Windmills and Tulips",
+        "hi": "पवनचक्कियों और ट्यूलिप की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Laos",
+        "hg": "Laos",
+        "hi": "लाओस"
+       },
+       "value": {
+        "en": "Land of a Million Elephants",
+        "hg": "Land of a Million Elephants",
+        "hi": "दस लाख हाथियों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Albania",
+        "hg": "Albania",
+        "hi": "अल्बानिया"
+       },
+       "value": {
+        "en": "Land of the Eagles",
+        "hg": "Land of the Eagles",
+        "hi": "बाज़ों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Argentina",
+        "hg": "Argentina",
+        "hi": "अर्जेंटीना"
+       },
+       "value": {
+        "en": "Land of Silver",
+        "hg": "Land of Silver",
+        "hi": "चाँदी की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Mongolia",
+        "hg": "Mongolia",
+        "hi": "मंगोलिया"
+       },
+       "value": {
+        "en": "Land of the Eternal Blue Sky",
+        "hg": "Land of the Eternal Blue Sky",
+        "hi": "अनंत नीले आसमान की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Vietnam",
+        "hg": "Vietnam",
+        "hi": "वियतनाम"
+       },
+       "value": {
+        "en": "Land of the Blue Dragon",
+        "hg": "Land of the Blue Dragon",
+        "hi": "नीले ड्रैगन की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Antigua and Barbuda",
+        "hg": "Antigua and Barbuda",
+        "hi": "एंटीगुआ और बारबुडा"
+       },
+       "value": {
+        "en": "Land of 365 Beaches",
+        "hg": "Land of 365 Beaches",
+        "hi": "365 समुद्र तटों की भूमि"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "India — Important",
+      "hg": "India — Important",
+      "hi": "भारत — महत्वपूर्ण"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Bihar",
+        "hg": "Bihar",
+        "hi": "बिहार"
+       },
+       "value": {
+        "en": "Land of Monasteries (Vihara)",
+        "hg": "Land of Monasteries (Vihara)",
+        "hi": "मठों की भूमि (विहार)"
+       }
+      },
+      {
+       "name": {
+        "en": "Manipur",
+        "hg": "Manipur",
+        "hi": "मणिपुर"
+       },
+       "value": {
+        "en": "Land of Jewels",
+        "hg": "Land of Jewels",
+        "hi": "रत्नों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttarakhand",
+        "hg": "Uttarakhand",
+        "hi": "उत्तराखंड"
+       },
+       "value": {
+        "en": "Devbhoomi — Land of the Gods",
+        "hg": "Devbhoomi — Land of the Gods",
+        "hi": "देवभूमि — देवताओं की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Himachal Pradesh",
+        "hg": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+       },
+       "value": {
+        "en": "Devbhoomi — Land of the Gods",
+        "hg": "Devbhoomi — Land of the Gods",
+        "hi": "देवभूमि — देवताओं की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Punjab",
+        "hg": "Punjab",
+        "hi": "पंजाब"
+       },
+       "value": {
+        "en": "Land of Five Rivers",
+        "hg": "Land of Five Rivers",
+        "hi": "पाँच नदियों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Ladakh",
+        "hg": "Ladakh",
+        "hi": "लद्दाख"
+       },
+       "value": {
+        "en": "Land of High Passes",
+        "hg": "Land of High Passes",
+        "hi": "ऊँचे दर्रों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Arunachal Pradesh",
+        "hg": "Arunachal Pradesh",
+        "hi": "अरुणाचल प्रदेश"
+       },
+       "value": {
+        "en": "Land of the Rising Sun (of India)",
+        "hg": "Land of the Rising Sun (of India)",
+        "hi": "उगते सूरज की भूमि (भारत की)"
+       }
+      },
+      {
+       "name": {
+        "en": "Nagaland",
+        "hg": "Nagaland",
+        "hi": "नागालैंड"
+       },
+       "value": {
+        "en": "Land of Festivals",
+        "hg": "Land of Festivals",
+        "hi": "त्योहारों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Kerala",
+        "hg": "Kerala",
+        "hi": "केरल"
+       },
+       "value": {
+        "en": "Land of Spices",
+        "hg": "Land of Spices",
+        "hi": "मसालों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Assam",
+        "hg": "Assam",
+        "hi": "असम"
+       },
+       "value": {
+        "en": "Land of the Red River and Blue Hills",
+        "hg": "Land of the Red River and Blue Hills",
+        "hi": "लाल नदी और नीली पहाड़ियों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Mizoram",
+        "hg": "Mizoram",
+        "hi": "मिज़ोरम"
+       },
+       "value": {
+        "en": "Land of Blue Mountains",
+        "hg": "Land of Blue Mountains",
+        "hi": "नीले पहाड़ों की भूमि"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "More Countries",
+      "hg": "Aur Desh",
+      "hi": "और देश"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Cuba",
+        "hg": "Cuba",
+        "hi": "क्यूबा"
+       },
+       "value": {
+        "en": "Sugar Bowl of the World / Pearl of the Antilles",
+        "hg": "Sugar Bowl of the World / Pearl of the Antilles",
+        "hi": "विश्व का चीनी का कटोरा / एंटिलीज़ का मोती"
+       }
+      },
+      {
+       "name": {
+        "en": "Egypt",
+        "hg": "Egypt",
+        "hi": "मिस्र"
+       },
+       "value": {
+        "en": "Gift of the Nile",
+        "hg": "Gift of the Nile",
+        "hi": "नील नदी का उपहार"
+       }
+      },
+      {
+       "name": {
+        "en": "Ireland",
+        "hg": "Ireland",
+        "hi": "आयरलैंड"
+       },
+       "value": {
+        "en": "Emerald Isle",
+        "hg": "Emerald Isle",
+        "hi": "पन्ना द्वीप"
+       }
+      },
+      {
+       "name": {
+        "en": "South Africa",
+        "hg": "South Africa",
+        "hi": "दक्षिण अफ़्रीका"
+       },
+       "value": {
+        "en": "Rainbow Nation",
+        "hg": "Rainbow Nation",
+        "hi": "इंद्रधनुष राष्ट्र"
+       }
+      },
+      {
+       "name": {
+        "en": "Switzerland",
+        "hg": "Switzerland",
+        "hi": "स्विट्ज़रलैंड"
+       },
+       "value": {
+        "en": "Playground / Cockpit of Europe",
+        "hg": "Playground / Cockpit of Europe",
+        "hi": "यूरोप का खेल का मैदान / कॉकपिट"
+       }
+      },
+      {
+       "name": {
+        "en": "North Korea",
+        "hg": "North Korea",
+        "hi": "उत्तर कोरिया"
+       },
+       "value": {
+        "en": "Hermit Kingdom",
+        "hg": "Hermit Kingdom",
+        "hi": "एकांतवासी राज्य"
+       }
+      },
+      {
+       "name": {
+        "en": "USA",
+        "hg": "USA",
+        "hi": "अमेरिका"
+       },
+       "value": {
+        "en": "Land of the Free",
+        "hg": "Land of the Free",
+        "hi": "स्वतंत्रों की भूमि"
+       }
+      },
+      {
+       "name": {
+        "en": "Afghanistan",
+        "hg": "Afghanistan",
+        "hi": "अफ़ग़ानिस्तान"
+       },
+       "value": {
+        "en": "Graveyard of Empires",
+        "hg": "Graveyard of Empires",
+        "hi": "साम्राज्यों का क़ब्रिस्तान"
+       }
+      },
+      {
+       "name": {
+        "en": "Iraq",
+        "hg": "Iraq",
+        "hi": "इराक़"
+       },
+       "value": {
+        "en": "Mother of Civilizations",
+        "hg": "Mother of Civilizations",
+        "hi": "सभ्यताओं की जननी"
+       }
+      },
+      {
+       "name": {
+        "en": "Bahrain",
+        "hg": "Bahrain",
+        "hi": "बहरीन"
+       },
+       "value": {
+        "en": "Island of Pearls",
+        "hg": "Island of Pearls",
+        "hi": "मोतियों का द्वीप"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Japan is the Land of the Rising Sun; inside India, Arunachal Pradesh carries the same tag.",
+     "Laos is the Land of a Million Elephants — not a thousand. Finland is the thousand one (lakes).",
+     "Norway = Midnight Sun, South Korea = Morning Calm: the sun pair examiners swap.",
+     "Mizoram is the Land of Blue Mountains; bamboo is its famous Cheraw dance, not the nickname."
+    ],
+    "hg": [
+     "Japan Land of the Rising Sun hai; India ke andar yehi tag Arunachal Pradesh ka hai.",
+     "Laos Land of a Million Elephants hai — thousand nahi. Thousand wala Finland hai (lakes).",
+     "Norway = Midnight Sun, South Korea = Morning Calm: examiner yehi jodi ulta karta hai.",
+     "Mizoram Land of Blue Mountains hai; bamboo uska mashhoor Cheraw dance hai, upnaam nahi."
+    ],
+    "hi": [
+     "जापान उगते सूरज की भूमि है; भारत के अंदर यही उपनाम अरुणाचल प्रदेश का है।",
+     "लाओस दस लाख हाथियों की भूमि है — हज़ार नहीं। हज़ार वाला फ़िनलैंड है (झीलें)।",
+     "नॉर्वे = मध्यरात्रि का सूरज, दक्षिण कोरिया = सुबह की शांति: परीक्षक यही जोड़ी उलटता है।",
+     "मिज़ोरम नीले पहाड़ों की भूमि है; बाँस उसका प्रसिद्ध चेराव नृत्य है, उपनाम नहीं।"
+    ]
+   },
+   "title": {
+    "en": "Famous Nicknames of Countries and States",
+    "hg": "Deshon aur Rajyon ke Prasiddh Upnaam",
+    "hi": "देशों और राज्यों के प्रसिद्ध उपनाम"
+   },
+   "trick": {
+    "en": "Sun pair: Japan rises, Norway never sets, Korea stays calm. Thousand = Finland's lakes, Million = Laos's elephants.",
+    "hg": "Sun jodi: Japan ugta hai, Norway doobta nahi, Korea shaant rehta hai. Thousand = Finland ki lakes, Million = Laos ke haathi.",
+    "hi": "सूरज जोड़ी: जापान उगता है, नॉर्वे डूबता नहीं, कोरिया शांत रहता है। हज़ार = फ़िनलैंड की झीलें, दस लाख = लाओस के हाथी।"
+   }
+  },
+  {
+   "category": {
+    "en": "Static GK",
+    "hg": "Static GK",
+    "hi": "स्थैतिक GK"
+   },
+   "date": "2026-12-31",
+   "id": "folk-dances",
+   "intro": {
+    "en": "One state, its famous folk dances — plus the 8 classical dances examiners mix in.",
+    "hg": "Har rajya ke mashhoor lok nritya — saath me 8 classical dance jo examiner mila deta hai.",
+    "hi": "हर राज्य के प्रसिद्ध लोक नृत्य — साथ में 8 शास्त्रीय नृत्य जो परीक्षक मिला देता है।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ Assam — Sattriya was created by Srimanta Sankardev in the sattras.",
+      "✗ Manipur's classical dance is Manipuri.",
+      "✗ Odisha's classical dance is Odissi.",
+      "✗ Tripura is known for the Hojagiri folk dance.",
+      "★ Extra: Assam's folk dance is Bihu — folk and classical, both Assamese."
+     ],
+     "hg": [
+      "✓ Assam — Sattriya Srimanta Sankardev ne sattron me banaya tha.",
+      "✗ Manipur ka classical dance Manipuri hai.",
+      "✗ Odisha ka classical dance Odissi hai.",
+      "✗ Tripura Hojagiri folk dance ke liye jana jata hai.",
+      "★ Extra: Assam ka folk dance Bihu hai — folk aur classical, dono Assam ke."
+     ],
+     "hi": [
+      "✓ असम — सत्रिया श्रीमंत शंकरदेव ने सत्रों में बनाया था।",
+      "✗ मणिपुर का शास्त्रीय नृत्य मणिपुरी है।",
+      "✗ ओडिशा का शास्त्रीय नृत्य ओडिसी है।",
+      "✗ त्रिपुरा होजागिरी लोक नृत्य के लिए जाना जाता है।",
+      "★ अतिरिक्त: असम का लोक नृत्य बिहू है — लोक और शास्त्रीय, दोनों असम के।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Manipur",
+      "hg": "Manipur",
+      "hi": "Manipur"
+     },
+     {
+      "en": "Odisha",
+      "hg": "Odisha",
+      "hi": "Odisha"
+     },
+     {
+      "en": "Assam",
+      "hg": "Assam",
+      "hi": "Assam"
+     },
+     {
+      "en": "Tripura",
+      "hg": "Tripura",
+      "hi": "Tripura"
+     }
+    ],
+    "question": {
+     "en": "Sattriya, recognised as a classical dance in 2000, belongs to which state?",
+     "hg": "Sattriya, jise 2000 me classical dance ki maanyata mili, kis rajya ka hai?",
+     "hi": "सत्रिया, जिसे 2000 में शास्त्रीय नृत्य की मान्यता मिली, किस राज्य का है?"
+    }
+   },
+   "order": 2,
+   "sections": [
+    {
+     "label": {
+      "en": "Folk Dances — State by State",
+      "hg": "Lok Nritya — Rajya ke Hisaab se",
+      "hi": "लोक नृत्य — राज्य के हिसाब से"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Andhra Pradesh",
+        "hg": "Andhra Pradesh",
+        "hi": "आंध्र प्रदेश"
+       },
+       "value": {
+        "en": "Kolattam, Veeranatyam, Dhimsa",
+        "hg": "Kolattam, Veeranatyam, Dhimsa",
+        "hi": "कोलट्टम, वीरनाट्यम, धिमसा"
+       }
+      },
+      {
+       "name": {
+        "en": "Arunachal Pradesh",
+        "hg": "Arunachal Pradesh",
+        "hi": "अरुणाचल प्रदेश"
+       },
+       "value": {
+        "en": "Ponung, Bardo Chham, Popir",
+        "hg": "Ponung, Bardo Chham, Popir",
+        "hi": "पोनुंग, बारदो छम, पोपिर"
+       }
+      },
+      {
+       "name": {
+        "en": "Assam",
+        "hg": "Assam",
+        "hi": "असम"
+       },
+       "value": {
+        "en": "Bihu, Bagurumba, Jhumur",
+        "hg": "Bihu, Bagurumba, Jhumur",
+        "hi": "बिहू, बागुरुम्बा, झुमुर"
+       }
+      },
+      {
+       "name": {
+        "en": "Bihar",
+        "hg": "Bihar",
+        "hi": "बिहार"
+       },
+       "value": {
+        "en": "Jat-Jatin, Bidesia, Jhijhiya",
+        "hg": "Jat-Jatin, Bidesia, Jhijhiya",
+        "hi": "जट-जटिन, बिदेसिया, झिझिया"
+       }
+      },
+      {
+       "name": {
+        "en": "Chhattisgarh",
+        "hg": "Chhattisgarh",
+        "hi": "छत्तीसगढ़"
+       },
+       "value": {
+        "en": "Panthi, Raut Nacha, Karma",
+        "hg": "Panthi, Raut Nacha, Karma",
+        "hi": "पंथी, राउत नाचा, करमा"
+       }
+      },
+      {
+       "name": {
+        "en": "Goa",
+        "hg": "Goa",
+        "hi": "गोवा"
+       },
+       "value": {
+        "en": "Fugdi, Dekhni, Dhalo",
+        "hg": "Fugdi, Dekhni, Dhalo",
+        "hi": "फुगड़ी, देखणी, धालो"
+       }
+      },
+      {
+       "name": {
+        "en": "Gujarat",
+        "hg": "Gujarat",
+        "hi": "गुजरात"
+       },
+       "value": {
+        "en": "Garba, Dandiya Raas, Tippani",
+        "hg": "Garba, Dandiya Raas, Tippani",
+        "hi": "गरबा, डांडिया रास, टिप्पणी"
+       }
+      },
+      {
+       "name": {
+        "en": "Haryana",
+        "hg": "Haryana",
+        "hi": "हरियाणा"
+       },
+       "value": {
+        "en": "Saang, Phag, Loor",
+        "hg": "Saang, Phag, Loor",
+        "hi": "सांग, फाग, लूर"
+       }
+      },
+      {
+       "name": {
+        "en": "Himachal Pradesh",
+        "hg": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+       },
+       "value": {
+        "en": "Nati, Kayang",
+        "hg": "Nati, Kayang",
+        "hi": "नाटी, कायांग"
+       }
+      },
+      {
+       "name": {
+        "en": "Jharkhand",
+        "hg": "Jharkhand",
+        "hi": "झारखंड"
+       },
+       "value": {
+        "en": "Karma, Jhumair, Paika, Chhau (Seraikela)",
+        "hg": "Karma, Jhumair, Paika, Chhau (Seraikela)",
+        "hi": "करमा, झुमैर, पाइका, छऊ (सरायकेला)"
+       }
+      },
+      {
+       "name": {
+        "en": "Karnataka",
+        "hg": "Karnataka",
+        "hi": "कर्नाटक"
+       },
+       "value": {
+        "en": "Yakshagana, Dollu Kunitha, Kamsale",
+        "hg": "Yakshagana, Dollu Kunitha, Kamsale",
+        "hi": "यक्षगान, डोल्लु कुणिता, कमसाले"
+       }
+      },
+      {
+       "name": {
+        "en": "Kerala",
+        "hg": "Kerala",
+        "hi": "केरल"
+       },
+       "value": {
+        "en": "Theyyam, Thiruvathira, Oppana",
+        "hg": "Theyyam, Thiruvathira, Oppana",
+        "hi": "थेय्यम, तिरुवातिरा, ओप्पाना"
+       }
+      },
+      {
+       "name": {
+        "en": "Madhya Pradesh",
+        "hg": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+       },
+       "value": {
+        "en": "Karma, Saila, Matki",
+        "hg": "Karma, Saila, Matki",
+        "hi": "करमा, सैला, मटकी"
+       }
+      },
+      {
+       "name": {
+        "en": "Maharashtra",
+        "hg": "Maharashtra",
+        "hi": "महाराष्ट्र"
+       },
+       "value": {
+        "en": "Lavani, Koli, Tamasha",
+        "hg": "Lavani, Koli, Tamasha",
+        "hi": "लावणी, कोली, तमाशा"
+       }
+      },
+      {
+       "name": {
+        "en": "Manipur",
+        "hg": "Manipur",
+        "hi": "मणिपुर"
+       },
+       "value": {
+        "en": "Pung Cholom, Thang Ta, Lai Haraoba",
+        "hg": "Pung Cholom, Thang Ta, Lai Haraoba",
+        "hi": "पुंग चोलोम, थांग ता, लाई हाराओबा"
+       }
+      },
+      {
+       "name": {
+        "en": "Meghalaya",
+        "hg": "Meghalaya",
+        "hi": "मेघालय"
+       },
+       "value": {
+        "en": "Wangala, Shad Suk Mynsiem",
+        "hg": "Wangala, Shad Suk Mynsiem",
+        "hi": "वांगाला, शाद सुक मिनसिएम"
+       }
+      },
+      {
+       "name": {
+        "en": "Mizoram",
+        "hg": "Mizoram",
+        "hi": "मिज़ोरम"
+       },
+       "value": {
+        "en": "Cheraw (bamboo dance), Khuallam, Chailam",
+        "hg": "Cheraw (bamboo dance), Khuallam, Chailam",
+        "hi": "चेराव (बाँस नृत्य), खुआल्लम, चैलम"
+       }
+      },
+      {
+       "name": {
+        "en": "Nagaland",
+        "hg": "Nagaland",
+        "hi": "नागालैंड"
+       },
+       "value": {
+        "en": "Chang Lo, Sekrenyi dances",
+        "hg": "Chang Lo, Sekrenyi dances",
+        "hi": "चांग लो, सेक्रेनयी नृत्य"
+       }
+      },
+      {
+       "name": {
+        "en": "Odisha",
+        "hg": "Odisha",
+        "hi": "ओडिशा"
+       },
+       "value": {
+        "en": "Gotipua, Chhau (Mayurbhanj), Danda Nacha",
+        "hg": "Gotipua, Chhau (Mayurbhanj), Danda Nacha",
+        "hi": "गोटिपुआ, छऊ (मयूरभंज), दंड नाच"
+       }
+      },
+      {
+       "name": {
+        "en": "Punjab",
+        "hg": "Punjab",
+        "hi": "पंजाब"
+       },
+       "value": {
+        "en": "Bhangra, Giddha, Jhumar",
+        "hg": "Bhangra, Giddha, Jhumar",
+        "hi": "भांगड़ा, गिद्दा, झूमर"
+       }
+      },
+      {
+       "name": {
+        "en": "Rajasthan",
+        "hg": "Rajasthan",
+        "hi": "राजस्थान"
+       },
+       "value": {
+        "en": "Ghoomar, Kalbelia, Chari",
+        "hg": "Ghoomar, Kalbelia, Chari",
+        "hi": "घूमर, कालबेलिया, चरी"
+       }
+      },
+      {
+       "name": {
+        "en": "Sikkim",
+        "hg": "Sikkim",
+        "hi": "सिक्किम"
+       },
+       "value": {
+        "en": "Maruni, Tamang Selo, Chu Faat",
+        "hg": "Maruni, Tamang Selo, Chu Faat",
+        "hi": "मारुनी, तमांग सेलो, छु फात"
+       }
+      },
+      {
+       "name": {
+        "en": "Tamil Nadu",
+        "hg": "Tamil Nadu",
+        "hi": "तमिलनाडु"
+       },
+       "value": {
+        "en": "Karagattam, Kummi, Oyilattam",
+        "hg": "Karagattam, Kummi, Oyilattam",
+        "hi": "करगट्टम, कुम्मी, ओयिलट्टम"
+       }
+      },
+      {
+       "name": {
+        "en": "Telangana",
+        "hg": "Telangana",
+        "hi": "तेलंगाना"
+       },
+       "value": {
+        "en": "Perini, Bonalu, Gussadi",
+        "hg": "Perini, Bonalu, Gussadi",
+        "hi": "पेरिनी, बोनालु, गुस्सादी"
+       }
+      },
+      {
+       "name": {
+        "en": "Tripura",
+        "hg": "Tripura",
+        "hi": "त्रिपुरा"
+       },
+       "value": {
+        "en": "Hojagiri, Garia",
+        "hg": "Hojagiri, Garia",
+        "hi": "होजागिरी, गरिया"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttar Pradesh",
+        "hg": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+       },
+       "value": {
+        "en": "Nautanki, Raslila, Charkula",
+        "hg": "Nautanki, Raslila, Charkula",
+        "hi": "नौटंकी, रासलीला, चरकुला"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttarakhand",
+        "hg": "Uttarakhand",
+        "hi": "उत्तराखंड"
+       },
+       "value": {
+        "en": "Langvir, Barada Nati, Choliya",
+        "hg": "Langvir, Barada Nati, Choliya",
+        "hi": "लांगवीर, बराड़ा नाटी, छोलिया"
+       }
+      },
+      {
+       "name": {
+        "en": "West Bengal",
+        "hg": "West Bengal",
+        "hi": "पश्चिम बंगाल"
+       },
+       "value": {
+        "en": "Jatra, Baul, Chhau (Purulia), Gambhira",
+        "hg": "Jatra, Baul, Chhau (Purulia), Gambhira",
+        "hi": "जात्रा, बाउल, छऊ (पुरुलिया), गंभीर्रा"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "8 Classical Dances (Sangeet Natak Akademi)",
+      "hg": "8 Classical Dance (Sangeet Natak Akademi)",
+      "hi": "8 शास्त्रीय नृत्य (संगीत नाटक अकादमी)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Bharatanatyam",
+        "hg": "Bharatanatyam",
+        "hi": "भरतनाट्यम"
+       },
+       "value": {
+        "en": "Tamil Nadu",
+        "hg": "Tamil Nadu",
+        "hi": "तमिलनाडु"
+       }
+      },
+      {
+       "name": {
+        "en": "Kathak",
+        "hg": "Kathak",
+        "hi": "कत्थक"
+       },
+       "value": {
+        "en": "Uttar Pradesh (North India)",
+        "hg": "Uttar Pradesh (North India)",
+        "hi": "उत्तर प्रदेश (उत्तर भारत)"
+       }
+      },
+      {
+       "name": {
+        "en": "Kathakali",
+        "hg": "Kathakali",
+        "hi": "कथकली"
+       },
+       "value": {
+        "en": "Kerala",
+        "hg": "Kerala",
+        "hi": "केरल"
+       }
+      },
+      {
+       "name": {
+        "en": "Kuchipudi",
+        "hg": "Kuchipudi",
+        "hi": "कुचिपुड़ी"
+       },
+       "value": {
+        "en": "Andhra Pradesh",
+        "hg": "Andhra Pradesh",
+        "hi": "आंध्र प्रदेश"
+       }
+      },
+      {
+       "name": {
+        "en": "Manipuri",
+        "hg": "Manipuri",
+        "hi": "मणिपुरी"
+       },
+       "value": {
+        "en": "Manipur",
+        "hg": "Manipur",
+        "hi": "मणिपुर"
+       }
+      },
+      {
+       "name": {
+        "en": "Mohiniyattam",
+        "hg": "Mohiniyattam",
+        "hi": "मोहिनीअट्टम"
+       },
+       "value": {
+        "en": "Kerala",
+        "hg": "Kerala",
+        "hi": "केरल"
+       }
+      },
+      {
+       "name": {
+        "en": "Odissi",
+        "hg": "Odissi",
+        "hi": "ओडिसी"
+       },
+       "value": {
+        "en": "Odisha",
+        "hg": "Odisha",
+        "hi": "ओडिशा"
+       }
+      },
+      {
+       "name": {
+        "en": "Sattriya",
+        "hg": "Sattriya",
+        "hi": "सत्रिया"
+       },
+       "value": {
+        "en": "Assam — classical since 2000, by Srimanta Sankardev",
+        "hg": "Assam — classical since 2000, by Srimanta Sankardev",
+        "hi": "असम — 2000 से शास्त्रीय, श्रीमंत शंकरदेव द्वारा"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Assam has both: Bihu is folk, Sattriya is classical (recognised in 2000).",
+     "Chhau has three styles: Mayurbhanj (Odisha), Seraikela (Jharkhand), Purulia (West Bengal).",
+     "Karma dance is shared by Chhattisgarh, Jharkhand and Madhya Pradesh.",
+     "Cheraw of Mizoram is the bamboo dance; Wangala of Meghalaya is the 100-drum festival dance."
+    ],
+    "hg": [
+     "Assam ke paas dono hain: Bihu folk hai, Sattriya classical hai (2000 me maanyata).",
+     "Chhau ke teen style hain: Mayurbhanj (Odisha), Seraikela (Jharkhand), Purulia (West Bengal).",
+     "Karma dance Chhattisgarh, Jharkhand aur Madhya Pradesh teeno ka hai.",
+     "Mizoram ka Cheraw bamboo dance hai; Meghalaya ka Wangala 100-drum festival dance hai."
+    ],
+    "hi": [
+     "असम के पास दोनों हैं: बिहू लोक है, सत्रिया शास्त्रीय है (2000 में मान्यता)।",
+     "छऊ की तीन शैलियाँ हैं: मयूरभंज (ओडिशा), सरायकेला (झारखंड), पुरुलिया (पश्चिम बंगाल)।",
+     "करमा नृत्य छत्तीसगढ़, झारखंड और मध्य प्रदेश तीनों का है।",
+     "मिज़ोरम का चेराव बाँस नृत्य है; मेघालय का वांगाला 100-ढोल उत्सव नृत्य है।"
+    ]
+   },
+   "title": {
+    "en": "Folk Dances of All States",
+    "hg": "Sabhi Rajyon ke Lok Nritya",
+    "hi": "सभी राज्यों के लोक नृत्य"
+   },
+   "trick": {
+    "en": "Assam = Bihu for folk, Sattriya for classical. Bamboo = Cheraw (Mizoram), 100 drums = Wangala (Meghalaya).",
+    "hg": "Assam = folk me Bihu, classical me Sattriya. Bamboo = Cheraw (Mizoram), 100 drum = Wangala (Meghalaya).",
+    "hi": "असम = लोक में बिहू, शास्त्रीय में सत्रिया। बाँस = चेराव (मिज़ोरम), 100 ढोल = वांगाला (मेघालय)।"
+   }
+  },
+  {
+   "category": {
+    "en": "Static GK",
+    "hg": "Static GK",
+    "hi": "स्थैतिक GK"
+   },
+   "date": "2026-12-31",
+   "id": "cm-governor-2026",
+   "intro": {
+    "en": "All 28 states and 8 Union Territories — names checked in December 2026. Names can change after elections or transfers.",
+    "hg": "Saare 28 rajya aur 8 kendra shasit pradesh — naam December 2026 me check kiye gaye. Chunav ya transfer ke baad naam badal sakte hain.",
+    "hi": "सभी 28 राज्य और 8 केंद्र शासित प्रदेश — नाम दिसंबर 2026 में जाँचे गए। चुनाव या स्थानांतरण के बाद नाम बदल सकते हैं।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Article 155 — the President appoints the Governor by warrant under hand and seal.",
+      "✗ Article 153 only says every state shall have a Governor.",
+      "✗ Article 156 is about the Governor's term of office (5 years).",
+      "✗ Article 164 is about the Governor appointing the Chief Minister.",
+      "★ Extra: 153 exists, 155 appoints, 156 term, 164 CM — one line, four articles."
+     ],
+     "hg": [
+      "✓ Anuchhed 155 — Rashtrapati apne hastakshar aur mohar wale warrant se Rajyapal niyukt karta hai.",
+      "✗ Anuchhed 153 sirf kehta hai har rajya ka ek Rajyapal hoga.",
+      "✗ Anuchhed 156 Rajyapal ke karyakaal (5 saal) ke baare me hai.",
+      "✗ Anuchhed 164 Rajyapal dwara Mukhyamantri ki niyukti ke baare me hai.",
+      "★ Extra: 153 hoga, 155 niyukti, 156 karyakaal, 164 CM — ek line, chaar article."
+     ],
+     "hi": [
+      "✓ अनुच्छेद 155 — राष्ट्रपति अपने हस्ताक्षर और मुहर वाले वारंट से राज्यपाल नियुक्त करता है।",
+      "✗ अनुच्छेद 153 केवल कहता है हर राज्य का एक राज्यपाल होगा।",
+      "✗ अनुच्छेद 156 राज्यपाल के कार्यकाल (5 वर्ष) के बारे में है।",
+      "✗ अनुच्छेद 164 राज्यपाल द्वारा मुख्यमंत्री की नियुक्ति के बारे में है।",
+      "★ अतिरिक्त: 153 होगा, 155 नियुक्ति, 156 कार्यकाल, 164 मुख्यमंत्री — एक पंक्ति, चार अनुच्छेद।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Article 153",
+      "hg": "Article 153",
+      "hi": "Article 153"
+     },
+     {
+      "en": "Article 155",
+      "hg": "Article 155",
+      "hi": "Article 155"
+     },
+     {
+      "en": "Article 156",
+      "hg": "Article 156",
+      "hi": "Article 156"
+     },
+     {
+      "en": "Article 164",
+      "hg": "Article 164",
+      "hi": "Article 164"
+     }
+    ],
+    "question": {
+     "en": "Under which Article does the President appoint the Governor of a state?",
+     "hg": "Rashtrapati kis Anuchhed ke tahat rajya ke Rajyapal ko niyukt karta hai?",
+     "hi": "राष्ट्रपति किस अनुच्छेद के तहत राज्य के राज्यपाल को नियुक्त करता है?"
+    }
+   },
+   "order": 3,
+   "sections": [
+    {
+     "label": {
+      "en": "28 States — CM and Governor",
+      "hg": "28 Rajya — CM aur Rajyapal",
+      "hi": "28 राज्य — मुख्यमंत्री और राज्यपाल"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Andhra Pradesh",
+        "hg": "Andhra Pradesh",
+        "hi": "आंध्र प्रदेश"
+       },
+       "value": {
+        "en": "CM: N. Chandrababu Naidu · Governor: S. Abdul Nazeer",
+        "hg": "CM: N. Chandrababu Naidu · Governor: S. Abdul Nazeer",
+        "hi": "मुख्यमंत्री: एन. चंद्रबाबू नायडू · राज्यपाल: एस. अब्दुल नज़ीर"
+       }
+      },
+      {
+       "name": {
+        "en": "Arunachal Pradesh",
+        "hg": "Arunachal Pradesh",
+        "hi": "अरुणाचल प्रदेश"
+       },
+       "value": {
+        "en": "CM: Pema Khandu · Governor: K. T. Parnaik",
+        "hg": "CM: Pema Khandu · Governor: K. T. Parnaik",
+        "hi": "मुख्यमंत्री: पेमा खांडू · राज्यपाल: के. टी. परनाइक"
+       }
+      },
+      {
+       "name": {
+        "en": "Assam",
+        "hg": "Assam",
+        "hi": "असम"
+       },
+       "value": {
+        "en": "CM: Himanta Biswa Sarma · Governor: Lakshman Prasad Acharya",
+        "hg": "CM: Himanta Biswa Sarma · Governor: Lakshman Prasad Acharya",
+        "hi": "मुख्यमंत्री: हिमंत बिस्वा सरमा · राज्यपाल: लक्ष्मण प्रसाद आचार्य"
+       }
+      },
+      {
+       "name": {
+        "en": "Bihar",
+        "hg": "Bihar",
+        "hi": "बिहार"
+       },
+       "value": {
+        "en": "CM: Samrat Choudhary · Governor: Syed Ata Hasnain",
+        "hg": "CM: Samrat Choudhary · Governor: Syed Ata Hasnain",
+        "hi": "मुख्यमंत्री: सम्राट चौधरी · राज्यपाल: सैयद अता हसनैन"
+       }
+      },
+      {
+       "name": {
+        "en": "Chhattisgarh",
+        "hg": "Chhattisgarh",
+        "hi": "छत्तीसगढ़"
+       },
+       "value": {
+        "en": "CM: Vishnu Deo Sai · Governor: Ramen Deka",
+        "hg": "CM: Vishnu Deo Sai · Governor: Ramen Deka",
+        "hi": "मुख्यमंत्री: विष्णु देव साय · राज्यपाल: रामेन डेका"
+       }
+      },
+      {
+       "name": {
+        "en": "Goa",
+        "hg": "Goa",
+        "hi": "गोवा"
+       },
+       "value": {
+        "en": "CM: Pramod Sawant · Governor: P. Ashok Gajapathi Raju",
+        "hg": "CM: Pramod Sawant · Governor: P. Ashok Gajapathi Raju",
+        "hi": "मुख्यमंत्री: प्रमोद सावंत · राज्यपाल: पी. अशोक गजपति राजू"
+       }
+      },
+      {
+       "name": {
+        "en": "Gujarat",
+        "hg": "Gujarat",
+        "hi": "गुजरात"
+       },
+       "value": {
+        "en": "CM: Bhupendra Patel · Governor: Acharya Devvrat",
+        "hg": "CM: Bhupendra Patel · Governor: Acharya Devvrat",
+        "hi": "मुख्यमंत्री: भूपेंद्र पटेल · राज्यपाल: आचार्य देवव्रत"
+       }
+      },
+      {
+       "name": {
+        "en": "Haryana",
+        "hg": "Haryana",
+        "hi": "हरियाणा"
+       },
+       "value": {
+        "en": "CM: Nayab Singh Saini · Governor: Ashim Kumar Ghosh",
+        "hg": "CM: Nayab Singh Saini · Governor: Ashim Kumar Ghosh",
+        "hi": "मुख्यमंत्री: नायब सिंह सैनी · राज्यपाल: असीम कुमार घोष"
+       }
+      },
+      {
+       "name": {
+        "en": "Himachal Pradesh",
+        "hg": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+       },
+       "value": {
+        "en": "CM: Sukhvinder Singh Sukhu · Governor: Kavinder Gupta",
+        "hg": "CM: Sukhvinder Singh Sukhu · Governor: Kavinder Gupta",
+        "hi": "मुख्यमंत्री: सुखविंदर सिंह सुक्खू · राज्यपाल: कविंदर गुप्ता"
+       }
+      },
+      {
+       "name": {
+        "en": "Jharkhand",
+        "hg": "Jharkhand",
+        "hi": "झारखंड"
+       },
+       "value": {
+        "en": "CM: Hemant Soren · Governor: Santosh Kumar Gangwar",
+        "hg": "CM: Hemant Soren · Governor: Santosh Kumar Gangwar",
+        "hi": "मुख्यमंत्री: हेमंत सोरेन · राज्यपाल: संतोष कुमार गंगवार"
+       }
+      },
+      {
+       "name": {
+        "en": "Karnataka",
+        "hg": "Karnataka",
+        "hi": "कर्नाटक"
+       },
+       "value": {
+        "en": "CM: D. K. Shivakumar · Governor: Sudha Yadav",
+        "hg": "CM: D. K. Shivakumar · Governor: Sudha Yadav",
+        "hi": "मुख्यमंत्री: डी. के. शिवकुमार · राज्यपाल: सुधा यादव"
+       }
+      },
+      {
+       "name": {
+        "en": "Kerala (Keralam)",
+        "hg": "Kerala (Keralam)",
+        "hi": "केरल (केरलम)"
+       },
+       "value": {
+        "en": "CM: V. D. Satheesan · Governor: Om Prakash Mathur",
+        "hg": "CM: V. D. Satheesan · Governor: Om Prakash Mathur",
+        "hi": "मुख्यमंत्री: वी. डी. सतीशन · राज्यपाल: ओम प्रकाश माथुर"
+       }
+      },
+      {
+       "name": {
+        "en": "Madhya Pradesh",
+        "hg": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+       },
+       "value": {
+        "en": "CM: Mohan Yadav · Governor: Mangubhai C. Patel",
+        "hg": "CM: Mohan Yadav · Governor: Mangubhai C. Patel",
+        "hi": "मुख्यमंत्री: मोहन यादव · राज्यपाल: मंगूभाई सी. पटेल"
+       }
+      },
+      {
+       "name": {
+        "en": "Maharashtra",
+        "hg": "Maharashtra",
+        "hi": "महाराष्ट्र"
+       },
+       "value": {
+        "en": "CM: Devendra Fadnavis · Governor: Jishnu Dev Varma",
+        "hg": "CM: Devendra Fadnavis · Governor: Jishnu Dev Varma",
+        "hi": "मुख्यमंत्री: देवेंद्र फडणवीस · राज्यपाल: जिष्णु देव वर्मा"
+       }
+      },
+      {
+       "name": {
+        "en": "Manipur",
+        "hg": "Manipur",
+        "hi": "मणिपुर"
+       },
+       "value": {
+        "en": "CM: Yumnam Khemchand Singh · Governor: Ajay Kumar Bhalla",
+        "hg": "CM: Yumnam Khemchand Singh · Governor: Ajay Kumar Bhalla",
+        "hi": "मुख्यमंत्री: युमनाम खेमचंद सिंह · राज्यपाल: अजय कुमार भल्ला"
+       }
+      },
+      {
+       "name": {
+        "en": "Meghalaya",
+        "hg": "Meghalaya",
+        "hi": "मेघालय"
+       },
+       "value": {
+        "en": "CM: Conrad K. Sangma · Governor: C. H. Vijayashankar",
+        "hg": "CM: Conrad K. Sangma · Governor: C. H. Vijayashankar",
+        "hi": "मुख्यमंत्री: कॉनराड के. संगमा · राज्यपाल: सी. एच. विजयशंकर"
+       }
+      },
+      {
+       "name": {
+        "en": "Mizoram",
+        "hg": "Mizoram",
+        "hi": "मिज़ोरम"
+       },
+       "value": {
+        "en": "CM: Lalduhoma · Governor: V. K. Singh",
+        "hg": "CM: Lalduhoma · Governor: V. K. Singh",
+        "hi": "मुख्यमंत्री: लालदुहोमा · राज्यपाल: वी. के. सिंह"
+       }
+      },
+      {
+       "name": {
+        "en": "Nagaland",
+        "hg": "Nagaland",
+        "hi": "नागालैंड"
+       },
+       "value": {
+        "en": "CM: Neiphiu Rio · Governor: Nand Kishore Yadav",
+        "hg": "CM: Neiphiu Rio · Governor: Nand Kishore Yadav",
+        "hi": "मुख्यमंत्री: नेफ़ियू रियो · राज्यपाल: नंद किशोर यादव"
+       }
+      },
+      {
+       "name": {
+        "en": "Odisha",
+        "hg": "Odisha",
+        "hi": "ओडिशा"
+       },
+       "value": {
+        "en": "CM: Mohan Charan Majhi · Governor: Braj Mohan Ram",
+        "hg": "CM: Mohan Charan Majhi · Governor: Braj Mohan Ram",
+        "hi": "मुख्यमंत्री: मोहन चरण माझी · राज्यपाल: ब्रज मोहन राम"
+       }
+      },
+      {
+       "name": {
+        "en": "Punjab",
+        "hg": "Punjab",
+        "hi": "पंजाब"
+       },
+       "value": {
+        "en": "CM: Bhagwant Mann · Governor: Gulab Chand Kataria",
+        "hg": "CM: Bhagwant Mann · Governor: Gulab Chand Kataria",
+        "hi": "मुख्यमंत्री: भगवंत मान · राज्यपाल: गुलाब चंद कटारिया"
+       }
+      },
+      {
+       "name": {
+        "en": "Rajasthan",
+        "hg": "Rajasthan",
+        "hi": "राजस्थान"
+       },
+       "value": {
+        "en": "CM: Bhajan Lal Sharma · Governor: Haribhau Bagde",
+        "hg": "CM: Bhajan Lal Sharma · Governor: Haribhau Bagde",
+        "hi": "मुख्यमंत्री: भजन लाल शर्मा · राज्यपाल: हरिभाऊ बागड़े"
+       }
+      },
+      {
+       "name": {
+        "en": "Sikkim",
+        "hg": "Sikkim",
+        "hi": "सिक्किम"
+       },
+       "value": {
+        "en": "CM: Prem Singh Tamang · Governor: Dushyant Kumar Gautam",
+        "hg": "CM: Prem Singh Tamang · Governor: Dushyant Kumar Gautam",
+        "hi": "मुख्यमंत्री: प्रेम सिंह तामांग · राज्यपाल: दुष्यंत कुमार गौतम"
+       }
+      },
+      {
+       "name": {
+        "en": "Tamil Nadu",
+        "hg": "Tamil Nadu",
+        "hi": "तमिलनाडु"
+       },
+       "value": {
+        "en": "CM: C. Joseph Vijay · Governor: Rajendra Vishwanath Arlekar",
+        "hg": "CM: C. Joseph Vijay · Governor: Rajendra Vishwanath Arlekar",
+        "hi": "मुख्यमंत्री: सी. जोसेफ़ विजय · राज्यपाल: राजेंद्र विश्वनाथ आर्लेकर"
+       }
+      },
+      {
+       "name": {
+        "en": "Telangana",
+        "hg": "Telangana",
+        "hi": "तेलंगाना"
+       },
+       "value": {
+        "en": "CM: A. Revanth Reddy · Governor: Shiv Pratap Shukla",
+        "hg": "CM: A. Revanth Reddy · Governor: Shiv Pratap Shukla",
+        "hi": "मुख्यमंत्री: ए. रेवंत रेड्डी · राज्यपाल: शिव प्रताप शुक्ल"
+       }
+      },
+      {
+       "name": {
+        "en": "Tripura",
+        "hg": "Tripura",
+        "hi": "त्रिपुरा"
+       },
+       "value": {
+        "en": "CM: Manik Saha · Governor: N. Indrasena Reddy",
+        "hg": "CM: Manik Saha · Governor: N. Indrasena Reddy",
+        "hi": "मुख्यमंत्री: माणिक साहा · राज्यपाल: एन. इंद्रसेना रेड्डी"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttar Pradesh",
+        "hg": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+       },
+       "value": {
+        "en": "CM: Yogi Adityanath · Governor: Anandiben Patel",
+        "hg": "CM: Yogi Adityanath · Governor: Anandiben Patel",
+        "hi": "मुख्यमंत्री: योगी आदित्यनाथ · राज्यपाल: आनंदीबेन पटेल"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttarakhand",
+        "hg": "Uttarakhand",
+        "hi": "उत्तराखंड"
+       },
+       "value": {
+        "en": "CM: Pushkar Singh Dhami · Governor: Dhal Singh Bisen",
+        "hg": "CM: Pushkar Singh Dhami · Governor: Dhal Singh Bisen",
+        "hi": "मुख्यमंत्री: पुष्कर सिंह धामी · राज्यपाल: ढाल सिंह बिसेन"
+       }
+      },
+      {
+       "name": {
+        "en": "West Bengal",
+        "hg": "West Bengal",
+        "hi": "पश्चिम बंगाल"
+       },
+       "value": {
+        "en": "CM: Suvendu Adhikari · Governor: R. N. Ravi",
+        "hg": "CM: Suvendu Adhikari · Governor: R. N. Ravi",
+        "hi": "मुख्यमंत्री: सुवेंदु अधिकारी · राज्यपाल: आर. एन. रवि"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "8 Union Territories — CM and LG/Administrator",
+      "hg": "8 Kendra Shasit Pradesh — CM aur LG/Prashasak",
+      "hi": "8 केंद्र शासित प्रदेश — मुख्यमंत्री और उप-राज्यपाल/प्रशासक"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Andaman and Nicobar Islands",
+        "hg": "Andaman and Nicobar Islands",
+        "hi": "अंडमान और निकोबार द्वीप"
+       },
+       "value": {
+        "en": "CM: No CM (no legislature) · Dinesh Sharma (Lt Governor)",
+        "hg": "CM: No CM (no legislature) · Dinesh Sharma (Lt Governor)",
+        "hi": "मुख्यमंत्री: कोई CM नहीं (विधानसभा नहीं) · दिनेश शर्मा (उप-राज्यपाल)"
+       }
+      },
+      {
+       "name": {
+        "en": "Chandigarh",
+        "hg": "Chandigarh",
+        "hi": "चंडीगढ़"
+       },
+       "value": {
+        "en": "CM: No CM (no legislature) · Gulab Chand Kataria (Administrator)",
+        "hg": "CM: No CM (no legislature) · Gulab Chand Kataria (Administrator)",
+        "hi": "मुख्यमंत्री: कोई CM नहीं (विधानसभा नहीं) · गुलाब चंद कटारिया (प्रशासक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Dadra and Nagar Haveli and Daman and Diu",
+        "hg": "Dadra and Nagar Haveli and Daman and Diu",
+        "hi": "दादरा और नगर हवेली और दमन और दीव"
+       },
+       "value": {
+        "en": "CM: No CM (no legislature) · Praful Khoda Patel (Administrator)",
+        "hg": "CM: No CM (no legislature) · Praful Khoda Patel (Administrator)",
+        "hi": "मुख्यमंत्री: कोई CM नहीं (विधानसभा नहीं) · प्रफुल खोड़ा पटेल (प्रशासक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Delhi (NCT)",
+        "hg": "Delhi (NCT)",
+        "hi": "दिल्ली (राष्ट्रीय राजधानी क्षेत्र)"
+       },
+       "value": {
+        "en": "CM: Rekha Gupta · Taranjit Singh Sandhu (Lt Governor)",
+        "hg": "CM: Rekha Gupta · Taranjit Singh Sandhu (Lt Governor)",
+        "hi": "मुख्यमंत्री: रेखा गुप्ता · तरनजीत सिंह संधू (उप-राज्यपाल)"
+       }
+      },
+      {
+       "name": {
+        "en": "Jammu and Kashmir",
+        "hg": "Jammu and Kashmir",
+        "hi": "जम्मू और कश्मीर"
+       },
+       "value": {
+        "en": "CM: Omar Abdullah · Manoj Sinha (Lt Governor)",
+        "hg": "CM: Omar Abdullah · Manoj Sinha (Lt Governor)",
+        "hi": "मुख्यमंत्री: उमर अब्दुल्ला · मनोज सिन्हा (उप-राज्यपाल)"
+       }
+      },
+      {
+       "name": {
+        "en": "Ladakh",
+        "hg": "Ladakh",
+        "hi": "लद्दाख"
+       },
+       "value": {
+        "en": "CM: No CM (no legislature) · Vinai Kumar Saxena (Lt Governor)",
+        "hg": "CM: No CM (no legislature) · Vinai Kumar Saxena (Lt Governor)",
+        "hi": "मुख्यमंत्री: कोई CM नहीं (विधानसभा नहीं) · विनय कुमार सक्सेना (उप-राज्यपाल)"
+       }
+      },
+      {
+       "name": {
+        "en": "Lakshadweep",
+        "hg": "Lakshadweep",
+        "hi": "लक्षद्वीप"
+       },
+       "value": {
+        "en": "CM: No CM (no legislature) · Praful Khoda Patel (Administrator)",
+        "hg": "CM: No CM (no legislature) · Praful Khoda Patel (Administrator)",
+        "hi": "मुख्यमंत्री: कोई CM नहीं (विधानसभा नहीं) · प्रफुल खोड़ा पटेल (प्रशासक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Puducherry",
+        "hg": "Puducherry",
+        "hi": "पुदुचेरी"
+       },
+       "value": {
+        "en": "CM: N. Rangasamy · K. Kailashnathan (Lt Governor)",
+        "hg": "CM: N. Rangasamy · K. Kailashnathan (Lt Governor)",
+        "hi": "मुख्यमंत्री: एन. रंगासामी · के. कैलाशनाथन (उप-राज्यपाल)"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "India has 28 states and 8 Union Territories; only Delhi, Jammu & Kashmir and Puducherry among UTs have a Chief Minister — total 31 CMs.",
+     "The Governor is the constitutional head of a state; the Chief Minister is the real executive head.",
+     "The President appoints the Governor (Article 155) for a term of 5 years (Article 156); Article 153 says every state has a Governor.",
+     "The Governor appoints the Chief Minister under Article 164."
+    ],
+    "hg": [
+     "Bharat me 28 rajya aur 8 kendra shasit pradesh hain; UT me sirf Delhi, Jammu-Kashmir aur Puducherry me Mukhyamantri hai — kul 31 CM.",
+     "Rajyapal rajya ka samvaidhanik pramukh hai; Mukhyamantri asal karyakari pramukh hai.",
+     "Rashtrapati Rajyapal ko niyukt karta hai (Anuchhed 155), karyakaal 5 saal (Anuchhed 156); Anuchhed 153 kehta hai har rajya ka ek Rajyapal hoga.",
+     "Rajyapal Mukhyamantri ko Anuchhed 164 ke tahat niyukt karta hai."
+    ],
+    "hi": [
+     "भारत में 28 राज्य और 8 केंद्र शासित प्रदेश हैं; केंद्र शासित प्रदेशों में केवल दिल्ली, जम्मू-कश्मीर और पुदुचेरी में मुख्यमंत्री है — कुल 31 मुख्यमंत्री।",
+     "राज्यपाल राज्य का संवैधानिक प्रमुख है; मुख्यमंत्री वास्तविक कार्यकारी प्रमुख है।",
+     "राष्ट्रपति राज्यपाल को नियुक्त करता है (अनुच्छेद 155), कार्यकाल 5 वर्ष (अनुच्छेद 156); अनुच्छेद 153 कहता है हर राज्य का एक राज्यपाल होगा।",
+     "राज्यपाल मुख्यमंत्री को अनुच्छेद 164 के तहत नियुक्त करता है।"
+    ]
+   },
+   "title": {
+    "en": "Chief Ministers and Governors 2026",
+    "hg": "Mukhyamantri aur Rajyapal 2026",
+    "hi": "मुख्यमंत्री और राज्यपाल 2026"
+   },
+   "trick": {
+    "en": "Articles in a line: 153 Governor exists, 155 President appoints, 156 five-year term, 164 CM appointed by Governor.",
+    "hg": "Article ek line me: 153 Rajyapal hoga, 155 Rashtrapati niyukt karega, 156 paanch saal karyakaal, 164 CM ko Rajyapal niyukt karega.",
+    "hi": "अनुच्छेद एक पंक्ति में: 153 राज्यपाल होगा, 155 राष्ट्रपति नियुक्त करेगा, 156 पाँच वर्ष कार्यकाल, 164 मुख्यमंत्री को राज्यपाल नियुक्त करेगा।"
+   }
+  },
+  {
+   "category": {
+    "en": "Static GK",
+    "hg": "Static GK",
+    "hi": "स्थैतिक GK"
+   },
+   "date": "2026-12-31",
+   "id": "types-of-bonds",
+   "intro": {
+    "en": "Some bonds are named after food, animals and warriors. The name itself tells you the currency and the country — that is the whole exam game.",
+    "hg": "Kuch bonds ke naam khaane, jaanwar aur yoddha par rakhe gaye hain. Naam hi bata deta hai currency aur desh — exam ka poora khel yahi hai.",
+    "hi": "कुछ बॉन्ड के नाम खाने, जानवर और योद्धा पर रखे गए हैं। नाम ही मुद्रा और देश बता देता है — परीक्षा का पूरा खेल यही है।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Masala Bond — rupee-denominated, sold abroad by an Indian entity; the investor bears currency risk.",
+      "✗ Dim Sum Bond is a yuan bond sold outside mainland China.",
+      "✗ Samurai Bond is a yen bond sold in Japan by a foreign issuer.",
+      "✗ Panda Bond is a yuan bond sold inside China by a foreign issuer.",
+      "★ Extra: Bondi Bond (2018) was the World Bank's first blockchain-based bond."
+     ],
+     "hg": [
+      "✓ Masala Bond — rupee me jaari, Bharat ke bahar Bharatiya sanstha bechti hai; currency risk niveshak par rehta hai.",
+      "✗ Dim Sum Bond yuan bond hai jo mukhya China ke bahar bikta hai.",
+      "✗ Samurai Bond yen bond hai jo Japan me videshi jaari-karta bechta hai.",
+      "✗ Panda Bond yuan bond hai jo China ke andar videshi jaari-karta bechta hai.",
+      "★ Extra: Bondi Bond (2018) World Bank ka pehla blockchain-based bond tha."
+     ],
+     "hi": [
+      "✓ मसाला बॉन्ड — रुपये में जारी, भारत के बाहर भारतीय संस्था बेचती है; मुद्रा जोखिम निवेशक पर रहता है।",
+      "✗ डिम सम बॉन्ड युआन बॉन्ड है जो मुख्य चीन के बाहर बिकता है।",
+      "✗ सामुराई बॉन्ड येन बॉन्ड है जो जापान में विदेशी जारीकर्ता बेचता है।",
+      "✗ पांडा बॉन्ड युआन बॉन्ड है जो चीन के अंदर विदेशी जारीकर्ता बेचता है।",
+      "★ अतिरिक्त: बॉन्डी बॉन्ड (2018) विश्व बैंक का पहला ब्लॉकचेन-आधारित बॉन्ड था।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Dim Sum Bond",
+      "hg": "Dim Sum Bond",
+      "hi": "Dim Sum Bond"
+     },
+     {
+      "en": "Masala Bond",
+      "hg": "Masala Bond",
+      "hi": "Masala Bond"
+     },
+     {
+      "en": "Samurai Bond",
+      "hg": "Samurai Bond",
+      "hi": "Samurai Bond"
+     },
+     {
+      "en": "Panda Bond",
+      "hg": "Panda Bond",
+      "hi": "Panda Bond"
+     }
+    ],
+    "question": {
+     "en": "A rupee-denominated bond issued outside India by an Indian company is called:",
+     "hg": "Bharat ke bahar kisi Bharatiya company dwara rupee me jaari bond ko kya kehte hain?",
+     "hi": "भारत के बाहर किसी भारतीय कंपनी द्वारा रुपये में जारी बॉन्ड को क्या कहते हैं?"
+    }
+   },
+   "order": 4,
+   "sections": [
+    {
+     "label": {
+      "en": "Named bonds — currency tells the story",
+      "hg": "Naam wale bonds — currency hi kahani hai",
+      "hi": "नाम वाले बॉन्ड — मुद्रा ही कहानी है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Masala Bond",
+        "hg": "Masala Bond",
+        "hi": "मसाला बॉन्ड"
+       },
+       "value": {
+        "en": "Rupee-denominated bond issued outside India by an Indian entity. Currency risk stays with the investor, not the Indian borrower.",
+        "hg": "Rupee me jaari bond jo Bharat ke bahar koi Bharatiya sanstha bechti hai. Currency ka risk niveshak par rehta hai, Bharatiya udhaar lene wale par nahi.",
+        "hi": "रुपये में जारी बॉन्ड जो भारत के बाहर कोई भारतीय संस्था बेचती है। मुद्रा का जोखिम निवेशक पर रहता है, भारतीय उधार लेने वाले पर नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Dim Sum Bond",
+        "hg": "Dim Sum Bond",
+        "hi": "डिम सम बॉन्ड"
+       },
+       "value": {
+        "en": "Yuan (renminbi) bond issued outside mainland China, mainly in Hong Kong, by a foreign issuer.",
+        "hg": "Yuan (renminbi) bond jo mukhya China ke bahar, khaas taur par Hong Kong me, videshi jaari-karta bechta hai.",
+        "hi": "युआन (रेनमिनबी) बॉन्ड जो मुख्य चीन के बाहर, ख़ास तौर पर हांगकांग में, विदेशी जारीकर्ता बेचता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Panda Bond",
+        "hg": "Panda Bond",
+        "hi": "पांडा बॉन्ड"
+       },
+       "value": {
+        "en": "Yuan bond issued inside China by a foreign issuer. Dim Sum = outside China, Panda = inside China.",
+        "hg": "Yuan bond jo China ke andar videshi jaari-karta bechta hai. Dim Sum = China ke bahar, Panda = China ke andar.",
+        "hi": "युआन बॉन्ड जो चीन के अंदर विदेशी जारीकर्ता बेचता है। डिम सम = चीन के बाहर, पांडा = चीन के अंदर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Kangaroo Bond",
+        "hg": "Kangaroo Bond",
+        "hi": "कंगारू बॉन्ड"
+       },
+       "value": {
+        "en": "Australian dollar (AUD) bond issued in Australia by a foreign issuer.",
+        "hg": "Australian dollar (AUD) bond jo Australia me videshi jaari-karta bechta hai.",
+        "hi": "ऑस्ट्रेलियाई डॉलर (AUD) बॉन्ड जो ऑस्ट्रेलिया में विदेशी जारीकर्ता बेचता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Samurai Bond",
+        "hg": "Samurai Bond",
+        "hi": "सामुराई बॉन्ड"
+       },
+       "value": {
+        "en": "Yen bond issued in Japan by a foreign issuer.",
+        "hg": "Yen bond jo Japan me videshi jaari-karta bechta hai.",
+        "hi": "येन बॉन्ड जो जापान में विदेशी जारीकर्ता बेचता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Bulldog Bond",
+        "hg": "Bulldog Bond",
+        "hi": "बुलडॉग बॉन्ड"
+       },
+       "value": {
+        "en": "Pound sterling (GBP) bond issued in the United Kingdom by a foreign issuer.",
+        "hg": "Pound sterling (GBP) bond jo United Kingdom me videshi jaari-karta bechta hai.",
+        "hi": "पाउंड स्टर्लिंग (GBP) बॉन्ड जो यूनाइटेड किंगडम में विदेशी जारीकर्ता बेचता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Yankee Bond",
+        "hg": "Yankee Bond",
+        "hi": "यांकी बॉन्ड"
+       },
+       "value": {
+        "en": "US dollar bond issued in the United States by a foreign issuer.",
+        "hg": "US dollar bond jo America me videshi jaari-karta bechta hai.",
+        "hi": "अमेरिकी डॉलर बॉन्ड जो अमेरिका में विदेशी जारीकर्ता बेचता है।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Market and technology bonds",
+      "hg": "Market aur technology wale bonds",
+      "hi": "बाज़ार और प्रौद्योगिकी वाले बॉन्ड"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Gilt-Edged Securities",
+        "hg": "Gilt-Edged Securities",
+        "hi": "गिल्ट-एज्ड प्रतिभूतियाँ"
+       },
+       "value": {
+        "en": "High-quality government securities issued by the Central or State Governments and regulated by RBI. 'Gilt' means safest — repayment risk is the lowest.",
+        "hg": "Unch gunvatta wali sarkari pratibhutiyan jo Kendra ya Rajya Sarkar jaari karti hai aur RBI niyamit karta hai. 'Gilt' matlab sabse surakshit — paisa doobne ka risk sabse kam.",
+        "hi": "उच्च गुणवत्ता वाली सरकारी प्रतिभूतियाँ जो केंद्र या राज्य सरकार जारी करती है और RBI नियंत्रित करता है। 'गिल्ट' मतलब सबसे सुरक्षित — पैसा डूबने का जोखिम सबसे कम।"
+       }
+      },
+      {
+       "name": {
+        "en": "Eurobond",
+        "hg": "Eurobond",
+        "hi": "यूरोबॉन्ड"
+       },
+       "value": {
+        "en": "A bond issued in a currency different from the currency of the country where it is issued. Despite the name, it need not be in euros or in Europe.",
+        "hg": "Wo bond jo us desh ki currency se alag currency me jaari ho jahan wo becha jata hai. Naam ke bawjud iska euro ya Europe se hona zaroori nahi.",
+        "hi": "वह बॉन्ड जो उस देश की मुद्रा से अलग मुद्रा में जारी हो जहाँ वह बेचा जाता है। नाम के बावजूद इसका यूरो या यूरोप से होना ज़रूरी नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Bondi Bond",
+        "hg": "Bondi Bond",
+        "hi": "बॉन्डी बॉन्ड"
+       },
+       "value": {
+        "en": "World Bank's blockchain-based bond (2018, AUD 110 million), created and managed on distributed ledger technology — the world's first bond of its kind.",
+        "hg": "World Bank ka blockchain par bana bond (2018, AUD 110 million), jo distributed ledger technology par bana aur chala — duniya ka pehla aisa bond.",
+        "hi": "विश्व बैंक का ब्लॉकचेन पर बना बॉन्ड (2018, AUD 110 मिलियन), जो डिस्ट्रिब्यूटेड लेजर प्रौद्योगिकी पर बना और चला — दुनिया का पहला ऐसा बॉन्ड।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Masala is the only rupee bond in this list — and it is sold outside India, so the investor carries the currency risk.",
+     "China pair: Dim Sum is sold outside China (Hong Kong), Panda inside China. Examiners love swapping these two.",
+     "Animal-warrior map: Kangaroo = Australia (AUD), Samurai = Japan (yen), Bulldog = UK (pound), Yankee = USA (dollar).",
+     "Bondi (2018) is the technology one — World Bank, blockchain, AUD 110 million."
+    ],
+    "hg": [
+     "Is list me rupee wala sirf Masala hai — aur wo Bharat ke bahar bikta hai, isliye currency ka risk niveshak par rehta hai.",
+     "China wali jodi: Dim Sum China ke bahar (Hong Kong), Panda China ke andar. Examiner yehi do ulta karta hai.",
+     "Jaanwar-yoddha map: Kangaroo = Australia (AUD), Samurai = Japan (yen), Bulldog = UK (pound), Yankee = USA (dollar).",
+     "Bondi (2018) technology wala hai — World Bank, blockchain, AUD 110 million."
+    ],
+    "hi": [
+     "इस सूची में रुपये वाला सिर्फ़ मसाला है — और वह भारत के बाहर बिकता है, इसलिए मुद्रा का जोखिम निवेशक पर रहता है।",
+     "चीन वाली जोड़ी: डिम सम चीन के बाहर (हांगकांग), पांडा चीन के अंदर। परीक्षक यही दो उलटता है।",
+     "जानवर-योद्धा मानचित्र: कंगारू = ऑस्ट्रेलिया (AUD), सामुराई = जापान (येन), बुलडॉग = UK (पाउंड), यांकी = USA (डॉलर)।",
+     "बॉन्डी (2018) प्रौद्योगिकी वाला है — विश्व बैंक, ब्लॉकचेन, AUD 110 मिलियन।"
+    ]
+   },
+   "title": {
+    "en": "Types of Bonds You Should Know",
+    "hg": "Bonds ke Prakar — Exam Wale Naam",
+    "hi": "बॉन्ड के प्रकार — परीक्षा वाले नाम"
+   },
+   "trick": {
+    "en": "Masala = rupee outside India. Dim Sum outside China, Panda inside. Kangaroo jumps in Australia, Samurai fights in Japan.",
+    "hg": "Masala = rupee Bharat ke bahar. Dim Sum China ke bahar, Panda andar. Kangaroo Australia me koodta hai, Samurai Japan me ladta hai.",
+    "hi": "मसाला = रुपया भारत के बाहर। डिम सम चीन के बाहर, पांडा अंदर। कंगारू ऑस्ट्रेलिया में कूदता है, सामुराई जापान में लड़ता है।"
+   }
+  },
+  {
+   "category": {
+    "en": "Static GK",
+    "hg": "Static GK",
+    "hi": "स्थैतिक GK"
+   },
+   "date": "2026-12-31",
+   "id": "rbi-act-1934-sections",
+   "intro": {
+    "en": "Six sections, one story: who issues notes, which department, what denominations, what form, legal tender — and how a note stops being legal tender.",
+    "hg": "Chhe dhara, ek kahani: note kaun jaari karega, kaunsa vibhag, kitne mulya ke note, kaisa roop, legal tender — aur note legal tender hona band kaise hota hai.",
+    "hi": "छह धाराएँ, एक कहानी: नोट कौन जारी करेगा, कौन-सा विभाग, कितने मूल्य के नोट, कैसा रूप, लीगल टेंडर — और नोट का लीगल टेंडर होना बंद कैसे होता है।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Central Government approves, after considering RBI Central Board's recommendations — Section 25.",
+      "✗ RBI Governor alone does not approve note design.",
+      "✗ Finance Secretary has no such role under Section 25.",
+      "✗ Parliament passes the Act, but note design approval is the Central Government's job.",
+      "★ Extra: Section 26A works the same way — Central Government declares notes cease to be legal tender, on RBI Board's recommendation."
+     ],
+     "hg": [
+      "✓ Kendra Sarkar anumodan deti hai, RBI Central Board ki sifarishon par vichar ke baad — Dhara 25.",
+      "✗ Sirf RBI Governor note design ka anumodan nahi deta.",
+      "✗ Dhara 25 ke tahat Vittta Sachiv ki aisi bhoomika nahi hai.",
+      "✗ Sansad Act banati hai, par note design ka anumodan Kendra Sarkar ka kaam hai.",
+      "★ Extra: Dhara 26A bhi aise hi chalti hai — Kendra Sarkar ghoshna karti hai ki note legal tender nahi rahe, RBI Board ki sifarish par."
+     ],
+     "hi": [
+      "✓ केंद्र सरकार अनुमोदन देती है, RBI केंद्रीय बोर्ड की सिफ़ारिशों पर विचार के बाद — धारा 25।",
+      "✗ सिर्फ़ RBI गवर्नर नोट डिज़ाइन का अनुमोदन नहीं देता।",
+      "✗ धारा 25 के तहत वित्त सचिव की ऐसी भूमिका नहीं है।",
+      "✗ संसद अधिनियम बनाती है, पर नोट डिज़ाइन का अनुमोदन केंद्र सरकार का काम है।",
+      "★ अतिरिक्त: धारा 26A भी ऐसे ही चलती है — केंद्र सरकार घोषणा करती है कि नोट लीगल टेंडर नहीं रहे, RBI बोर्ड की सिफ़ारिश पर।"
+     ]
+    },
+    "options": [
+     {
+      "en": "RBI Governor alone",
+      "hg": "Sirf RBI Governor",
+      "hi": "सिर्फ़ RBI गवर्नर"
+     },
+     {
+      "en": "Central Government, on RBI Central Board's recommendation",
+      "hg": "Kendra Sarkar, RBI Central Board ki sifarish par",
+      "hi": "केंद्र सरकार, RBI केंद्रीय बोर्ड की सिफ़ारिश पर"
+     },
+     {
+      "en": "Finance Secretary",
+      "hg": "Vittta Sachiv",
+      "hi": "वित्त सचिव"
+     },
+     {
+      "en": "Parliament",
+      "hg": "Sansad",
+      "hi": "संसद"
+     }
+    ],
+    "question": {
+     "en": "Under the RBI Act, who approves the design, form and material of bank notes?",
+     "hg": "RBI Act ke tahat bank note ke design, roop aur samagri ka anumodan kaun deta hai?",
+     "hi": "RBI अधिनियम के तहत बैंक नोट के डिज़ाइन, रूप और सामग्री का अनुमोदन कौन देता है?"
+    }
+   },
+   "order": 5,
+   "sections": [
+    {
+     "label": {
+      "en": "Section by section",
+      "hg": "Dhara dar dhara",
+      "hi": "धारा दर धारा"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Section 22 — Right to Issue Bank Notes",
+        "hg": "Section 22 — Right to Issue Bank Notes",
+        "hi": "धारा 22 — बैंक नोट जारी करने का अधिकार"
+       },
+       "value": {
+        "en": "RBI has the sole right to issue bank notes in India, subject to the Act. No other body can issue currency notes.",
+        "hg": "Bharat me bank note jaari karne ka ekmatra adhikar RBI ke paas hai, Act ki sharton ke tahat. Koi aur sanstha currency note jaari nahi kar sakti.",
+        "hi": "भारत में बैंक नोट जारी करने का एकमात्र अधिकार RBI के पास है, अधिनियम की शर्तों के तहत। कोई और संस्था करेंसी नोट जारी नहीं कर सकती।"
+       }
+      },
+      {
+       "name": {
+        "en": "Section 23 — Issue Department",
+        "hg": "Section 23 — Issue Department",
+        "hi": "धारा 23 — निर्गम विभाग"
+       },
+       "value": {
+        "en": "RBI's Issue Department handles the issue of bank notes. Note issue is kept separate from RBI's banking work.",
+        "hg": "RBI ka Issue Department (Nirgam Vibhag) bank note jaari karne ka kaam dekhta hai. Note jaari karna RBI ke banking kaam se alag rakha jata hai.",
+        "hi": "RBI का निर्गम विभाग बैंक नोट जारी करने का काम देखता है। नोट जारी करना RBI के बैंकिंग काम से अलग रखा जाता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Section 24 — Denominations of Notes",
+        "hg": "Section 24 — Denominations of Notes",
+        "hi": "धारा 24 — नोटों के मूल्यवर्ग"
+       },
+       "value": {
+        "en": "Deals with the denominations (values) in which bank notes can be issued.",
+        "hg": "Bank note kin-kin mulyon (denominations) me jaari ho sakte hain, ye dhara wahi batati hai.",
+        "hi": "बैंक नोट किन-किन मूल्यों (मूल्यवर्गों) में जारी हो सकते हैं, यह धारा वही बताती है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Section 25 — Form and Material of Bank Notes",
+        "hg": "Section 25 — Form and Material of Bank Notes",
+        "hi": "धारा 25 — बैंक नोटों का रूप और सामग्री"
+       },
+       "value": {
+        "en": "The design, form and material of bank notes are as approved by the Central Government, after considering the recommendations of RBI's Central Board. Exam favourite: approval is by the Central Government, not RBI alone.",
+        "hg": "Bank note ka design, roop aur samagri Kendra Sarkar ke anumodan se tay hota hai, RBI ke Central Board ki sifarishon par vichar ke baad. Exam pasandeeda: anumodan Kendra Sarkar deti hai, sirf RBI nahi.",
+        "hi": "बैंक नोट का डिज़ाइन, रूप और सामग्री केंद्र सरकार के अनुमोदन से तय होता है, RBI के केंद्रीय बोर्ड की सिफ़ारिशों पर विचार के बाद। परीक्षा-पसंदीदा: अनुमोदन केंद्र सरकार देती है, सिर्फ़ RBI नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Section 26 — Legal Tender Character",
+        "hg": "Section 26 — Legal Tender Character",
+        "hi": "धारा 26 — लीगल टेंडर का स्वरूप"
+       },
+       "value": {
+        "en": "Every bank note is legal tender in India for the amount written on it, guaranteed by the Central Government — it must be accepted in payment.",
+        "hg": "Har bank note Bharat me uspar likhi rakam ke liye legal tender hai, Kendra Sarkar ki guarantee ke saath — bhugtan me use lena padta hai.",
+        "hi": "हर बैंक नोट भारत में उसपर लिखी रकम के लिए लीगल टेंडर है, केंद्र सरकार की गारंटी के साथ — भुगतान में उसे लेना पड़ता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Section 26A — Notes Cease to be Legal Tender",
+        "hg": "Section 26A — Notes Cease to be Legal Tender",
+        "hi": "धारा 26A — नोटों का लीगल टेंडर होना बंद"
+       },
+       "value": {
+        "en": "The Central Government, on RBI Central Board's recommendation, can declare that a series of bank notes of any denomination shall cease to be legal tender. This is the section behind demonetisation-type announcements.",
+        "hg": "Kendra Sarkar, RBI Central Board ki sifarish par, ghoshna kar sakti hai ki kisi mulya ke note ki shrinkhala legal tender nahi rahegi. Notebandi jaisi ghoshna ke peeche yahi dhara hai.",
+        "hi": "केंद्र सरकार, RBI केंद्रीय बोर्ड की सिफ़ारिश पर, घोषणा कर सकती है कि किसी मूल्य के नोट की शृंखला लीगल टेंडर नहीं रहेगी। नोटबंदी जैसी घोषणा के पीछे यही धारा है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "22 = sole right with RBI, 23 = Issue Department does the work.",
+     "25 is the trap: design/form/material is approved by the Central Government on RBI Central Board's recommendation.",
+     "26 makes a note legal tender; 26A is how it stops being legal tender — again Central Government, on RBI Board's recommendation.",
+     "Coins are different: they are issued by the Government of India under the Coinage Act, not by RBI."
+    ],
+    "hg": [
+     "22 = ekmatra adhikar RBI ke paas, 23 = Issue Department kaam karta hai.",
+     "25 jaal hai: design/roop/samagri ka anumodan Kendra Sarkar deti hai, RBI Central Board ki sifarish par.",
+     "26 note ko legal tender banati hai; 26A se legal tender hona band hota hai — phir Kendra Sarkar, RBI Board ki sifarish par.",
+     "Sikke alag hain: ve Bharat Sarkar Coinage Act ke tahat jaari karti hai, RBI nahi."
+    ],
+    "hi": [
+     "22 = एकमात्र अधिकार RBI के पास, 23 = निर्गम विभाग काम करता है।",
+     "25 जाल है: डिज़ाइन/रूप/सामग्री का अनुमोदन केंद्र सरकार देती है, RBI केंद्रीय बोर्ड की सिफ़ारिश पर।",
+     "26 नोट को लीगल टेंडर बनाती है; 26A से लीगल टेंडर होना बंद होता है — फिर केंद्र सरकार, RBI बोर्ड की सिफ़ारिश पर।",
+     "सिक्के अलग हैं: वे भारत सरकार सिक्का अधिनियम के तहत जारी करती है, RBI नहीं।"
+    ]
+   },
+   "title": {
+    "en": "RBI Act 1934 — Bank Note Sections 22 to 26A",
+    "hg": "RBI Act 1934 — Bank Note wali Dhara 22 se 26A",
+    "hi": "RBI अधिनियम 1934 — बैंक नोट वाली धारा 22 से 26A"
+   },
+   "trick": {
+    "en": "22 Right, 23 Department, 24 Denomination, 25 Design (Govt approves), 26 Legal, 26A Legal khatm.",
+    "hg": "22 Adhikar, 23 Vibhag, 24 Mulya, 25 Design (Sarkar anumodan), 26 Legal, 26A Legal khatm.",
+    "hi": "22 अधिकार, 23 विभाग, 24 मूल्य, 25 डिज़ाइन (सरकार अनुमोदन), 26 लीगल, 26A लीगल ख़त्म।"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "category": {
+    "en": "Banking Topic",
+    "hg": "Banking Topic",
+    "hi": "बैंकिंग विषय"
+   },
+   "date": "2026-12-31",
+   "id": "small-account-vs-bsbda",
+   "intro": {
+    "en": "All three belong to the zero-balance family, but KYC and limits differ. The favourite exam twist is which limits apply to BSBDA-Small — answer: all the Small Account limits.",
+    "hg": "Teeno zero-balance duniya ke account hain, par KYC aur seema alag hai. Exam me sabse zyada ghumaya jata hai ki BSBDA-Small par kaunsi seema lagti hai — jawab: Small Account wali saari seemayein.",
+    "hi": "तीनों शून्य-बैलेंस दुनिया के खाते हैं, पर KYC और सीमा अलग है। परीक्षा में सबसे ज़्यादा घुमाया जाता है कि BSBDA-स्मॉल पर कौन-सी सीमा लगती है — जवाब: स्मॉल अकाउंट वाली सारी सीमाएँ।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ ₹10,000: Small Account limits apply to BSBDA-Small — withdrawals + transfers together up to ₹10,000 a month.",
+      "✗ ₹5,000: no such limit exists; the amount has been halved.",
+      "✗ ₹25,000: not a Small Account limit either; the right pair is 1 lakh a year / 10 thousand a month.",
+      "✗ No limit, it is a BSBDA: that is the trap — facilities are BSBDA's, limits are the Small Account's.",
+      "★ Extra: yearly credits ₹1,00,000 and balance up to ₹50,000 — remember all three together (1-10-50)."
+     ],
+     "hg": [
+      "✓ ₹10,000: BSBDA-Small par Small Account ki seema lagu hai — mahine me nikaasi + transfer kul ₹10,000 tak.",
+      "✗ ₹5,000: ye seema kahin nahi hai; rakam aadhi kar di gayi hai.",
+      "✗ ₹25,000: ye bhi Small Account ki seema nahi hai; sahi jodi 1 lakh saal / 10 hazaar mahina hai.",
+      "✗ Koi seema nahi, BSBDA hai: yahi jaal hai — suvidha BSBDA wali hai, par seema Small Account wali lagti hai.",
+      "★ Extra: saal bhar kul credit ₹1,00,000 aur balance ₹50,000 tak — teeno seemayein ek saath yaad rakho (1-10-50)."
+     ],
+     "hi": [
+      "✓ ₹10,000: BSBDA-स्मॉल पर स्मॉल अकाउंट की सीमा लागू है — महीने में निकासी + ट्रांसफ़र कुल ₹10,000 तक।",
+      "✗ ₹5,000: यह सीमा कहीं नहीं है; रकम आधी कर दी गई है।",
+      "✗ ₹25,000: यह भी स्मॉल अकाउंट की सीमा नहीं है; सही जोड़ी 1 लाख साल / 10 हज़ार महीना है।",
+      "✗ कोई सीमा नहीं, BSBDA है: यही जाल है — सुविधा BSBDA वाली है, पर सीमा स्मॉल अकाउंट वाली लगती है।",
+      "★ अतिरिक्त: साल भर कुल क्रेडिट ₹1,00,000 और बैलेंस ₹50,000 तक — तीनों सीमाएँ एक साथ याद रखो (1-10-50)।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹5,000",
+      "hg": "₹5,000",
+      "hi": "₹5,000"
+     },
+     {
+      "en": "₹10,000",
+      "hg": "₹10,000",
+      "hi": "₹10,000"
+     },
+     {
+      "en": "₹25,000",
+      "hg": "₹25,000",
+      "hi": "₹25,000"
+     },
+     {
+      "en": "No limit, it is a BSBDA",
+      "hg": "Koi seema nahi, BSBDA hai",
+      "hi": "कोई सीमा नहीं, BSBDA है"
+     }
+    ],
+    "question": {
+     "en": "In a BSBDA-Small account, what is the maximum total of withdrawals and transfers in one month?",
+     "hg": "BSBDA-Small account me ek mahine me nikaasi aur transfer milakar zyada se zyada kitni rakam ho sakti hai?",
+     "hi": "BSBDA-स्मॉल खाते में एक महीने में निकासी और ट्रांसफ़र मिलाकर ज़्यादा से ज़्यादा कितनी रकम हो सकती है?"
+    }
+   },
+   "order": 1,
+   "params": [
+    {
+     "label": {
+      "en": "KYC type",
+      "hg": "KYC kaisa hota hai",
+      "hi": "KYC कैसा होता है"
+     },
+     "values": [
+      {
+       "en": "Simplified KYC — self-attested photo plus signature or thumb impression before a bank official. No OVD needed.",
+       "hg": "Simplified KYC — khud ke sign wali photo aur bank adhikari ke saamne sign ya angoothe ka nishan. OVD document zaroori nahi.",
+       "hi": "सरल KYC — खुद के हस्ताक्षर वाली फ़ोटो और बैंक अधिकारी के सामने हस्ताक्षर या अँगूठे का निशान। OVD दस्तावेज़ ज़रूरी नहीं।"
+      },
+      {
+       "en": "Normal (full) KYC — opened with OVD documents.",
+       "hg": "Normal (poora) KYC — OVD document ke saath khulta hai.",
+       "hi": "सामान्य (पूरा) KYC — OVD दस्तावेज़ के साथ खुलता है।"
+      },
+      {
+       "en": "A BSBDA opened with simplified KYC — that is why 'Small' joins the name.",
+       "hg": "Simplified KYC par khula hua BSBDA. Isiliye naam me 'Small' jud jata hai.",
+       "hi": "सरल KYC पर खुला हुआ BSBDA। इसीलिए नाम में 'स्मॉल' जुड़ जाता है।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Minimum balance",
+      "hg": "Minimum balance",
+      "hi": "न्यूनतम बैलेंस"
+     },
+     "values": [
+      {
+       "en": "Zero — no minimum balance to maintain.",
+       "hg": "Zero — koi minimum balance nahi rakhna padta.",
+       "hi": "शून्य — कोई न्यूनतम बैलेंस नहीं रखना पड़ता।"
+      },
+      {
+       "en": "Zero — the identity of BSBDA, no minimum-balance condition.",
+       "hg": "Zero — yahi BSBDA ki pehchan hai, minimum balance ki shart nahi.",
+       "hi": "शून्य — यही BSBDA की पहचान है, न्यूनतम बैलेंस की शर्त नहीं।"
+      },
+      {
+       "en": "Zero — BSBDA facility, no minimum balance.",
+       "hg": "Zero — BSBDA wali suvidha, minimum balance nahi.",
+       "hi": "शून्य — BSBDA वाली सुविधा, न्यूनतम बैलेंस नहीं।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Total credits in a financial year",
+      "hg": "Saal bhar me kul credit (jama) ki seema",
+      "hi": "साल भर में कुल क्रेडिट (जमा) की सीमा"
+     },
+     "values": [
+      {
+       "en": "Up to ₹1,00,000. Credits cannot exceed this.",
+       "hg": "₹1,00,000 tak. Isse zyada jama nahi ho sakta.",
+       "hi": "₹1,00,000 तक। इससे ज़्यादा जमा नहीं हो सकता।"
+      },
+      {
+       "en": "No such limit.",
+       "hg": "Aisi koi seema nahi.",
+       "hi": "ऐसी कोई सीमा नहीं।"
+      },
+      {
+       "en": "Up to ₹1,00,000 — the Small Account limit applies here too.",
+       "hg": "₹1,00,000 tak — Small Account wali seema yahan bhi lagu.",
+       "hi": "₹1,00,000 तक — स्मॉल अकाउंट वाली सीमा यहाँ भी लागू।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Maximum balance at any time",
+      "hg": "Balance kabhi kitna ho sakta hai",
+      "hi": "बैलेंस कभी कितना हो सकता है"
+     },
+     "values": [
+      {
+       "en": "Never above ₹50,000. Government grants, welfare benefits and procurement payments are kept out of this count.",
+       "hg": "₹50,000 se zyada kabhi nahi. Haan, sarkari anudan, kalyan labh aur kharid ke bhugtan wali jama is ginati se bahar rehti hai.",
+       "hi": "₹50,000 से ज़्यादा कभी नहीं। हाँ, सरकारी अनुदान, कल्याण लाभ और खरीद के भुगतान वाली जमा इस गिनती से बाहर रहती है।"
+      },
+      {
+       "en": "No such ceiling on the balance.",
+       "hg": "Balance par aisi koi upar ki seema nahi.",
+       "hi": "बैलेंस पर ऐसी कोई ऊपर की सीमा नहीं।"
+      },
+      {
+       "en": "Not above ₹50,000 — with the same government-grant/welfare exception.",
+       "hg": "₹50,000 se zyada nahi — sarkari anudan/kalyan wali chhoot yahan bhi waisi hi.",
+       "hi": "₹50,000 से ज़्यादा नहीं — सरकारी अनुदान/कल्याण वाली छूट यहाँ भी वैसी ही।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Withdrawals + transfers in a month",
+      "hg": "Mahine me nikaasi + transfer ki seema",
+      "hi": "महीने में निकासी + ट्रांसफ़र की सीमा"
+     },
+     "values": [
+      {
+       "en": "₹10,000 in total — withdrawals and transfers counted together.",
+       "hg": "Kul ₹10,000 tak. Nikaasi aur transfer dono milakar ginay jate hain.",
+       "hi": "कुल ₹10,000 तक। निकासी और ट्रांसफ़र दोनों मिलाकर गिने जाते हैं।"
+      },
+      {
+       "en": "No such amount limit. At least 4 withdrawals a month are free, including ATM withdrawals at other banks' ATMs.",
+       "hg": "Rakam ki aisi seema nahi. Mahine me kam se kam 4 nikaasi bilkul free milti hain (ATM sahit, dusre bank ke ATM par bhi).",
+       "hi": "रकम की ऐसी सीमा नहीं। महीने में कम से कम 4 निकासी बिल्कुल मुफ़्त मिलती हैं (ATM सहित, दूसरे बैंक के ATM पर भी)।"
+      },
+      {
+       "en": "₹10,000 in total — the Small Account limit applies, so free withdrawals stay within it.",
+       "hg": "Kul ₹10,000 tak — Small Account wali seema lagu, isliye free nikaasi bhi isi dayre me rahegi.",
+       "hi": "कुल ₹10,000 तक — स्मॉल अकाउंट वाली सीमा लागू, इसलिए मुफ़्त निकासी भी इसी दायरे में रहेगी।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Foreign inward remittance",
+      "hg": "Videsh se paisa (foreign remittance)",
+      "hi": "विदेश से पैसा (फ़ॉरेन रेमिटेंस)"
+     },
+     "values": [
+      {
+       "en": "Not permitted. Full KYC is needed to receive money from abroad.",
+       "hg": "Nahi aata. Videsh se paisa lene ke liye normal KYC poora karna padega.",
+       "hi": "नहीं आता। विदेश से पैसा लेने के लिए सामान्य KYC पूरा करना पड़ेगा।"
+      },
+      {
+       "en": "Full KYC is done, so it can come under the usual rules.",
+       "hg": "Normal KYC hai, isliye aam niyamon se aa sakta hai.",
+       "hi": "सामान्य KYC है, इसलिए आम नियमों से आ सकता है।"
+      },
+      {
+       "en": "Not permitted — simplified KYC, so the Small Account bar applies.",
+       "hg": "Nahi aata — simplified KYC hai, isliye Small Account wala pratibandh lagu.",
+       "hi": "नहीं आता — सरल KYC है, इसलिए स्मॉल अकाउंट वाला प्रतिबंध लागू।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "How long the account stays valid",
+      "hg": "Account kitne samay chalta hai",
+      "hi": "खाता कितने समय चलता है"
+     },
+     "values": [
+      {
+       "en": "First 12 months, extended by another 12 if proof of having applied for an OVD is shown.",
+       "hg": "Pehle 12 mahine. Agar OVD ke liye apply karne ka saboot de do, toh aur 12 mahine badh jata hai.",
+       "hi": "पहले 12 महीने। अगर OVD के लिए आवेदन करने का सबूत दे दो, तो और 12 महीने बढ़ जाता है।"
+      },
+      {
+       "en": "No such time limit — a full-KYC account normally continues.",
+       "hg": "Aisi samay-seema nahi — normal KYC wala account aam taur par chalta rehta hai.",
+       "hi": "ऐसी समय-सीमा नहीं — सामान्य KYC वाला खाता आम तौर पर चलता रहता है।"
+      },
+      {
+       "en": "12 months plus 12 more on proof of OVD application — the Small Account rule.",
+       "hg": "12 mahine + OVD apply ke saboot par aur 12 mahine — Small Account wala niyam.",
+       "hi": "12 महीने + OVD आवेदन के सबूत पर और 12 महीने — स्मॉल अकाउंट वाला नियम।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Free facilities",
+      "hg": "Muft suvidhayein",
+      "hi": "मुफ़्त सुविधाएँ"
+     },
+     "values": [
+      {
+       "en": "Basic deposits and withdrawals within the limits. The full BSBDA free-facility package does not apply.",
+       "hg": "Seema ke andar basic jama-nikaasi. BSBDA wali muft suvidhaon ka poora package is par lagu nahi hota.",
+       "hi": "सीमा के अंदर बुनियादी जमा-निकासी। BSBDA वाली मुफ़्त सुविधाओं का पूरा पैकेज इस पर लागू नहीं होता।"
+      },
+      {
+       "en": "From 1 April 2026: free debit card (no annual fee), free cheque book of at least 25 leaves a year, free internet/mobile banking, passbook/statement, cash deposit and electronic credit. UPI, NEFT, RTGS, IMPS and point-of-sale card payments do not count in the 4 free withdrawals — only ATM/branch withdrawals and transfers count.",
+       "hg": "1 April 2026 se: muft debit card (saalana fees nahi), saal me kam se kam 25 panne ki muft cheque book, muft internet/mobile banking, passbook/statement, cash deposit aur electronic credit ki suvidha. UPI, NEFT, RTGS, IMPS aur dukaan par card payment (PoS) 4 free nikaasi ki ginati me nahi aate — ginati sirf ATM/branch nikaasi aur transfer ki hoti hai.",
+       "hi": "1 अप्रैल 2026 से: मुफ़्त डेबिट कार्ड (सालाना फ़ीस नहीं), साल में कम से कम 25 पन्ने की मुफ़्त चेक बुक, मुफ़्त इंटरनेट/मोबाइल बैंकिंग, पासबुक/स्टेटमेंट, नकद जमा और इलेक्ट्रॉनिक क्रेडिट की सुविधा। UPI, NEFT, RTGS, IMPS और दुकान पर कार्ड भुगतान (PoS) 4 मुफ़्त निकासी की गिनती में नहीं आते — गिनती सिर्फ़ ATM/शाखा निकासी और ट्रांसफ़र की होती है।"
+      },
+      {
+       "en": "BSBDA facilities apply, but every transaction stays within the Small Account limits.",
+       "hg": "BSBDA wali suvidhayein milti hain, par har len-den Small Account ki seemaon ke andar hi rahega.",
+       "hi": "BSBDA वाली सुविधाएँ मिलती हैं, पर हर लेन-देन स्मॉल अकाउंट की सीमाओं के अंदर ही रहेगा।"
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "BSBDA-Small = BSBDA facilities + Small Account limits. Hold both together — that is the exam point.",
+     "Crossing a limit can freeze the account; submit full-KYC documents and it converts to a regular BSBDA.",
+     "The 1 April 2026 change: UPI/NEFT/RTGS/IMPS/PoS digital payments are not counted in the 4 free withdrawals.",
+     "Government grants, welfare benefits and procurement payments are excluded from the ₹50,000 balance ceiling — the exception students usually miss."
+    ],
+    "hg": [
+     "BSBDA-Small = BSBDA ki suvidha + Small Account ki seema. Dono baatein ek saath yaad rakho, yahi exam ka point hai.",
+     "Seema paar ho jaye toh account freeze ho sakta hai; normal KYC ke document de do toh account aam BSBDA me badal jata hai.",
+     "1 April 2026 wala badlav: UPI/NEFT/RTGS/IMPS/PoS digital bhugtan 4 free nikaasi me ginay nahi jate.",
+     "Balance wali ₹50,000 seema me sarkari anudan, kalyan labh aur kharid-bhugtan ki jama nahi gini jati — ye chhoot aksar chhoot jati hai padhai me."
+    ],
+    "hi": [
+     "BSBDA-स्मॉल = BSBDA की सुविधा + स्मॉल अकाउंट की सीमा। दोनों बातें एक साथ याद रखो, यही परीक्षा का बिंदु है।",
+     "सीमा पार हो जाए तो खाता फ़्रीज़ हो सकता है; सामान्य KYC के दस्तावेज़ दे दो तो खाता आम BSBDA में बदल जाता है।",
+     "1 अप्रैल 2026 वाला बदलाव: UPI/NEFT/RTGS/IMPS/PoS डिजिटल भुगतान 4 मुफ़्त निकासी में गिने नहीं जाते।",
+     "बैलेंस वाली ₹50,000 सीमा में सरकारी अनुदान, कल्याण लाभ और खरीद-भुगतान की जमा नहीं गिनी जाती — यह छूट अक्सर छूट जाती है पढ़ाई में।"
+    ]
+   },
+   "title": {
+    "en": "Small Account vs BSBDA vs BSBDA-Small",
+    "hg": "Small Account vs BSBDA vs BSBDA-Small",
+    "hi": "स्मॉल अकाउंट बनाम BSBDA बनाम BSBDA-स्मॉल"
+   },
+   "trick": {
+    "en": "Small means 1-10-50: 1 lakh credits a year, 10 thousand withdrawals-transfers a month, balance never above 50 thousand. See BSBDA-Small, stick the same 1-10-50 on it.",
+    "hg": "Small matlab 1-10-50: saal me 1 lakh jama, mahine me 10 hazaar nikaasi-transfer, balance kabhi 50 hazaar se upar nahi. Aur BSBDA-Small dikhe toh yahi 1-10-50 us par bhi chipka do.",
+    "hi": "स्मॉल मतलब 1-10-50: साल में 1 लाख जमा, महीने में 10 हज़ार निकासी-ट्रांसफ़र, बैलेंस कभी 50 हज़ार से ऊपर नहीं। और BSBDA-स्मॉल दिखे तो यही 1-10-50 उस पर भी चिपका दो।"
+   },
+   "types": [
+    {
+     "en": "Small Account",
+     "hg": "Small Account",
+     "hi": "स्मॉल अकाउंट",
+     "short": {
+      "en": "Small",
+      "hg": "Small",
+      "hi": "स्मॉल"
+     }
+    },
+    {
+     "en": "BSBDA",
+     "hg": "BSBDA",
+     "hi": "BSBDA",
+     "short": {
+      "en": "BSBDA",
+      "hg": "BSBDA",
+      "hi": "BSBDA"
+     }
+    },
+    {
+     "en": "BSBDA-Small",
+     "hg": "BSBDA-Small",
+     "hi": "BSBDA-स्मॉल",
+     "short": {
+      "en": "BSBDA-\nSmall",
+      "hg": "BSBDA-\nSmall",
+      "hi": "BSBDA-स्मॉल"
+     }
+    }
+   ]
+  },
+  {
+   "category": {
+    "en": "Banking Topic",
+    "hg": "Banking Topic",
+    "hi": "बैंकिंग विषय"
+   },
+   "date": "2026-12-31",
+   "id": "priority-sector-lending",
+   "intro": {
+    "en": "RBI makes banks lend a fixed share to sectors that need credit most — farming, small business, weaker sections. Targets are a percentage of ANBC (Adjusted Net Bank Credit) or off-balance-sheet equivalent, whichever is higher. Current rulebook: RBI PSL Directions 2025, effective 1 April 2025.",
+    "hg": "RBI bankon ko majboor karta hai ki ve apne karz ka tay hissa un kshetro ko dein jinhe credit ki sabse zyada zaroorat hai — kheti, chhota vyapaar, kamzor varg. Target ANBC (Adjusted Net Bank Credit) ya off-balance-sheet barabar rakam, jo zyada ho, uska pratishat hota hai. Maujooda niyam: RBI PSL Directions 2025, 1 April 2025 se lagu.",
+    "hi": "RBI बैंकों को मजबूर करता है कि वे अपने ऋण का तय हिस्सा उन क्षेत्रों को दें जिन्हें क्रेडिट की सबसे ज़्यादा ज़रूरत है — खेती, छोटा व्यापार, कमज़ोर वर्ग। लक्ष्य ANBC (समायोजित निवल बैंक क्रेडिट) या ऑफ-बैलेंस-शीट बराबर रकम, जो ज़्यादा हो, उसका प्रतिशत होता है। मौजूदा नियम: RBI PSL निर्देश 2025, 1 अप्रैल 2025 से लागू।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ 75% — RRBs have the highest PSL target.",
+      "✗ 40% is for domestic banks and foreign banks.",
+      "✗ 60% is for Small Finance Banks and Urban Cooperative Banks (since the 2025 Directions).",
+      "✗ No target applies to payment banks, which cannot lend.",
+      "★ Extra: RRB weaker-section sub-target is 15%, higher than the 12% for other banks."
+     ],
+     "hg": [
+      "✓ 75% — RRB ka PSL target sabse zyada hai.",
+      "✗ 40% gharelu bankon aur videshi bankon ke liye hai.",
+      "✗ 60% Small Finance Bank aur Urban Cooperative Bank ke liye hai (2025 ke nirdeshon se).",
+      "✗ Koi target payment bank par lagu hai, jo karz de hi nahi sakte.",
+      "★ Extra: RRB ka kamzor varg up-lakshya 15% hai, dusre bankon ke 12% se zyada."
+     ],
+     "hi": [
+      "✓ 75% — RRB का PSL लक्ष्य सबसे ज़्यादा है।",
+      "✗ 40% घरेलू बैंकों और विदेशी बैंकों के लिए है।",
+      "✗ 60% लघु वित्त बैंक और शहरी सहकारी बैंक के लिए है (2025 के निर्देशों से)।",
+      "✗ कोई लक्ष्य भुगतान बैंक पर लागू है, जो ऋण दे ही नहीं सकते।",
+      "★ अतिरिक्त: RRB का कमज़ोर वर्ग उप-लक्ष्य 15% है, दूसरे बैंकों के 12% से ज़्यादा।"
+     ]
+    },
+    "options": [
+     {
+      "en": "40% of ANBC",
+      "hg": "ANBC ka 40%",
+      "hi": "ANBC का 40%"
+     },
+     {
+      "en": "60% of ANBC",
+      "hg": "ANBC ka 60%",
+      "hi": "ANBC का 60%"
+     },
+     {
+      "en": "75% of ANBC",
+      "hg": "ANBC ka 75%",
+      "hi": "ANBC का 75%"
+     },
+     {
+      "en": "No target",
+      "hg": "Koi target nahi",
+      "hi": "कोई लक्ष्य नहीं"
+     }
+    ],
+    "question": {
+     "en": "What is the priority sector lending target for Regional Rural Banks?",
+     "hg": "Kshetriya Gramin Bankon ke liye priority sector lending target kitna hai?",
+     "hi": "क्षेत्रीय ग्रामीण बैंकों के लिए प्राथमिकता क्षेत्र ऋण लक्ष्य कितना है?"
+    }
+   },
+   "order": 2,
+   "sections": [
+    {
+     "label": {
+      "en": "Bank-wise PSL targets",
+      "hg": "Bank ke hisaab se PSL target",
+      "hi": "बैंक के हिसाब से PSL लक्ष्य"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Domestic banks + foreign banks (20+ branches)",
+        "hg": "Domestic banks + foreign banks (20+ branches)",
+        "hi": "घरेलू बैंक + विदेशी बैंक (20+ शाखाएँ)"
+       },
+       "value": {
+        "en": "40% of ANBC.",
+        "hg": "ANBC ka 40%.",
+        "hi": "ANBC का 40%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Regional Rural Banks (RRBs)",
+        "hg": "Regional Rural Banks (RRBs)",
+        "hi": "क्षेत्रीय ग्रामीण बैंक (RRB)"
+       },
+       "value": {
+        "en": "75% — the highest target, because RRBs exist for rural credit.",
+        "hg": "75% — sabse zyada target, kyunki RRB gramin credit ke liye hi bane hain.",
+        "hi": "75% — सबसे ज़्यादा लक्ष्य, क्योंकि RRB ग्रामीण क्रेडिट के लिए ही बने हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Small Finance Banks (SFBs)",
+        "hg": "Small Finance Banks (SFBs)",
+        "hi": "लघु वित्त बैंक (SFB)"
+       },
+       "value": {
+        "en": "60% (reduced from 75% under the 2025 Directions).",
+        "hg": "60% (2025 ke nirdeshon me 75% se ghata).",
+        "hi": "60% (2025 के निर्देशों में 75% से घटा)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Urban Cooperative Banks (UCBs)",
+        "hg": "Urban Cooperative Banks (UCBs)",
+        "hi": "शहरी सहकारी बैंक (UCB)"
+       },
+       "value": {
+        "en": "60% (reduced from 75% under the 2025 Directions).",
+        "hg": "60% (2025 ke nirdeshon me 75% se ghata).",
+        "hi": "60% (2025 के निर्देशों में 75% से घटा)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Foreign banks (fewer than 20 branches)",
+        "hg": "Foreign banks (fewer than 20 branches)",
+        "hi": "विदेशी बैंक (20 से कम शाखाएँ)"
+       },
+       "value": {
+        "en": "40% total, of which up to 32% may be export credit and at least 8% must go to other priority sectors. No agriculture/micro/weaker-section sub-targets.",
+        "hg": "Kul 40%, jisme 32% tak export credit ho sakta hai aur kam se kam 8% anya priority kshetro ko jana chahiye. Krishi/micro/kamzor varg ke up-lakshya nahi.",
+        "hi": "कुल 40%, जिसमें 32% तक निर्यात ऋण हो सकता है और कम से कम 8% अन्य प्राथमिकता क्षेत्रों को जाना चाहिए। कृषि/सूक्ष्म/कमज़ोर वर्ग के उप-लक्ष्य नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Payment Banks",
+        "hg": "Payment Banks",
+        "hi": "भुगतान बैंक"
+       },
+       "value": {
+        "en": "No PSL target — payment banks cannot lend at all.",
+        "hg": "Koi PSL target nahi — payment bank karz de hi nahi sakte.",
+        "hi": "कोई PSL लक्ष्य नहीं — भुगतान बैंक ऋण दे ही नहीं सकते।"
+       }
+      },
+      {
+       "name": {
+        "en": "Salary Earners' Banks",
+        "hg": "Salary Earners' Banks",
+        "hi": "वेतनभोगी बैंक"
+       },
+       "value": {
+        "en": "Excluded from the PSL Directions — no target.",
+        "hg": "PSL nirdeshon se bahar — koi target nahi.",
+        "hi": "PSL निर्देशों से बाहर — कोई लक्ष्य नहीं।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Sub-targets inside the 40%",
+      "hg": "40% ke andar ke up-lakshya",
+      "hi": "40% के अंदर के उप-लक्ष्य"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Agriculture",
+        "hg": "Agriculture",
+        "hi": "कृषि"
+       },
+       "value": {
+        "en": "18% of ANBC.",
+        "hg": "ANBC ka 18%.",
+        "hi": "ANBC का 18%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Non-corporate farmers (within agriculture)",
+        "hg": "Non-corporate farmers (within agriculture)",
+        "hi": "गैर-कॉर्पोरेट किसान (कृषि के अंदर)"
+       },
+       "value": {
+        "en": "14% of ANBC.",
+        "hg": "ANBC ka 14%.",
+        "hi": "ANBC का 14%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Small and marginal farmers (within the 14%)",
+        "hg": "Small and marginal farmers (within the 14%)",
+        "hi": "छोटे और सीमांत किसान (14% के अंदर)"
+       },
+       "value": {
+        "en": "10% of ANBC. Marginal = up to 1 hectare, small = 1–2 hectares.",
+        "hg": "ANBC ka 10%. Seemant = 1 hectare tak, chhota = 1–2 hectare.",
+        "hi": "ANBC का 10%। सीमांत = 1 हेक्टेयर तक, छोटा = 1–2 हेक्टेयर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Micro enterprises",
+        "hg": "Micro enterprises",
+        "hi": "सूक्ष्म उद्यम"
+       },
+       "value": {
+        "en": "7.5% of ANBC.",
+        "hg": "ANBC ka 7.5%.",
+        "hi": "ANBC का 7.5%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Weaker sections",
+        "hg": "Weaker sections",
+        "hi": "कमज़ोर वर्ग"
+       },
+       "value": {
+        "en": "12% for domestic banks, SFBs and UCBs; 15% for RRBs.",
+        "hg": "Gharelu bank, SFB aur UCB ke liye 12%; RRB ke liye 15%.",
+        "hi": "घरेलू बैंक, SFB और UCB के लिए 12%; RRB के लिए 15%।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "The 8 priority sector categories",
+      "hg": "Priority sector ki 8 shreniyan",
+      "hi": "प्राथमिकता क्षेत्र की 8 श्रेणियाँ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "1. Agriculture",
+        "hg": "1. Agriculture",
+        "hi": "1. कृषि"
+       },
+       "value": {
+        "en": "Farm credit, allied activities, agri-infrastructure.",
+        "hg": "Kheti karz, sahayak gatividhiyan, krishi dhaancha.",
+        "hi": "खेती ऋण, सहायक गतिविधियाँ, कृषि ढाँचा।"
+       }
+      },
+      {
+       "name": {
+        "en": "2. MSMEs",
+        "hg": "2. MSMEs",
+        "hi": "2. MSME"
+       },
+       "value": {
+        "en": "Micro, small and medium enterprises.",
+        "hg": "Sukshm, laghu aur madhyam udyam.",
+        "hi": "सूक्ष्म, लघु और मध्यम उद्यम।"
+       }
+      },
+      {
+       "name": {
+        "en": "3. Export Credit",
+        "hg": "3. Export Credit",
+        "hi": "3. निर्यात ऋण"
+       },
+       "value": {
+        "en": "Credit to exporters (limits below).",
+        "hg": "Niryatakon ko karz (seema neeche).",
+        "hi": "निर्यातकों को ऋण (सीमा नीचे)।"
+       }
+      },
+      {
+       "name": {
+        "en": "4. Education",
+        "hg": "4. Education",
+        "hi": "4. शिक्षा"
+       },
+       "value": {
+        "en": "Education loans up to ₹25 lakh count, vocational courses included.",
+        "hg": "₹25 lakh tak ke shiksha karz gine jate hain, vyavasayik course sahit.",
+        "hi": "₹25 लाख तक के शिक्षा ऋण गिने जाते हैं, व्यावसायिक पाठ्यक्रम सहित।"
+       }
+      },
+      {
+       "name": {
+        "en": "5. Housing",
+        "hg": "5. Housing",
+        "hi": "5. आवास"
+       },
+       "value": {
+        "en": "Home loans within prescribed limits.",
+        "hg": "Tay seema ke andar grih karz.",
+        "hi": "तय सीमा के अंदर गृह ऋण।"
+       }
+      },
+      {
+       "name": {
+        "en": "6. Social Infrastructure",
+        "hg": "6. Social Infrastructure",
+        "hi": "6. सामाजिक ढाँचा"
+       },
+       "value": {
+        "en": "Schools, drinking water, sanitation up to ₹8 crore per borrower; health care in Tier II–VI centres up to ₹12 crore.",
+        "hg": "School, peene ka paani, swachhta prati udhaarkarta ₹8 crore tak; Tier II–VI kendron me swasthya seva ₹12 crore tak.",
+        "hi": "स्कूल, पीने का पानी, स्वच्छता प्रति उधारकर्ता ₹8 करोड़ तक; टियर II–VI केंद्रों में स्वास्थ्य सेवा ₹12 करोड़ तक।"
+       }
+      },
+      {
+       "name": {
+        "en": "7. Renewable Energy",
+        "hg": "7. Renewable Energy",
+        "hi": "7. नवीकरणीय ऊर्जा"
+       },
+       "value": {
+        "en": "Renewable energy generation and public utilities up to ₹35 crore per borrower.",
+        "hg": "Navikaraniya urja utpadan aur sarvajanik upyogita prati udhaarkarta ₹35 crore tak.",
+        "hi": "नवीकरणीय ऊर्जा उत्पादन और सार्वजनिक उपयोगिता प्रति उधारकर्ता ₹35 करोड़ तक।"
+       }
+      },
+      {
+       "name": {
+        "en": "8. Others",
+        "hg": "8. Others",
+        "hi": "8. अन्य"
+       },
+       "value": {
+        "en": "SHG/JLG loans, distressed persons, start-ups and similar notified lending.",
+        "hg": "SHG/JLG karz, pareshan vyakti, start-up aur aise hi adhisoochit karz.",
+        "hi": "SHG/JLG ऋण, परेशान व्यक्ति, स्टार्ट-अप और ऐसे ही अधिसूचित ऋण।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Export and weaker-section limits",
+      "hg": "Export aur kamzor varg ki seemayein",
+      "hi": "निर्यात और कमज़ोर वर्ग की सीमाएँ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Export credit — domestic banks",
+        "hg": "Export credit — domestic banks",
+        "hi": "निर्यात ऋण — घरेलू बैंक"
+       },
+       "value": {
+        "en": "Incremental export credit up to 2% of ANBC counts, with sanctioned limit up to ₹50 crore per borrower.",
+        "hg": "ANBC ke 2% tak ka badha hua export credit gina jata hai, prati udhaarkarta ₹50 crore tak ki manzoor seema ke saath.",
+        "hi": "ANBC के 2% तक का बढ़ा हुआ निर्यात ऋण गिना जाता है, प्रति उधारकर्ता ₹50 करोड़ तक की मंज़ूर सीमा के साथ।"
+       }
+      },
+      {
+       "name": {
+        "en": "Who counts as weaker sections",
+        "hg": "Who counts as weaker sections",
+        "hi": "कमज़ोर वर्ग में कौन आता है"
+       },
+       "value": {
+        "en": "Small/marginal farmers, SC/ST, SHGs/JLGs, persons with disabilities, transgender persons, notified minorities, DRI and government-scheme beneficiaries — it is an overlapping head, not a ninth category.",
+        "hg": "Chhote/seemant kisan, SC/ST, SHG/JLG, divyangjan, transgender vyakti, adhisoochit alpsankhyak, DRI aur sarkari yojana labharthi — ye upar se judne wala khata hai, nauvi shreni nahi.",
+        "hi": "छोटे/सीमांत किसान, SC/ST, SHG/JLG, दिव्यांगजन, ट्रांसजेंडर व्यक्ति, अधिसूचित अल्पसंख्यक, DRI और सरकारी योजना लाभार्थी — यह ऊपर से जुड़ने वाला खाता है, नौवीं श्रेणी नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Women borrowers (weaker sections)",
+        "hg": "Women borrowers (weaker sections)",
+        "hi": "महिला उधारकर्ता (कमज़ोर वर्ग)"
+       },
+       "value": {
+        "en": "Individual women up to ₹2 lakh per borrower.",
+        "hg": "Vyaktigat mahila prati udhaarkarta ₹2 lakh tak.",
+        "hi": "व्यक्तिगत महिला प्रति उधारकर्ता ₹2 लाख तक।"
+       }
+      },
+      {
+       "name": {
+        "en": "Artisans and village industries",
+        "hg": "Artisans and village industries",
+        "hi": "कारीगर और ग्राम उद्योग"
+       },
+       "value": {
+        "en": "Individual credit limits up to ₹2 lakh count under weaker sections.",
+        "hg": "Vyaktigat credit seema ₹2 lakh tak kamzor varg me gini jati hai.",
+        "hi": "व्यक्तिगत क्रेडिट सीमा ₹2 लाख तक कमज़ोर वर्ग में गिनी जाती है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Distressed persons",
+        "hg": "Distressed persons",
+        "hi": "परेशान व्यक्ति"
+       },
+       "value": {
+        "en": "Loans up to ₹1 lakh to repay non-institutional lenders (moneylenders).",
+        "hg": "Gair-sansthagat udhaardata (sahukar) ko chukane ke liye ₹1 lakh tak ke karz.",
+        "hi": "गैर-संस्थागत उधारदाता (साहूकार) को चुकाने के लिए ₹1 लाख तक के ऋण।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "SHG and shortfall rules",
+      "hg": "SHG aur kami (shortfall) ke niyam",
+      "hi": "SHG और कमी के नियम"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Self-Help Group (SHG) size",
+        "hg": "Self-Help Group (SHG) size",
+        "hi": "स्वयं सहायता समूह (SHG) का आकार"
+       },
+       "value": {
+        "en": "Women SHGs under DAY-NRLM have 10–20 members; in remote tribal or difficult areas, minimum 5.",
+        "hg": "DAY-NRLM ke tahat mahila SHG me 10–20 sadasya hote hain; door-daraaz janjatiya ya kathin kshetro me kam se kam 5.",
+        "hi": "DAY-NRLM के तहत महिला SHG में 10–20 सदस्य होते हैं; दूर-दराज़ जनजातीय या कठिन क्षेत्रों में कम से कम 5।"
+       }
+      },
+      {
+       "name": {
+        "en": "If a bank misses its target",
+        "hg": "If a bank misses its target",
+        "hi": "बैंक लक्ष्य से चूके तो"
+       },
+       "value": {
+        "en": "Shortfall amounts are deposited in RIDF with NABARD or funds with SIDBI/NHB/MUDRA at low interest (Bank Rate minus 2–4 percentage points) — missing the target costs money.",
+        "hg": "Kami ki rakam NABARD ke RIDF ya SIDBI/NHB/MUDRA ke koshon me kam byaj (Bank Rate se 2–4 pratishat ank kam) par jama hoti hai — target chookna mehenga padta hai.",
+        "hi": "कमी की रकम NABARD के RIDF या SIDBI/NHB/MUDRA के कोषों में कम ब्याज (बैंक दर से 2–4 प्रतिशत अंक कम) पर जमा होती है — लक्ष्य चूकना महँगा पड़ता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Priority Sector Lending Certificates (PSLC)",
+        "hg": "Priority Sector Lending Certificates (PSLC)",
+        "hi": "प्राथमिकता क्षेत्र ऋण प्रमाणपत्र (PSLC)"
+       },
+       "value": {
+        "en": "A bank with surplus PSL can sell certificates to a shortfall bank on RBI's e-Kuber portal. Four types: Agriculture, Small/Marginal Farmers, Micro Enterprises, General. Lot size ₹25 lakh, expire 31 March.",
+        "hg": "Adhik PSL wala bank kami wale bank ko RBI ke e-Kuber portal par pramanpatra bech sakta hai. Chaar prakar: Krishi, Chhote/Seemant Kisan, Sukshm Udyam, Samanya. Lot size ₹25 lakh, 31 March ko samapt.",
+        "hi": "अधिक PSL वाला बैंक कमी वाले बैंक को RBI के e-Kuber पोर्टल पर प्रमाणपत्र बेच सकता है। चार प्रकार: कृषि, छोटे/सीमांत किसान, सूक्ष्म उद्यम, सामान्य। लॉट आकार ₹25 लाख, 31 मार्च को समाप्त।"
+       }
+      },
+      {
+       "name": {
+        "en": "Loans that do not count directly",
+        "hg": "Loans that do not count directly",
+        "hi": "जो ऋण सीधे नहीं गिने जाते"
+       },
+       "value": {
+        "en": "Direct loans to government or other banks are not PSL to the end borrower. Bank loans to NBFCs count only for specified on-lending under strict conditions.",
+        "hg": "Sarkar ya dusre bankon ko seedha karz antim udhaarkarta ka PSL nahi hai. NBFC ko bank karz sirf tay sharton par aage karz dene ke liye gina jata hai.",
+        "hi": "सरकार या दूसरे बैंकों को सीधा ऋण अंतिम उधारकर्ता का PSL नहीं है। NBFC को बैंक ऋण सिर्फ़ तय शर्तों पर आगे ऋण देने के लिए गिना जाता है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Target ladder: RRB 75% > SFB/UCB 60% > domestic/foreign 40%. Payment banks have no target because they cannot lend.",
+     "Inside 40%: agriculture 18 (non-corporate 14, small/marginal 10), micro enterprises 7.5, weaker sections 12 (RRB 15).",
+     "Foreign banks with fewer than 20 branches: up to 32% export credit, at least 8% other PSL.",
+     "SFB and UCB targets fell from 75% to 60% under the 2025 Directions — old books still say 75%."
+    ],
+    "hg": [
+     "Target seedhi: RRB 75% > SFB/UCB 60% > gharelu/videshi 40%. Payment bank ka target nahi kyunki wo karz de hi nahi sakte.",
+     "40% ke andar: krishi 18 (gair-corporate 14, chhote/seemant 10), sukshm udyam 7.5, kamzor varg 12 (RRB 15).",
+     "20 se kam shakha wale videshi bank: 32% tak export credit, kam se kam 8% anya PSL.",
+     "SFB aur UCB ka target 2025 ke nirdeshon me 75% se 60% ho gaya — purani kitabein ab bhi 75% kehti hain."
+    ],
+    "hi": [
+     "लक्ष्य सीढ़ी: RRB 75% > SFB/UCB 60% > घरेलू/विदेशी 40%। भुगतान बैंक का लक्ष्य नहीं क्योंकि वे ऋण दे ही नहीं सकते।",
+     "40% के अंदर: कृषि 18 (गैर-कॉर्पोरेट 14, छोटे/सीमांत 10), सूक्ष्म उद्यम 7.5, कमज़ोर वर्ग 12 (RRB 15)।",
+     "20 से कम शाखा वाले विदेशी बैंक: 32% तक निर्यात ऋण, कम से कम 8% अन्य PSL।",
+     "SFB और UCB का लक्ष्य 2025 के निर्देशों में 75% से 60% हो गया — पुरानी किताबें अब भी 75% कहती हैं।"
+    ]
+   },
+   "title": {
+    "en": "Priority Sector Lending (PSL) — Complete Notes",
+    "hg": "Priority Sector Lending (PSL) — Poori Jankari",
+    "hi": "प्राथमिकता क्षेत्र ऋण (PSL) — पूरी जानकारी"
+   },
+   "trick": {
+    "en": "75 RRB, 60 SFB-UCB, 40 baaki. Andar 18-14-10 kheti, 7.5 micro, 12 kamzor (RRB 15).",
+    "hg": "75 RRB, 60 SFB-UCB, 40 baaki. Andar 18-14-10 kheti, 7.5 micro, 12 kamzor (RRB 15).",
+    "hi": "75 RRB, 60 SFB-UCB, 40 बाकी। अंदर 18-14-10 खेती, 7.5 सूक्ष्म, 12 कमज़ोर (RRB 15)।"
+   }
+  },
+  {
+   "category": {
+    "en": "Banking Topic",
+    "hg": "Banking Topic",
+    "hi": "बैंकिंग विषय"
+   },
+   "date": "2026-12-31",
+   "id": "nri-bank-accounts",
+   "intro": {
+    "en": "Three accounts for money of Indians living abroad. The exam twist is always the same: currency, tenure, repatriation and tax — and NRO is the odd one out on the last two.",
+    "hg": "Videsh me rehne wale Bharatiyon ke paise ke teen account. Exam ka ghumav hamesha ek hi hai: currency, avadhi, paisa wapas bhejna aur tax — aur aakhri do me NRO alag pad jata hai.",
+    "hi": "विदेश में रहने वाले भारतीयों के पैसे के तीन खाते। परीक्षा का घुमाव हमेशा एक ही है: मुद्रा, अवधि, पैसा वापस भेजना और कर — और आख़िरी दो में NRO अलग पड़ जाता है।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ NRO — current income after tax, other balances up to USD 1 million per financial year.",
+      "✗ FCNR(B) principal and interest are fully repatriable.",
+      "✗ NRE principal and interest are fully repatriable.",
+      "✗ Not all three — only NRO has the cap.",
+      "★ Extra: NRO interest is also the only taxable one, with 30% TDS plus cess."
+     ],
+     "hg": [
+      "✓ NRO — tax ke baad vartamaan aay, anya shesh prati vittiya varsh USD 1 million tak.",
+      "✗ FCNR(B) ka mool aur byaj poori tarah wapas bheja ja sakta hai.",
+      "✗ NRE ka mool aur byaj poori tarah wapas bheja ja sakta hai.",
+      "✗ Teeno nahi — seema sirf NRO par hai.",
+      "★ Extra: NRO ka byaj hi ekmatra tax wala hai, 30% TDS + upkar ke saath."
+     ],
+     "hi": [
+      "✓ NRO — कर के बाद वर्तमान आय, अन्य शेष प्रति वित्तीय वर्ष USD 1 मिलियन तक।",
+      "✗ FCNR(B) का मूल और ब्याज पूरी तरह वापस भेजा जा सकता है।",
+      "✗ NRE का मूल और ब्याज पूरी तरह वापस भेजा जा सकता है।",
+      "✗ तीनों नहीं — सीमा सिर्फ़ NRO पर है।",
+      "★ अतिरिक्त: NRO का ब्याज ही एकमात्र कर वाला है, 30% TDS + उपकर के साथ।"
+     ]
+    },
+    "options": [
+     {
+      "en": "FCNR(B)",
+      "hg": "FCNR(B)",
+      "hi": "FCNR(B)"
+     },
+     {
+      "en": "NRE",
+      "hg": "NRE",
+      "hi": "NRE"
+     },
+     {
+      "en": "NRO",
+      "hg": "NRO",
+      "hi": "NRO"
+     },
+     {
+      "en": "All three",
+      "hg": "Teeno",
+      "hi": "तीनों"
+     }
+    ],
+    "question": {
+     "en": "From which account can balances be repatriated only up to USD 1 million per financial year?",
+     "hg": "Kis account se shesh rakam prati vittiya varsh sirf USD 1 million tak videsh bheji ja sakti hai?",
+     "hi": "किस खाते से शेष रकम प्रति वित्तीय वर्ष सिर्फ़ USD 1 मिलियन तक विदेश भेजी जा सकती है?"
+    }
+   },
+   "order": 3,
+   "params": [
+    {
+     "label": {
+      "en": "Money comes from",
+      "hg": "Paisa kahan se aata hai",
+      "hi": "पैसा कहाँ से आता है"
+     },
+     "values": [
+      {
+       "en": "Foreign earnings sent from abroad.",
+       "hg": "Videsh se bheji gayi videshi kamai.",
+       "hi": "विदेश से भेजी गई विदेशी कमाई।"
+      },
+      {
+       "en": "Foreign earnings sent from abroad.",
+       "hg": "Videsh se bheji gayi videshi kamai.",
+       "hi": "विदेश से भेजी गई विदेशी कमाई।"
+      },
+      {
+       "en": "Income earned in India — rent, dividend, pension, sale proceeds.",
+       "hg": "Bharat me kamai aay — kiraya, labhansh, pension, bikri ki rakam.",
+       "hi": "भारत में कमाई आय — किराया, लाभांश, पेंशन, बिक्री की रकम।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Currency",
+      "hg": "Currency",
+      "hi": "मुद्रा"
+     },
+     "values": [
+      {
+       "en": "Foreign currency (USD, GBP, EUR etc.) — no rupee exchange risk for the depositor.",
+       "hg": "Videshi currency (USD, GBP, EUR aadi) — jamakarta ko rupee ke utaar-chadhaav ka risk nahi.",
+       "hi": "विदेशी मुद्रा (USD, GBP, EUR आदि) — जमाकर्ता को रुपये के उतार-चढ़ाव का जोखिम नहीं।"
+      },
+      {
+       "en": "Indian rupee (INR).",
+       "hg": "Bharatiya rupee (INR).",
+       "hi": "भारतीय रुपया (INR)।"
+      },
+      {
+       "en": "Indian rupee (INR).",
+       "hg": "Bharatiya rupee (INR).",
+       "hi": "भारतीय रुपया (INR)।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Account format allowed",
+      "hg": "Kaunsa account khul sakta hai",
+      "hi": "कौन-सा खाता खुल सकता है"
+     },
+     "values": [
+      {
+       "en": "Term deposit only. No savings, no current, no recurring deposit.",
+       "hg": "Sirf term deposit. Savings, current, recurring kuch nahi.",
+       "hi": "सिर्फ़ सावधि जमा। बचत, चालू, आवर्ती कुछ नहीं।"
+      },
+      {
+       "en": "Savings, current, recurring and term deposit.",
+       "hg": "Savings, current, recurring aur term deposit.",
+       "hi": "बचत, चालू, आवर्ती और सावधि जमा।"
+      },
+      {
+       "en": "Savings, current, recurring and term deposit.",
+       "hg": "Savings, current, recurring aur term deposit.",
+       "hi": "बचत, चालू, आवर्ती और सावधि जमा।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Term deposit tenure",
+      "hg": "Term deposit ki avadhi",
+      "hi": "सावधि जमा की अवधि"
+     },
+     "values": [
+      {
+       "en": "1 to 5 years — minimum 1 year, maximum 5 years.",
+       "hg": "1 se 5 saal — kam se kam 1 saal, zyada se zyada 5 saal.",
+       "hi": "1 से 5 साल — कम से कम 1 साल, ज़्यादा से ज़्यादा 5 साल।"
+      },
+      {
+       "en": "Minimum 1 year; maximum as set by the bank (commonly up to 10 years).",
+       "hg": "Kam se kam 1 saal; adhiktam bank tay karta hai (aam taur par 10 saal tak).",
+       "hi": "कम से कम 1 साल; अधिकतम बैंक तय करता है (आम तौर पर 10 साल तक)।"
+      },
+      {
+       "en": "Minimum 7 days; maximum as set by the bank (commonly up to 10 years).",
+       "hg": "Kam se kam 7 din; adhiktam bank tay karta hai (aam taur par 10 saal tak).",
+       "hi": "कम से कम 7 दिन; अधिकतम बैंक तय करता है (आम तौर पर 10 साल तक)।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Repatriation (sending money abroad)",
+      "hg": "Paisa videsh wapas bhejna",
+      "hi": "पैसा विदेश वापस भेजना"
+     },
+     "values": [
+      {
+       "en": "Fully repatriable — principal and interest, no limit.",
+       "hg": "Poori tarah wapas bheja ja sakta hai — mool aur byaj, koi seema nahi.",
+       "hi": "पूरी तरह वापस भेजा जा सकता है — मूल और ब्याज, कोई सीमा नहीं।"
+      },
+      {
+       "en": "Fully repatriable — principal and interest, no limit.",
+       "hg": "Poori tarah wapas bheja ja sakta hai — mool aur byaj, koi seema nahi.",
+       "hi": "पूरी तरह वापस भेजा जा सकता है — मूल और ब्याज, कोई सीमा नहीं।"
+      },
+      {
+       "en": "Current income after tax can go; other balances up to USD 1 million per financial year.",
+       "hg": "Tax ke baad vartamaan aay ja sakti hai; anya shesh prati vittiya varsh USD 1 million tak.",
+       "hi": "कर के बाद वर्तमान आय जा सकती है; अन्य शेष प्रति वित्तीय वर्ष USD 1 मिलियन तक।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Tax on interest in India",
+      "hg": "Bharat me byaj par tax",
+      "hi": "भारत में ब्याज पर कर"
+     },
+     "values": [
+      {
+       "en": "Exempt while non-resident. No TDS.",
+       "hg": "Anivasi rehte hue tax-mukt. TDS nahi katta.",
+       "hi": "अनिवासी रहते हुए कर-मुक्त। TDS नहीं कटता।"
+      },
+      {
+       "en": "Exempt while non-resident under FEMA. No TDS.",
+       "hg": "FEMA ke tahat anivasi rehte hue tax-mukt. TDS nahi katta.",
+       "hi": "FEMA के तहत अनिवासी रहते हुए कर-मुक्त। TDS नहीं कटता।"
+      },
+      {
+       "en": "Taxable. Bank deducts TDS at 30% plus surcharge and 4% cess (31.2% base).",
+       "hg": "Tax lagta hai. Bank 30% TDS + adhishulk + 4% upkar kaat-ta hai (aadhar 31.2%).",
+       "hi": "कर लगता है। बैंक 30% TDS + अधिशुल्क + 4% उपकर काटता है (आधार 31.2%)।"
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "FCNR(B) is the only foreign-currency one and the only term-deposit-only one: 1–5 years.",
+     "NRE = foreign earnings in rupees, tax-free, fully repatriable. NRO = Indian income in rupees, taxable, repatriation capped at USD 1 million a year.",
+     "Tenure limits apply to term deposits only — NRE/NRO savings and current accounts have no maturity.",
+     "On returning to India permanently, NRE/NRO accounts must be redesignated as resident accounts."
+    ],
+    "hg": [
+     "FCNR(B) ekmatra videshi-currency wala aur ekmatra sirf-term-deposit wala hai: 1–5 saal.",
+     "NRE = videshi kamai rupee me, tax-mukt, poora wapas bhej sakte ho. NRO = Bharatiya aay rupee me, tax lagta hai, wapas bhejna saal me USD 1 million tak seemit.",
+     "Avadhi ki seema sirf term deposit par hai — NRE/NRO savings aur current account ki koi maturity nahi hoti.",
+     "Hamesha ke liye Bharat lautne par NRE/NRO account ko resident account me badalna padta hai."
+    ],
+    "hi": [
+     "FCNR(B) एकमात्र विदेशी-मुद्रा वाला और एकमात्र सिर्फ़-सावधि-जमा वाला है: 1–5 साल।",
+     "NRE = विदेशी कमाई रुपये में, कर-मुक्त, पूरा वापस भेज सकते हो। NRO = भारतीय आय रुपये में, कर लगता है, वापस भेजना साल में USD 1 मिलियन तक सीमित।",
+     "अवधि की सीमा सिर्फ़ सावधि जमा पर है — NRE/NRO बचत और चालू खाते की कोई परिपक्वता नहीं होती।",
+     "हमेशा के लिए भारत लौटने पर NRE/NRO खाते को निवासी खाते में बदलना पड़ता है।"
+    ]
+   },
+   "title": {
+    "en": "NRI Bank Accounts — FCNR(B) vs NRE vs NRO",
+    "hg": "NRI Bank Account — FCNR(B) vs NRE vs NRO",
+    "hi": "NRI बैंक खाते — FCNR(B) बनाम NRE बनाम NRO"
+   },
+   "trick": {
+    "en": "FCNR 1–5 foreign, NRE 1–10 tax-free, NRO 7 din–10 taxable. NRO = Ordinary = India ki aay, tax ordinary tareeke se.",
+    "hg": "FCNR 1–5 videshi, NRE 1–10 tax-mukt, NRO 7 din–10 tax wala. NRO = Ordinary = Bharat ki aay, tax ordinary tareeke se.",
+    "hi": "FCNR 1–5 विदेशी, NRE 1–10 कर-मुक्त, NRO 7 दिन–10 कर वाला। NRO = ऑर्डिनरी = भारत की आय, कर ऑर्डिनरी तरीके से।"
+   },
+   "types": [
+    {
+     "en": "FCNR(B) — Foreign Currency Non-Resident (Bank)",
+     "hg": "FCNR(B) — Foreign Currency Non-Resident (Bank)",
+     "hi": "FCNR(B) — फ़ॉरेन करेंसी नॉन-रेज़िडेंट (बैंक)",
+     "short": {
+      "en": "FCNR(B)",
+      "hg": "FCNR(B)",
+      "hi": "FCNR(B)"
+     }
+    },
+    {
+     "en": "NRE — Non-Resident External",
+     "hg": "NRE — Non-Resident External",
+     "hi": "NRE — नॉन-रेज़िडेंट एक्सटर्नल",
+     "short": {
+      "en": "NRE",
+      "hg": "NRE",
+      "hi": "NRE"
+     }
+    },
+    {
+     "en": "NRO — Non-Resident Ordinary",
+     "hg": "NRO — Non-Resident Ordinary",
+     "hi": "NRO — नॉन-रेज़िडेंट ऑर्डिनरी",
+     "short": {
+      "en": "NRO",
+      "hg": "NRO",
+      "hi": "NRO"
+     }
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-31",
+ "version": 1
+}
