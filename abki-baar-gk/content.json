@@ -1595,6 +1595,346 @@
     "hg": "SARTHAK = 25,530 crore, 2031 tak, 81.35 crore log. Paisa + technology, ration smart.",
     "hi": "SARTHAK = 25,530 करोड़, 2031 तक, 81.35 करोड़ लोग। पैसा + प्रौद्योगिकी, राशन स्मार्ट।"
    }
+  },
+  {
+   "category": {
+    "en": "Govt Scheme",
+    "hg": "Sarkari Yojana",
+    "hi": "सरकारी योजना"
+   },
+   "date": "2026-12-31",
+   "id": "kcc-miss",
+   "intro": {
+    "en": "One card for crop and allied-activity credit: lending limit enhanced to ₹5 lakh, interest at 7%, and only 4% effective when the farmer repays on time.",
+    "hg": "Fasal aur sambaddh gatividhiyon ke karz ke liye ek hi card: rin seema badhkar ₹5 lakh, byaj 7%, aur samay par chukane par prabhavi dar sirf 4%.",
+    "hi": "फ़सल और संबद्ध गतिविधियों के कर्ज़ के लिए एक ही कार्ड: ऋण सीमा बढ़कर ₹5 लाख, ब्याज 7%, और समय पर चुकाने पर प्रभावी दर सिर्फ़ 4%।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✗ 7% is the lending rate before the prompt-repayment incentive, and the benefit ceiling is not ₹5 lakh.",
+      "✗ Rate is right, ceiling is wrong: ₹5 lakh is the enhanced lending limit, not the interest-benefit cap.",
+      "✓ 7% minus 3% prompt-repayment incentive = 4% effective, on short-term loans up to ₹3 lakh per farmer per year.",
+      "✗ 1.5% is the subvention paid to the lending institution; ₹2 lakh is the allied-only sub-limit.",
+      "★ Extra: collateral-free limit is also ₹2 lakh, since 1 January 2025 — do not mix the two ₹2 lakh figures."
+     ],
+     "hg": [
+      "✗ 7% samay-par protsahan se pehle ki dar hai, aur labh seema ₹5 lakh nahi hai.",
+      "✗ Dar sahi, seema galat: ₹5 lakh badhi hui rin seema hai, byaj labh ki seema nahi.",
+      "✓ 7% me se 3% samay-par protsahan gaya = 4% prabhavi, har kisan ko saal me ₹3 lakh tak ke alpakaaleen karz par.",
+      "✗ 1.5% rin sanstha ko milne wala anudaan hai; ₹2 lakh sirf-sambaddh gatividhi ki up-seema hai.",
+      "★ Extra: bina garanti seema bhi ₹2 lakh hai, 1 January 2025 se — dono ₹2 lakh wale ank mat milao."
+     ],
+     "hi": [
+      "✗ 7% समय-पर प्रोत्साहन से पहले की दर है, और लाभ सीमा ₹5 लाख नहीं है।",
+      "✗ दर सही, सीमा ग़लत: ₹5 लाख बढ़ी हुई ऋण सीमा है, ब्याज लाभ की सीमा नहीं।",
+      "✓ 7% में से 3% समय-पर प्रोत्साहन गया = 4% प्रभावी, हर किसान को साल में ₹3 लाख तक के अल्पकालीन कर्ज़ पर।",
+      "✗ 1.5% ऋण संस्था को मिलने वाला अनुदान है; ₹2 लाख सिर्फ़-संबद्ध गतिविधि की उप-सीमा है।",
+      "★ अतिरिक्त: बिना गारंटी सीमा भी ₹2 लाख है, 1 जनवरी 2025 से — दोनों ₹2 लाख वाले अंक मत मिलाओ।"
+     ]
+    },
+    "options": [
+     {
+      "en": "7% up to ₹5 lakh",
+      "hg": "7% , ₹5 lakh tak",
+      "hi": "7%, ₹5 लाख तक"
+     },
+     {
+      "en": "4% up to ₹5 lakh",
+      "hg": "4%, ₹5 lakh tak",
+      "hi": "4%, ₹5 लाख तक"
+     },
+     {
+      "en": "4% up to ₹3 lakh",
+      "hg": "4%, ₹3 lakh tak",
+      "hi": "4%, ₹3 लाख तक"
+     },
+     {
+      "en": "1.5% up to ₹2 lakh",
+      "hg": "1.5%, ₹2 lakh tak",
+      "hi": "1.5%, ₹2 लाख तक"
+     }
+    ],
+    "question": {
+     "en": "Under MISS, a farmer who repays a short-term KCC loan on time effectively pays what rate, and up to what overall limit does the interest benefit apply?",
+     "hg": "MISS ke tahat samay par alpakaaleen KCC karz chukane wala kisan prabhavi roop se kitna byaj deta hai, aur byaj labh kul kitni seema tak milta hai?",
+     "hi": "MISS के तहत समय पर अल्पकालीन KCC कर्ज़ चुकाने वाला किसान प्रभावी रूप से कितना ब्याज देता है, और ब्याज लाभ कुल कितनी सीमा तक मिलता है?"
+    }
+   },
+   "order": 2,
+   "sections": [
+    {
+     "label": {
+      "en": "Scheme at a glance",
+      "hg": "Yojana ek nazar me",
+      "hi": "योजना एक नज़र में"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Objective",
+        "hg": "Uddeshya",
+        "hi": "उद्देश्य"
+       },
+       "value": {
+        "en": "Timely, affordable institutional credit for crop production, dairy, animal husbandry, fisheries and other allied activities through one revolving card.",
+        "hg": "Ek ghumti hui card seema se fasal utpadan, dairy, pashupalan, matsya palan aur anya sambaddh gatividhiyon ke liye samay par sasta sansthagat karz.",
+        "hi": "एक घूमती हुई कार्ड सीमा से फ़सल उत्पादन, डेयरी, पशुपालन, मत्स्य पालन और अन्य संबद्ध गतिविधियों के लिए समय पर सस्ता संस्थागत कर्ज़।"
+       }
+      },
+      {
+       "name": {
+        "en": "Lending limit",
+        "hg": "Rin seema",
+        "hi": "ऋण सीमा"
+       },
+       "value": {
+        "en": "Enhanced from ₹3 lakh to ₹5 lakh under MISS (Union Budget 2025-26); fisheries and allied-activities lending limit also raised from ₹2 lakh to ₹5 lakh.",
+        "hg": "MISS ke tahat rin seema ₹3 lakh se badhakar ₹5 lakh (Kendriya Budget 2025-26); matsya aur sambaddh gatividhiyon ki seema bhi ₹2 lakh se ₹5 lakh.",
+        "hi": "MISS के तहत ऋण सीमा ₹3 लाख से बढ़ाकर ₹5 लाख (केंद्रीय बजट 2025-26); मत्स्य और संबद्ध गतिविधियों की सीमा भी ₹2 लाख से ₹5 लाख।"
+       }
+      },
+      {
+       "name": {
+        "en": "Interest-benefit ceiling",
+        "hg": "Byaj labh ki seema",
+        "hi": "ब्याज लाभ की सीमा"
+       },
+       "value": {
+        "en": "Careful: the 7%/4% interest benefit applies on short-term loans up to an overall ₹3 lakh per farmer per year — not automatically on the full ₹5 lakh.",
+        "hg": "Dhyan do: 7%/4% wala byaj labh har kisan ko saal me kul ₹3 lakh tak ke alpakaaleen karz par milta hai — poore ₹5 lakh par apne aap nahi.",
+        "hi": "ध्यान दो: 7%/4% वाला ब्याज लाभ हर किसान को साल में कुल ₹3 लाख तक के अल्पकालीन कर्ज़ पर मिलता है — पूरे ₹5 लाख पर अपने आप नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Allied-only sub-limit",
+        "hg": "Sirf sambaddh gatividhi up-seema",
+        "hi": "सिर्फ़ संबद्ध गतिविधि उप-सीमा"
+       },
+       "value": {
+        "en": "Farmers borrowing only for allied activities (animal husbandry, dairy, fisheries, bee-keeping etc.) get the interest benefit up to ₹2 lakh, within the overall ₹3 lakh ceiling.",
+        "hg": "Sirf sambaddh gatividhiyon (pashupalan, dairy, matsya, madhumakkhi palan aadi) ke liye karz lene par byaj labh ₹2 lakh tak, kul ₹3 lakh seema ke andar.",
+        "hi": "सिर्फ़ संबद्ध गतिविधियों (पशुपालन, डेयरी, मत्स्य, मधुमक्खी पालन आदि) के लिए कर्ज़ लेने पर ब्याज लाभ ₹2 लाख तक, कुल ₹3 लाख सीमा के अंदर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Beneficiaries",
+        "hg": "Labharthi",
+        "hi": "लाभार्थी"
+       },
+       "value": {
+        "en": "Owner-cultivators, tenant farmers, oral lessees and sharecroppers; SHGs/JLGs of such farmers; animal-husbandry farmers, fishers and fish farmers for allied working capital.",
+        "hg": "Zameen malik kisan, bataidar, maukhik patte par kheti karne wale aur hissedar kisan; inke SHG/JLG samooh; sambaddh kaam ke liye pashupalak, machhuaare aur matsya kisan.",
+        "hi": "ज़मीन मालिक किसान, बटाईदार, मौखिक पट्टे पर खेती करने वाले और हिस्सेदार किसान; इनके SHG/JLG समूह; संबद्ध काम के लिए पशुपालक, मछुआरे और मत्स्य किसान।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Interest calculation — how 7% becomes 4%",
+      "hg": "Byaj ki ganana — 7% se 4% kaise",
+      "hi": "ब्याज की गणना — 7% से 4% कैसे"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Lending rate to farmer",
+        "hg": "Kisan ko byaj dar",
+        "hi": "किसान को ब्याज दर"
+       },
+       "value": {
+        "en": "7% per year on eligible short-term crop and allied-activity loans through KCC.",
+        "hg": "KCC se yogya alpakaaleen fasal aur sambaddh gatividhi karz par 7% prati varsh.",
+        "hi": "KCC से योग्य अल्पकालीन फ़सल और संबद्ध गतिविधि कर्ज़ पर 7% प्रति वर्ष।"
+       }
+      },
+      {
+       "name": {
+        "en": "Interest subvention",
+        "hg": "Byaj anudaan",
+        "hi": "ब्याज अनुदान"
+       },
+       "value": {
+        "en": "Government gives 1.5% interest subvention to the lending institution so the bank can lend at 7%. This 1.5% goes to the bank, not as cash to the farmer.",
+        "hg": "Sarkar rin dene wali sanstha ko 1.5% byaj anudaan deti hai taaki bank 7% par karz de sake. Ye 1.5% bank ko jata hai, kisan ko nakad nahi.",
+        "hi": "सरकार ऋण देने वाली संस्था को 1.5% ब्याज अनुदान देती है ताकि बैंक 7% पर कर्ज़ दे सके। यह 1.5% बैंक को जाता है, किसान को नकद नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Prompt repayment incentive",
+        "hg": "Samay par chukane ka protsahan",
+        "hi": "समय पर चुकाने का प्रोत्साहन"
+       },
+       "value": {
+        "en": "Additional 3% incentive for repaying by the due date (maximum one year from disbursement).",
+        "hg": "Nirdharit tareekh tak chukane par atirikt 3% protsahan (vitaran se adhiktam ek saal tak).",
+        "hi": "निर्धारित तारीख़ तक चुकाने पर अतिरिक्त 3% प्रोत्साहन (वितरण से अधिकतम एक साल तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Effective rate",
+        "hg": "Prabhavi dar",
+        "hi": "प्रभावी दर"
+       },
+       "value": {
+        "en": "7% − 3% = 4% per year for the farmer who repays on time. Delay loses the 3% incentive.",
+        "hg": "7% − 3% = 4% prati varsh us kisan ke liye jo samay par chukaye. Deri par 3% protsahan gaya.",
+        "hi": "7% − 3% = 4% प्रति वर्ष उस किसान के लिए जो समय पर चुकाए। देरी पर 3% प्रोत्साहन गया।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Allied activities and portals",
+      "hg": "Sambaddh gatividhiyan aur portal",
+      "hi": "संबद्ध गतिविधियाँ और पोर्टल"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Activities covered",
+        "hg": "Cover gatividhiyan",
+        "hi": "कवर गतिविधियाँ"
+       },
+       "value": {
+        "en": "Dairy, animal husbandry, fisheries, poultry, bee-keeping (apiculture), mushroom cultivation, sericulture and similar allied working-capital needs.",
+        "hg": "Dairy, pashupalan, matsya palan, kukkut palan, madhumakkhi palan, mashroom utpadan, resham keet palan aur aisi hi sambaddh karyasheel punji zarooratein.",
+        "hi": "डेयरी, पशुपालन, मत्स्य पालन, कुक्कुट पालन, मधुमक्खी पालन, मशरूम उत्पादन, रेशम कीट पालन और ऐसी ही संबद्ध कार्यशील पूँजी ज़रूरतें।"
+       }
+      },
+      {
+       "name": {
+        "en": "Kisan Rin Portal",
+        "hg": "Kisan Rin Portal",
+        "hi": "किसान ऋण पोर्टल"
+       },
+       "value": {
+        "en": "Launched September 2023: banks record KCC loans and claim interest subvention here; farmer profiles, disbursement and scheme monitoring on one platform.",
+        "hg": "September 2023 me shuru: bank yahan KCC karz darj karte aur byaj anudaan ka daava karte hain; kisan profile, vitaran aur yojana nigrani ek hi platform par.",
+        "hi": "सितंबर 2023 में शुरू: बैंक यहाँ KCC कर्ज़ दर्ज करते और ब्याज अनुदान का दावा करते हैं; किसान प्रोफ़ाइल, वितरण और योजना निगरानी एक ही प्लेटफ़ॉर्म पर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Jan Samarth",
+        "hg": "Jan Samarth",
+        "hi": "जन समर्थ"
+       },
+       "value": {
+        "en": "Government credit portal where KCC application is available through onboarded banks; otherwise apply at the bank branch.",
+        "hg": "Sarkari credit portal jahan jude hue bankon ke zariye KCC aavedan milta hai; warna bank shakha me aavedan karo.",
+        "hi": "सरकारी क्रेडिट पोर्टल जहाँ जुड़े हुए बैंकों के ज़रिए KCC आवेदन मिलता है; वरना बैंक शाखा में आवेदन करो।"
+       }
+      },
+      {
+       "name": {
+        "en": "e-KCC",
+        "hg": "e-KCC",
+        "hi": "ई-KCC"
+       },
+       "value": {
+        "en": "Digital KCC application route for regional rural and cooperative banks where available.",
+        "hg": "Kshetriya gramin aur sahakari bankon ke liye digital KCC aavedan ka rasta, jahan uplabdh ho.",
+        "hi": "क्षेत्रीय ग्रामीण और सहकारी बैंकों के लिए डिजिटल KCC आवेदन का रास्ता, जहाँ उपलब्ध हो।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Card features examiners ask",
+      "hg": "Card ki baatein jo examiner poochta hai",
+      "hi": "कार्ड की बातें जो परीक्षक पूछता है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Collateral-free loan",
+        "hg": "Bina garanti karz",
+        "hi": "बिना गारंटी कर्ज़"
+       },
+       "value": {
+        "en": "Up to ₹2 lakh per borrower without collateral or margin, raised from ₹1.60 lakh with effect from 1 January 2025.",
+        "hg": "Prati udhaarkarta ₹2 lakh tak bina garanti ya margin, ₹1.60 lakh se badhakar 1 January 2025 se lagu.",
+        "hi": "प्रति उधारकर्ता ₹2 लाख तक बिना गारंटी या मार्जिन, ₹1.60 लाख से बढ़ाकर 1 जनवरी 2025 से लागू।"
+       }
+      },
+      {
+       "name": {
+        "en": "Card validity",
+        "hg": "Card vaidhata",
+        "hi": "कार्ड वैधता"
+       },
+       "value": {
+        "en": "5 years with annual review; under new RBI KCC Directions, loans sanctioned or renewed from 1 January 2027 get a 6-year tenure.",
+        "hg": "5 saal, har saal samiksha ke saath; naye RBI KCC nirdeshon me 1 January 2027 se manzoor ya navineekrit karz ki avadhi 6 saal hogi.",
+        "hi": "5 साल, हर साल समीक्षा के साथ; नए RBI KCC निर्देशों में 1 जनवरी 2027 से मंज़ूर या नवीनीकृत कर्ज़ की अवधि 6 साल होगी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Annual enhancement",
+        "hg": "Varshik vriddhi",
+        "hi": "वार्षिक वृद्धि"
+       },
+       "value": {
+        "en": "Credit limit built to rise about 10% every year for cost escalation, subject to satisfactory operation and annual review.",
+        "hg": "Lagat badhne ke hisaab se credit seema har saal lagbhag 10% badhne ke liye banti hai, santoshjanak sanchalan aur varshik samiksha par nirbhar.",
+        "hi": "लागत बढ़ने के हिसाब से क्रेडिट सीमा हर साल लगभग 10% बढ़ने के लिए बनती है, संतोषजनक संचालन और वार्षिक समीक्षा पर निर्भर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Limit formula",
+        "hg": "Seema ka sutra",
+        "hi": "सीमा का सूत्र"
+       },
+       "value": {
+        "en": "Scale of finance × area cultivated, +10% post-harvest/household needs, +20% farm-asset repair and maintenance, + crop/accident insurance premium.",
+        "hg": "Vitta paimana × kheti ka kshetra, +10% fasal ke baad/gharelu zaroorat, +20% kheti sampatti marammat, + fasal/durghatna beema premium.",
+        "hi": "वित्त पैमाना × खेती का क्षेत्र, +10% फ़सल के बाद/घरेलू ज़रूरत, +20% खेती संपत्ति मरम्मत, + फ़सल/दुर्घटना बीमा प्रीमियम।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "KCC lending limit enhanced to ₹5 lakh, but the 7%/4% interest benefit is capped at ₹3 lakh per farmer per year.",
+     "Only-allied borrowers (dairy, fisheries etc.) get the interest benefit up to ₹2 lakh within that ceiling.",
+     "7% lending rate, 1.5% subvention to the bank, 3% prompt-repayment incentive = 4% effective on time.",
+     "Collateral-free up to ₹2 lakh since 1 January 2025; card 5 years now, 6 years for loans from 1 January 2027."
+    ],
+    "hg": [
+     "KCC rin seema badhkar ₹5 lakh, par 7%/4% byaj labh har kisan ko saal me ₹3 lakh tak hi seemit hai.",
+     "Sirf sambaddh gatividhi wale (dairy, matsya aadi) ko byaj labh usi seema ke andar ₹2 lakh tak milta hai.",
+     "7% byaj dar, bank ko 1.5% anudaan, samay par chukane par 3% protsahan = prabhavi 4%.",
+     "1 January 2025 se ₹2 lakh tak bina garanti; card abhi 5 saal, 1 January 2027 ke karz se 6 saal."
+    ],
+    "hi": [
+     "KCC ऋण सीमा बढ़कर ₹5 लाख, पर 7%/4% ब्याज लाभ हर किसान को साल में ₹3 लाख तक ही सीमित है।",
+     "सिर्फ़ संबद्ध गतिविधि वाले (डेयरी, मत्स्य आदि) को ब्याज लाभ उसी सीमा के अंदर ₹2 लाख तक मिलता है।",
+     "7% ब्याज दर, बैंक को 1.5% अनुदान, समय पर चुकाने पर 3% प्रोत्साहन = प्रभावी 4%।",
+     "1 जनवरी 2025 से ₹2 लाख तक बिना गारंटी; कार्ड अभी 5 साल, 1 जनवरी 2027 के कर्ज़ से 6 साल।"
+    ]
+   },
+   "title": {
+    "en": "Kisan Credit Card (KCC) & MISS — Farm Loans at 4%",
+    "hg": "Kisan Credit Card (KCC) & MISS — Kisan Karz 4% Par",
+    "hi": "किसान क्रेडिट कार्ड (KCC) और MISS — किसान कर्ज़ 4% पर"
+   },
+   "trick": {
+    "en": "KCC yaad trick 5-3-2-4: ₹5 lakh lending limit, ₹3 lakh interest-benefit ceiling, ₹2 lakh allied-only sub-limit and collateral-free, 4% effective on time.",
+    "hg": "KCC yaad trick 5-3-2-4: ₹5 lakh rin seema, ₹3 lakh byaj labh seema, ₹2 lakh sirf-sambaddh up-seema aur bina garanti, samay par 4% prabhavi.",
+    "hi": "KCC याद ट्रिक 5-3-2-4: ₹5 लाख ऋण सीमा, ₹3 लाख ब्याज लाभ सीमा, ₹2 लाख सिर्फ़-संबद्ध उप-सीमा और बिना गारंटी, समय पर 4% प्रभावी।"
+   }
   }
  ],
  "static": [
