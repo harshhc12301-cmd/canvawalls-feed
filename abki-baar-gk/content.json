@@ -1,852 +1,4 @@
 {
- "important": [
-  {
-   "category": {
-    "en": "Important — Banking",
-    "hg": "Important — Banking",
-    "hi": "महत्वपूर्ण — बैंकिंग"
-   },
-   "date": "2026-12-31",
-   "id": "global-fintech-fest-2026",
-   "intro": {
-    "en": "7th edition, 8–11 September 2026, Jio World Centre, Mumbai, inaugurated by PM Narendra Modi. Theme: 'Potential to Impact: Agentic AI | Tokenisation | Quantum — Trusted, Connected, Global Systems for Inclusive Finance'.",
-    "hg": "7vaan sanskaran, 8–11 September 2026, Jio World Centre, Mumbai, PM Narendra Modi ne udghatan kiya. Vishay: 'Potential to Impact: Agentic AI | Tokenisation | Quantum — Trusted, Connected, Global Systems for Inclusive Finance'.",
-    "hi": "7वाँ संस्करण, 8–11 सितंबर 2026, जियो वर्ल्ड सेंटर, मुंबई, प्रधानमंत्री नरेंद्र मोदी ने उद्घाटन किया। विषय: 'पोटेंशियल टू इम्पैक्ट: एजेंटिक AI | टोकनाइज़ेशन | क्वांटम — ट्रस्टेड, कनेक्टेड, ग्लोबल सिस्टम्स फ़ॉर इन्क्लूसिव फ़ाइनेंस'।"
-   },
-   "mcq": {
-    "answer_index": 1,
-    "explanation": {
-     "en": [
-      "✓ ₹5,000 PIN-less; above that the UPI PIN is entered on the POS terminal.",
-      "✗ ₹2,000 is the UPI MDR free limit for merchant payments, not Tap & Pay.",
-      "✗ ₹10,000 is not the Tap & Pay PIN-less limit.",
-      "✗ There is a limit — ₹5,000.",
-      "★ Extra: MyUPI, launched the same day, runs on NPCI's FiMI model."
-     ],
-     "hg": [
-      "✓ ₹5,000 bina PIN; usse upar POS terminal par UPI PIN dalna padta hai.",
-      "✗ ₹2,000 vyapari bhugtan ke liye UPI MDR muft seema hai, Tap & Pay ki nahi.",
-      "✗ ₹10,000 Tap & Pay ki bina-PIN seema nahi hai.",
-      "✗ Seema hai — ₹5,000.",
-      "★ Extra: Usi din shuru MyUPI NPCI ke FiMI model par chalta hai."
-     ],
-     "hi": [
-      "✓ ₹5,000 बिना PIN; उससे ऊपर POS टर्मिनल पर UPI PIN डालना पड़ता है।",
-      "✗ ₹2,000 व्यापारी भुगतान के लिए UPI MDR मुफ़्त सीमा है, टैप एंड पे की नहीं।",
-      "✗ ₹10,000 टैप एंड पे की बिना-PIN सीमा नहीं है।",
-      "✗ सीमा है — ₹5,000।",
-      "★ अतिरिक्त: उसी दिन शुरू MyUPI NPCI के FiMI मॉडल पर चलता है।"
-     ]
-    },
-    "options": [
-     {
-      "en": "₹2,000",
-      "hg": "₹2,000",
-      "hi": "₹2,000"
-     },
-     {
-      "en": "₹5,000",
-      "hg": "₹5,000",
-      "hi": "₹5,000"
-     },
-     {
-      "en": "₹10,000",
-      "hg": "₹10,000",
-      "hi": "₹10,000"
-     },
-     {
-      "en": "No limit",
-      "hg": "Koi seema nahi",
-      "hi": "कोई सीमा नहीं"
-     }
-    ],
-    "question": {
-     "en": "UPI Tap & Pay launched at GFF 2026 allows PIN-less transactions up to:",
-     "hg": "GFF 2026 me shuru UPI Tap & Pay me bina PIN len-den kitni rakam tak hota hai?",
-     "hi": "GFF 2026 में शुरू UPI टैप एंड पे में बिना PIN लेन-देन कितनी रकम तक होता है?"
-    }
-   },
-   "order": 1,
-   "sections": [
-    {
-     "label": {
-      "en": "RBI / NPCI announcements",
-      "hg": "RBI / NPCI ki ghoshnaayein",
-      "hi": "RBI / NPCI की घोषणाएँ"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "UPI Tap & Pay",
-        "hg": "UPI Tap & Pay",
-        "hi": "UPI टैप एंड पे"
-       },
-       "value": {
-        "en": "Launched 10 September 2026 by RBI Governor Sanjay Malhotra. Tap an unlocked NFC phone on an NFC POS terminal — no UPI app, no phone internet needed. PIN-less up to ₹5,000; above that, PIN on the POS. RuPay Credit Card on UPI also works.",
-        "hg": "10 September 2026 ko RBI Governor Sanjay Malhotra ne shuru kiya. Unlock NFC phone ko NFC POS terminal par tap karo — UPI app nahi, phone internet bhi nahi chahiye. ₹5,000 tak bina PIN; usse upar POS par PIN. RuPay Credit Card on UPI bhi chalta hai.",
-        "hi": "10 सितंबर 2026 को RBI गवर्नर संजय मल्होत्रा ने शुरू किया। अनलॉक NFC फ़ोन को NFC POS टर्मिनल पर टैप करो — UPI ऐप नहीं, फ़ोन इंटरनेट भी नहीं चाहिए। ₹5,000 तक बिना PIN; उससे ऊपर POS पर PIN। RuPay क्रेडिट कार्ड ऑन UPI भी चलता है।"
-       }
-      },
-      {
-       "name": {
-        "en": "MyUPI (FiMI)",
-        "hg": "MyUPI (FiMI)",
-        "hi": "MyUPI (FiMI)"
-       },
-       "value": {
-        "en": "AI-powered UPI support platform on NPCI's small language model FiMI (Finance Model for India). One view of transactions and AutoPay mandates across banks/apps, Safety Switch to block UPI debits, mobile-number unlinking, automated chargebacks.",
-        "hg": "NPCI ke chhote bhasha model FiMI (Finance Model for India) par AI-powered UPI sahayata platform. Bank/app ke paar len-den aur AutoPay mandate ka ek drishya, UPI debit rokne ka Safety Switch, mobile number unlink, svachalit chargeback.",
-        "hi": "NPCI के छोटे भाषा मॉडल FiMI (फ़ाइनेंस मॉडल फ़ॉर इंडिया) पर AI-संचालित UPI सहायता प्लेटफ़ॉर्म। बैंक/ऐप के पार लेन-देन और ऑटोपे मैंडेट का एक दृश्य, UPI डेबिट रोकने का सेफ़्टी स्विच, मोबाइल नंबर अनलिंक, स्वचालित चार्जबैक।"
-       }
-      },
-      {
-       "name": {
-        "en": "Biometric UPI payments",
-        "hg": "Biometric UPI payments",
-        "hi": "बायोमेट्रिक UPI भुगतान"
-       },
-       "value": {
-        "en": "Fingerprint/face instead of PIN (launched at GFF 2025). Biometric-authenticated UPI transactions crossed 6.29 billion by 31 August 2026.",
-        "hg": "PIN ki jagah fingerprint/chehra (GFF 2025 me shuru). 31 August 2026 tak biometric se hue UPI len-den 6.29 arab paar kar gaye.",
-        "hi": "PIN की जगह फ़िंगरप्रिंट/चेहरा (GFF 2025 में शुरू)। 31 अगस्त 2026 तक बायोमेट्रिक से हुए UPI लेन-देन 6.29 अरब पार कर गए।"
-       }
-      },
-      {
-       "name": {
-        "en": "Multicurrency forex on Bharat Connect",
-        "hg": "Multicurrency forex on Bharat Connect",
-        "hi": "भारत कनेक्ट पर बहु-मुद्रा विदेशी विनिमय"
-       },
-       "value": {
-        "en": "Forex services expanded beyond USD to 6 currencies: USD, EUR, GBP, CAD, CHF and AED.",
-        "hg": "Forex seva USD se aage badhkar 6 mudraon tak: USD, EUR, GBP, CAD, CHF aur AED.",
-        "hi": "विदेशी विनिमय सेवा USD से आगे बढ़कर 6 मुद्राओं तक: USD, EUR, GBP, CAD, CHF और AED।"
-       }
-      },
-      {
-       "name": {
-        "en": "Demat 2.0 pilot",
-        "hg": "Demat 2.0 pilot",
-        "hi": "डीमैट 2.0 पायलट"
-       },
-       "value": {
-        "en": "SEBI pilot for tokenisation of corporate bonds using Distributed Ledger Technology (DLT), linked to RBI's wholesale CBDC (e₹).",
-        "hg": "Distributed Ledger Technology (DLT) se corporate bond tokenisation ka SEBI pilot, RBI ke wholesale CBDC (e₹) se juda.",
-        "hi": "डिस्ट्रिब्यूटेड लेजर प्रौद्योगिकी (DLT) से कॉर्पोरेट बॉन्ड टोकनाइज़ेशन का SEBI पायलट, RBI के थोक CBDC (e₹) से जुड़ा।"
-       }
-      },
-      {
-       "name": {
-        "en": "Unified Fintech Forum (UFF) as SRO",
-        "hg": "Unified Fintech Forum (UFF) as SRO",
-        "hi": "यूनिफाइड फिनटेक फ़ोरम (UFF) SRO बना"
-       },
-       "value": {
-        "en": "RBI recognised UFF as the second Self-Regulatory Organisation (SRO) for India's fintech sector.",
-        "hg": "RBI ne UFF ko Bharat ke fintech kshetra ka dusra Swa-Niyamak Sangathan (SRO) maana.",
-        "hi": "RBI ने UFF को भारत के फिनटेक क्षेत्र का दूसरा स्व-नियामक संगठन (SRO) माना।"
-       }
-      },
-      {
-       "name": {
-        "en": "Quantum-secure financial ecosystem",
-        "hg": "Quantum-secure financial ecosystem",
-        "hi": "क्वांटम-सुरक्षित वित्तीय तंत्र"
-       },
-       "value": {
-        "en": "RBI expert committee (Q-SAFE) on quantum-safe encryption for banks/fintechs; report released December 2026 with a 2029 full-adoption roadmap.",
-        "hg": "Bank/fintech ke liye quantum-surakshit encryption par RBI visheshagya samiti (Q-SAFE); report December 2026 me aayi, 2029 tak poora apnane ka roadmap.",
-        "hi": "बैंक/फिनटेक के लिए क्वांटम-सुरक्षित एन्क्रिप्शन पर RBI विशेषज्ञ समिति (Q-SAFE); रिपोर्ट दिसंबर 2026 में आई, 2029 तक पूरा अपनाने का रोडमैप।"
-       }
-      },
-      {
-       "name": {
-        "en": "Digital Payments Intelligence Platform (DPIP)",
-        "hg": "Digital Payments Intelligence Platform (DPIP)",
-        "hi": "डिजिटल भुगतान खुफ़िया प्लेटफ़ॉर्म (DPIP)"
-       },
-       "value": {
-        "en": "RBI Innovation Hub platform using AI/ML to detect digital payment fraud; its MuleHunter.AI identifies mule accounts.",
-        "hg": "RBI Innovation Hub ka platform jo AI/ML se digital bhugtan dhokhadhadi pakadta hai; iska MuleHunter.AI mule account pehchanta hai.",
-        "hi": "RBI इनोवेशन हब का प्लेटफ़ॉर्म जो AI/ML से डिजिटल भुगतान धोखाधड़ी पकड़ता है; इसका MuleHunter.AI म्यूल खाते पहचानता है।"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "Company launches (verified)",
-      "hg": "Company launches (verify kiye hue)",
-      "hi": "कंपनी लॉन्च (सत्यापित)"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Amazon Pay Smart Wallet",
-        "hg": "Amazon Pay Smart Wallet",
-        "hi": "Amazon Pay स्मार्ट वॉलेट"
-       },
-       "value": {
-        "en": "AI agents make UPI payments on behalf of users, starting with flight ticket booking.",
-        "hg": "AI agent upyogkarta ki taraf se UPI bhugtan karte hain, shuruaat flight ticket booking se.",
-        "hi": "AI एजेंट उपयोगकर्ता की तरफ़ से UPI भुगतान करते हैं, शुरुआत फ़्लाइट टिकट बुकिंग से।"
-       }
-      },
-      {
-       "name": {
-        "en": "Amazon Pay + Kotak Mahindra credit card",
-        "hg": "Amazon Pay + Kotak Mahindra credit card",
-        "hi": "Amazon Pay + कोटक महिंद्रा क्रेडिट कार्ड"
-       },
-       "value": {
-        "en": "Co-branded credit card for Amazon Business merchants/MSMEs.",
-        "hg": "Amazon Business vyapariyon/MSME ke liye saha-brand credit card.",
-        "hi": "Amazon Business व्यापारियों/MSME के लिए सह-ब्रांड क्रेडिट कार्ड।"
-       }
-      },
-      {
-       "name": {
-        "en": "PhonePe + Visa cardless payments",
-        "hg": "PhonePe + Visa cardless payments",
-        "hi": "PhonePe + Visa कार्डरहित भुगतान"
-       },
-       "value": {
-        "en": "Tap to Pay (tokenised Visa card on phone), Cross Border Scan to Pay in 14 markets, Smart Accept (phone as POS for small merchants).",
-        "hg": "Tap to Pay (phone par tokenised Visa card), 14 bazaaron me Cross Border Scan to Pay, Smart Accept (chhote vyapari ke liye phone hi POS).",
-        "hi": "टैप टू पे (फ़ोन पर टोकनाइज़्ड Visa कार्ड), 14 बाज़ारों में क्रॉस बॉर्डर स्कैन टू पे, स्मार्ट एक्सेप्ट (छोटे व्यापारी के लिए फ़ोन ही POS)।"
-       }
-      },
-      {
-       "name": {
-        "en": "BharatPe agentic AI + BharatPeX",
-        "hg": "BharatPe agentic AI + BharatPeX",
-        "hi": "BharatPe एजेंटिक AI + BharatPeX"
-       },
-       "value": {
-        "en": "Agentic AI assistant for merchants; BharatPeX enterprise payment gateway (UPI, cards, net banking, IMPS/RTGS in one integration).",
-        "hg": "Vyapariyon ke liye agentic AI sahayak; BharatPeX enterprise payment gateway (UPI, card, net banking, IMPS/RTGS ek hi integration me).",
-        "hi": "व्यापारियों के लिए एजेंटिक AI सहायक; BharatPeX एंटरप्राइज़ पेमेंट गेटवे (UPI, कार्ड, नेट बैंकिंग, IMPS/RTGS एक ही इंटीग्रेशन में)।"
-       }
-      },
-      {
-       "name": {
-        "en": "Protean KYC Search & Reporting",
-        "hg": "Protean KYC Search & Reporting",
-        "hi": "Protean KYC खोज और रिपोर्टिंग"
-       },
-       "value": {
-        "en": "Digital KYC search and reporting solution for stronger compliance and verification.",
-        "hg": "Majboot anupalan aur satyapan ke liye digital KYC khoj aur reporting samadhan.",
-        "hi": "मज़बूत अनुपालन और सत्यापन के लिए डिजिटल KYC खोज और रिपोर्टिंग समाधान।"
-       }
-      },
-      {
-       "name": {
-        "en": "Razorpay Vulcan",
-        "hg": "Razorpay Vulcan",
-        "hi": "Razorpay Vulcan"
-       },
-       "value": {
-        "en": "AI foundation model for payments, built with Nvidia and AWS.",
-        "hg": "Bhugtan ke liye AI foundation model, Nvidia aur AWS ke saath bana.",
-        "hi": "भुगतान के लिए AI फ़ाउंडेशन मॉडल, Nvidia और AWS के साथ बना।"
-       }
-      }
-     ]
-    }
-   ],
-   "takeaways": {
-    "en": [
-     "GFF 2026: 7th edition, 8–11 Sept 2026, Mumbai, inaugurated by PM Modi; theme Agentic AI | Tokenisation | Quantum.",
-     "Two headline UPI launches by RBI Governor Sanjay Malhotra on 10 Sept: Tap & Pay (PIN-less up to ₹5,000) and MyUPI on FiMI.",
-     "UFF became the second fintech SRO; Bharat Connect forex reached 6 currencies; SEBI started Demat 2.0 bond tokenisation pilot.",
-     "Biometric UPI crossed 6.29 billion transactions by 31 August 2026."
-    ],
-    "hg": [
-     "GFF 2026: 7vaan sanskaran, 8–11 Sept 2026, Mumbai, PM Modi ne udghatan kiya; vishay Agentic AI | Tokenisation | Quantum.",
-     "10 Sept ko RBI Governor Sanjay Malhotra ke do bade UPI launch: Tap & Pay (₹5,000 tak bina PIN) aur FiMI par MyUPI.",
-     "UFF dusra fintech SRO bana; Bharat Connect forex 6 mudraon tak pahuncha; SEBI ne Demat 2.0 bond tokenisation pilot shuru kiya.",
-     "Biometric UPI 31 August 2026 tak 6.29 arab len-den paar kar gaya."
-    ],
-    "hi": [
-     "GFF 2026: 7वाँ संस्करण, 8–11 सितंबर 2026, मुंबई, प्रधानमंत्री मोदी ने उद्घाटन किया; विषय एजेंटिक AI | टोकनाइज़ेशन | क्वांटम।",
-     "10 सितंबर को RBI गवर्नर संजय मल्होत्रा के दो बड़े UPI लॉन्च: टैप एंड पे (₹5,000 तक बिना PIN) और FiMI पर MyUPI।",
-     "UFF दूसरा फिनटेक SRO बना; भारत कनेक्ट विदेशी विनिमय 6 मुद्राओं तक पहुँचा; SEBI ने डीमैट 2.0 बॉन्ड टोकनाइज़ेशन पायलट शुरू किया।",
-     "बायोमेट्रिक UPI 31 अगस्त 2026 तक 6.29 अरब लेन-देन पार कर गया।"
-    ]
-   },
-   "title": {
-    "en": "Global Fintech Fest 2026 — Key Announcements",
-    "hg": "Global Fintech Fest 2026 — Mukhya Ghoshnaayein",
-    "hi": "ग्लोबल फिनटेक फेस्ट 2026 — मुख्य घोषणाएँ"
-   },
-   "trick": {
-    "en": "GFF 2026: Tap & Pay 5,000 bina PIN, MyUPI FiMI par, UFF dusra SRO, forex 6 mudra.",
-    "hg": "GFF 2026: Tap & Pay 5,000 bina PIN, MyUPI FiMI par, UFF dusra SRO, forex 6 mudra.",
-    "hi": "GFF 2026: टैप एंड पे 5,000 बिना PIN, MyUPI FiMI पर, UFF दूसरा SRO, विदेशी विनिमय 6 मुद्रा।"
-   }
-  },
-  {
-   "category": {
-    "en": "Important — Sports",
-    "hg": "Important — Sports",
-    "hi": "महत्वपूर्ण — खेल"
-   },
-   "date": "2026-12-31",
-   "id": "tennis-grand-slam-2026",
-   "intro": {
-    "en": "Four Grand Slams, eight singles titles. Two names repeat — Zverev and Rybakina won two each. Venue and surface are asked as often as the winners.",
-    "hg": "Chaar Grand Slam, aath singles khitaab. Do naam dohraaye gaye — Zverev aur Rybakina ne do-do jeete. Sthan aur surface bhi vijeta jitna hi pucha jata hai.",
-    "hi": "चार ग्रैंड स्लैम, आठ एकल खिताब। दो नाम दोहराए गए — ज़्वेरेव और रिबाकिना ने दो-दो जीते। स्थान और सतह भी विजेता जितना ही पूछा जाता है।"
-   },
-   "mcq": {
-    "answer_index": 2,
-    "explanation": {
-     "en": [
-      "✓ Jannik Sinner (Italy) won Wimbledon 2026 on grass.",
-      "✗ Carlos Alcaraz won the Australian Open 2026.",
-      "✗ Alexander Zverev won the French Open and US Open 2026.",
-      "✗ Novak Djokovic did not win a Grand Slam in 2026.",
-      "★ Extra: Linda Noskova won the Wimbledon women's title; Wimbledon is the only grass-court Slam."
-     ],
-     "hg": [
-      "✓ Jannik Sinner (Italy) ne Wimbledon 2026 grass par jeeta.",
-      "✗ Carlos Alcaraz ne Australian Open 2026 jeeta.",
-      "✗ Alexander Zverev ne French Open aur US Open 2026 jeete.",
-      "✗ Novak Djokovic ne 2026 me koi Grand Slam nahi jeeta.",
-      "★ Extra: Linda Noskova ne Wimbledon mahila khitaab jeeta; Wimbledon ekmatra grass-court Slam hai."
-     ],
-     "hi": [
-      "✓ यानिक सिनर (इटली) ने विंबलडन 2026 घास पर जीता।",
-      "✗ कार्लोस अल्काराज़ ने ऑस्ट्रेलियन ओपन 2026 जीता।",
-      "✗ अलेक्ज़ेंडर ज़्वेरेव ने फ़्रेंच ओपन और US ओपन 2026 जीते।",
-      "✗ नोवाक जोकोविच ने 2026 में कोई ग्रैंड स्लैम नहीं जीता।",
-      "★ अतिरिक्त: लिंडा नोस्कोवा ने विंबलडन महिला खिताब जीता; विंबलडन एकमात्र घास-कोर्ट स्लैम है।"
-     ]
-    },
-    "options": [
-     {
-      "en": "Carlos Alcaraz",
-      "hg": "Carlos Alcaraz",
-      "hi": "Carlos Alcaraz"
-     },
-     {
-      "en": "Alexander Zverev",
-      "hg": "Alexander Zverev",
-      "hi": "Alexander Zverev"
-     },
-     {
-      "en": "Jannik Sinner",
-      "hg": "Jannik Sinner",
-      "hi": "Jannik Sinner"
-     },
-     {
-      "en": "Novak Djokovic",
-      "hg": "Novak Djokovic",
-      "hi": "Novak Djokovic"
-     }
-    ],
-    "question": {
-     "en": "Who won the men's singles title at Wimbledon 2026?",
-     "hg": "Wimbledon 2026 me purush singles khitaab kisne jeeta?",
-     "hi": "विंबलडन 2026 में पुरुष एकल खिताब किसने जीता?"
-    }
-   },
-   "order": 2,
-   "sections": [
-    {
-     "label": {
-      "en": "Australian Open — Melbourne, hard court",
-      "hg": "Australian Open — Melbourne, hard court",
-      "hi": "ऑस्ट्रेलियन ओपन — मेलबर्न, हार्ड कोर्ट"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Men's Singles",
-        "hg": "Men's Singles",
-        "hi": "पुरुष एकल"
-       },
-       "value": {
-        "en": "Carlos Alcaraz (Spain)",
-        "hg": "Carlos Alcaraz (Spain)",
-        "hi": "कार्लोस अल्काराज़ (स्पेन)"
-       }
-      },
-      {
-       "name": {
-        "en": "Women's Singles",
-        "hg": "Women's Singles",
-        "hi": "महिला एकल"
-       },
-       "value": {
-        "en": "Elena Rybakina (Kazakhstan)",
-        "hg": "Elena Rybakina (Kazakhstan)",
-        "hi": "एलेना रिबाकिना (कज़ाख़स्तान)"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "French Open — Paris, clay court",
-      "hg": "French Open — Paris, clay court",
-      "hi": "फ़्रेंच ओपन — पेरिस, क्ले कोर्ट"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Men's Singles",
-        "hg": "Men's Singles",
-        "hi": "पुरुष एकल"
-       },
-       "value": {
-        "en": "Alexander Zverev (Germany)",
-        "hg": "Alexander Zverev (Germany)",
-        "hi": "अलेक्ज़ेंडर ज़्वेरेव (जर्मनी)"
-       }
-      },
-      {
-       "name": {
-        "en": "Women's Singles",
-        "hg": "Women's Singles",
-        "hi": "महिला एकल"
-       },
-       "value": {
-        "en": "Mirra Andreeva (Russia)",
-        "hg": "Mirra Andreeva (Russia)",
-        "hi": "मिर्रा आंद्रेयेवा (रूस)"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "Wimbledon — London, grass court",
-      "hg": "Wimbledon — London, grass court",
-      "hi": "विंबलडन — लंदन, घास कोर्ट"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Men's Singles",
-        "hg": "Men's Singles",
-        "hi": "पुरुष एकल"
-       },
-       "value": {
-        "en": "Jannik Sinner (Italy)",
-        "hg": "Jannik Sinner (Italy)",
-        "hi": "यानिक सिनर (इटली)"
-       }
-      },
-      {
-       "name": {
-        "en": "Women's Singles",
-        "hg": "Women's Singles",
-        "hi": "महिला एकल"
-       },
-       "value": {
-        "en": "Linda Noskova (Czech Republic)",
-        "hg": "Linda Noskova (Czech Republic)",
-        "hi": "लिंडा नोस्कोवा (चेक गणराज्य)"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "US Open — New York, hard court",
-      "hg": "US Open — New York, hard court",
-      "hi": "US ओपन — न्यूयॉर्क, हार्ड कोर्ट"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Men's Singles",
-        "hg": "Men's Singles",
-        "hi": "पुरुष एकल"
-       },
-       "value": {
-        "en": "Alexander Zverev (Germany) — his second Slam of 2026",
-        "hg": "Alexander Zverev (Germany) — 2026 ka unka dusra Slam",
-        "hi": "अलेक्ज़ेंडर ज़्वेरेव (जर्मनी) — 2026 का उनका दूसरा स्लैम"
-       }
-      },
-      {
-       "name": {
-        "en": "Women's Singles",
-        "hg": "Women's Singles",
-        "hi": "महिला एकल"
-       },
-       "value": {
-        "en": "Elena Rybakina (Kazakhstan) — her second Slam of 2026",
-        "hg": "Elena Rybakina (Kazakhstan) — 2026 ka unka dusra Slam",
-        "hi": "एलेना रिबाकिना (कज़ाख़स्तान) — 2026 का उनका दूसरा स्लैम"
-       }
-      }
-     ]
-    }
-   ],
-   "takeaways": {
-    "en": [
-     "Double winners of 2026: Alexander Zverev (French + US) and Elena Rybakina (Australian + US).",
-     "Surfaces: Australian and US Open = hard, French Open = clay, Wimbledon = grass.",
-     "Order through the year: Australian (Jan) → French (May–Jun) → Wimbledon (Jun–Jul) → US Open (Aug–Sep).",
-     "Alcaraz took Melbourne, Sinner took Wimbledon — the two young rivals split the year with Zverev."
-    ],
-    "hg": [
-     "2026 ke dohre vijeta: Alexander Zverev (French + US) aur Elena Rybakina (Australian + US).",
-     "Surface: Australian aur US Open = hard, French Open = clay, Wimbledon = grass.",
-     "Saal ka kram: Australian (Jan) → French (May–Jun) → Wimbledon (Jun–Jul) → US Open (Aug–Sep).",
-     "Alcaraz ne Melbourne liya, Sinner ne Wimbledon — do yuva pratidwandiyon ne Zverev ke saath saal baanta."
-    ],
-    "hi": [
-     "2026 के दोहरे विजेता: अलेक्ज़ेंडर ज़्वेरेव (फ़्रेंच + US) और एलेना रिबाकिना (ऑस्ट्रेलियन + US)।",
-     "सतह: ऑस्ट्रेलियन और US ओपन = हार्ड, फ़्रेंच ओपन = क्ले, विंबलडन = घास।",
-     "साल का क्रम: ऑस्ट्रेलियन (जनवरी) → फ़्रेंच (मई–जून) → विंबलडन (जून–जुलाई) → US ओपन (अगस्त–सितंबर)।",
-     "अल्काराज़ ने मेलबर्न लिया, सिनर ने विंबलडन — दो युवा प्रतिद्वंद्वियों ने ज़्वेरेव के साथ साल बाँटा।"
-    ]
-   },
-   "title": {
-    "en": "Tennis Grand Slam Winners 2026",
-    "hg": "Tennis Grand Slam Vijeta 2026",
-    "hi": "टेनिस ग्रैंड स्लैम विजेता 2026"
-   },
-   "trick": {
-    "en": "Zverev–Rybakina double-double: he took Paris+New York, she took Melbourne+New York.",
-    "hg": "Zverev–Rybakina double-double: unhone Paris+New York liya, inhone Melbourne+New York.",
-    "hi": "ज़्वेरेव–रिबाकिना डबल-डबल: उन्होंने पेरिस+न्यूयॉर्क लिया, इन्होंने मेलबर्न+न्यूयॉर्क।"
-   }
-  },
-  {
-   "category": {
-    "en": "Important — Banking",
-    "hg": "Important — Banking",
-    "hi": "महत्वपूर्ण — बैंकिंग"
-   },
-   "date": "2026-12-31",
-   "id": "upi-mdr-2026",
-   "intro": {
-    "en": "Announced 15 September 2026 (PIB/NPCI), planned from 15 October 2026 — but implementation was deferred, and by December 2026 the government told Parliament no fresh date had been announced. Learn the framework, and remember it had not started.",
-    "hg": "15 September 2026 ko ghoshit (PIB/NPCI), 15 October 2026 se lagu hona tha — lekin lagu karna taal diya gaya, aur December 2026 tak sarkar ne Sansad ko bataya ki nayi tareekh ghoshit nahi hui. Framework yaad rakho, aur ye bhi ki wo shuru nahi hua tha.",
-    "hi": "15 सितंबर 2026 को घोषित (PIB/NPCI), 15 अक्टूबर 2026 से लागू होना था — लेकिन लागू करना टाल दिया गया, और दिसंबर 2026 तक सरकार ने संसद को बताया कि नई तारीख़ घोषित नहीं हुई। ढाँचा याद रखो, और यह भी कि वह शुरू नहीं हुआ था।"
-   },
-   "mcq": {
-    "answer_index": 1,
-    "explanation": {
-     "en": [
-      "✓ ₹40 — 0.4% of ₹10,000, split ₹16 issuing bank, ₹12 acquiring bank, ₹8 UPI app, ₹4 PSP bank.",
-      "✗ ₹0 applies up to ₹2,000 and to small merchants up to ₹1 lakh/month, not here.",
-      "✗ ₹300 is the cap, reached at ₹75,000 and above.",
-      "✗ ₹400 would be 4%, ten times the proposed rate.",
-      "★ Extra: the framework was deferred and had not started by December 2026."
-     ],
-     "hg": [
-      "✓ ₹40 — ₹10,000 ka 0.4%, bantwara ₹16 jaari-karta bank, ₹12 adhigrahan bank, ₹8 UPI app, ₹4 PSP bank.",
-      "✗ ₹0 ₹2,000 tak aur mahine ₹1 lakh tak ke chhote vyapariyon par hai, yahan nahi.",
-      "✗ ₹300 adhiktam seema hai, ₹75,000 aur usse upar par aati hai.",
-      "✗ ₹400 matlab 4%, prastavit dar ka das guna.",
-      "★ Extra: framework tala gaya tha aur December 2026 tak shuru nahi hua tha."
-     ],
-     "hi": [
-      "✓ ₹40 — ₹10,000 का 0.4%, बँटवारा ₹16 जारीकर्ता बैंक, ₹12 अधिग्रहण बैंक, ₹8 UPI ऐप, ₹4 PSP बैंक।",
-      "✗ ₹0 ₹2,000 तक और महीने ₹1 लाख तक के छोटे व्यापारियों पर है, यहाँ नहीं।",
-      "✗ ₹300 अधिकतम सीमा है, ₹75,000 और उससे ऊपर पर आती है।",
-      "✗ ₹400 मतलब 4%, प्रस्तावित दर का दस गुना।",
-      "★ अतिरिक्त: ढाँचा टाला गया था और दिसंबर 2026 तक शुरू नहीं हुआ था।"
-     ]
-    },
-    "options": [
-     {
-      "en": "₹0",
-      "hg": "₹0",
-      "hi": "₹0"
-     },
-     {
-      "en": "₹40",
-      "hg": "₹40",
-      "hi": "₹40"
-     },
-     {
-      "en": "₹300",
-      "hg": "₹300",
-      "hi": "₹300"
-     },
-     {
-      "en": "₹400",
-      "hg": "₹400",
-      "hi": "₹400"
-     }
-    ],
-    "question": {
-     "en": "Under the proposed UPI MDR framework, a merchant payment of ₹10,000 would attract MDR of:",
-     "hg": "Prastavit UPI MDR framework ke tahat ₹10,000 ke vyapari bhugtan par MDR kitna hoga?",
-     "hi": "प्रस्तावित UPI MDR ढाँचे के तहत ₹10,000 के व्यापारी भुगतान पर MDR कितना होगा?"
-    }
-   },
-   "order": 3,
-   "sections": [
-    {
-     "label": {
-      "en": "What remains free",
-      "hg": "Kya muft rehta hai",
-      "hi": "क्या मुफ़्त रहता है"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "P2P — person to person",
-        "hg": "P2P — person to person",
-        "hi": "P2P — व्यक्ति से व्यक्ति"
-       },
-       "value": {
-        "en": "Completely free, whatever the amount. No fee, no platform charge.",
-        "hg": "Poori tarah muft, rakam chahe kitni bhi ho. Koi shulk nahi, koi platform charge nahi.",
-        "hi": "पूरी तरह मुफ़्त, रकम चाहे कितनी भी हो। कोई शुल्क नहीं, कोई प्लेटफ़ॉर्म शुल्क नहीं।"
-       }
-      },
-      {
-       "name": {
-        "en": "P2M up to ₹2,000",
-        "hg": "P2M up to ₹2,000",
-        "hi": "₹2,000 तक P2M"
-       },
-       "value": {
-        "en": "Merchant payments up to ₹2,000 carry zero MDR. Over 95% of merchant UPI volume is at or below ₹2,000.",
-        "hg": "₹2,000 tak ke vyapari bhugtan par zero MDR. Vyapari UPI matra ka 95% se zyada hissa ₹2,000 ya usse kam ka hai.",
-        "hi": "₹2,000 तक के व्यापारी भुगतान पर शून्य MDR। व्यापारी UPI मात्रा का 95% से ज़्यादा हिस्सा ₹2,000 या उससे कम का है।"
-       }
-      },
-      {
-       "name": {
-        "en": "Small merchants (P2PM)",
-        "hg": "Small merchants (P2PM)",
-        "hi": "छोटे व्यापारी (P2PM)"
-       },
-       "value": {
-        "en": "Small merchants receiving up to ₹1 lakh per month through UPI QR stay at zero MDR on all transactions.",
-        "hg": "UPI QR se mahine me ₹1 lakh tak pane wale chhote vyapariyon par sab len-den me zero MDR rehta hai.",
-        "hi": "UPI QR से महीने में ₹1 लाख तक पाने वाले छोटे व्यापारियों पर सब लेन-देन में शून्य MDR रहता है।"
-       }
-      },
-      {
-       "name": {
-        "en": "Customers never pay MDR",
-        "hg": "Customers never pay MDR",
-        "hi": "ग्राहक कभी MDR नहीं देता"
-       },
-       "value": {
-        "en": "MDR is borne inside the merchant payment ecosystem; merchants cannot pass it to customers and UPI apps cannot add platform fees.",
-        "hg": "MDR vyapari bhugtan tantra ke andar rehta hai; vyapari use grahak par nahi daal sakta aur UPI app platform shulk nahi jod sakte.",
-        "hi": "MDR व्यापारी भुगतान तंत्र के अंदर रहता है; व्यापारी उसे ग्राहक पर नहीं डाल सकता और UPI ऐप प्लेटफ़ॉर्म शुल्क नहीं जोड़ सकते।"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "Proposed MDR rates (above ₹2,000)",
-      "hg": "Prastavit MDR darein (₹2,000 se upar)",
-      "hi": "प्रस्तावित MDR दरें (₹2,000 से ऊपर)"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Standard merchant transactions",
-        "hg": "Standard merchant transactions",
-        "hi": "सामान्य व्यापारी लेन-देन"
-       },
-       "value": {
-        "en": "0.4% (40 bps), capped at ₹300 per transaction for payments of ₹75,000 and above.",
-        "hg": "0.4% (40 bps), ₹75,000 aur usse upar ke bhugtan par prati len-den ₹300 ki adhiktam seema.",
-        "hi": "0.4% (40 bps), ₹75,000 और उससे ऊपर के भुगतान पर प्रति लेन-देन ₹300 की अधिकतम सीमा।"
-       }
-      },
-      {
-       "name": {
-        "en": "Essential sectors — flat ₹5",
-        "hg": "Essential sectors — flat ₹5",
-        "hi": "आवश्यक क्षेत्र — सपाट ₹5"
-       },
-       "value": {
-        "en": "Railways, telecommunications, insurance, fuel and agricultural inputs: flat ₹5 per transaction above ₹2,000.",
-        "hg": "Railway, door-sanchar, beema, indhan aur krishi input: ₹2,000 se upar prati len-den sapaat ₹5.",
-        "hi": "रेलवे, दूरसंचार, बीमा, ईंधन और कृषि इनपुट: ₹2,000 से ऊपर प्रति लेन-देन सपाट ₹5।"
-       }
-      },
-      {
-       "name": {
-        "en": "Capital market transactions",
-        "hg": "Capital market transactions",
-        "hi": "पूँजी बाज़ार लेन-देन"
-       },
-       "value": {
-        "en": "Mutual funds, securities and stockbrokers: 0.02% MDR, capped at ₹300.",
-        "hg": "Mutual fund, pratibhutiyan aur stockbroker: 0.02% MDR, adhiktam ₹300.",
-        "hi": "म्यूचुअल फ़ंड, प्रतिभूतियाँ और स्टॉकब्रोकर: 0.02% MDR, अधिकतम ₹300।"
-       }
-      },
-      {
-       "name": {
-        "en": "Share of transactions affected",
-        "hg": "Share of transactions affected",
-        "hi": "प्रभावित लेन-देन का हिस्सा"
-       },
-       "value": {
-        "en": "About 96% of merchant transactions remain unaffected; MDR would apply to roughly 4%.",
-        "hg": "Lagbhag 96% vyapari len-den aprabhavit rehte hain; MDR lagbhag 4% par lagta.",
-        "hi": "लगभग 96% व्यापारी लेन-देन अप्रभावित रहते हैं; MDR लगभग 4% पर लगता।"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "Where the MDR money goes",
-      "hg": "MDR ka paisa kahan jata hai",
-      "hi": "MDR का पैसा कहाँ जाता है"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Issuing bank (customer's bank)",
-        "hg": "Issuing bank (customer's bank)",
-        "hi": "जारीकर्ता बैंक (ग्राहक का बैंक)"
-       },
-       "value": {
-        "en": "40% of MDR = 16 bps. On ₹10,000 payment, MDR ₹40, issuing bank gets ₹16.",
-        "hg": "MDR ka 40% = 16 bps. ₹10,000 bhugtan par MDR ₹40, jaari-karta bank ko ₹16.",
-        "hi": "MDR का 40% = 16 bps। ₹10,000 भुगतान पर MDR ₹40, जारीकर्ता बैंक को ₹16।"
-       }
-      },
-      {
-       "name": {
-        "en": "Acquiring bank (merchant's bank)",
-        "hg": "Acquiring bank (merchant's bank)",
-        "hi": "अधिग्रहण बैंक (व्यापारी का बैंक)"
-       },
-       "value": {
-        "en": "30% of MDR = 12 bps (₹12 on ₹10,000).",
-        "hg": "MDR ka 30% = 12 bps (₹10,000 par ₹12).",
-        "hi": "MDR का 30% = 12 bps (₹10,000 पर ₹12)।"
-       }
-      },
-      {
-       "name": {
-        "en": "UPI app provider",
-        "hg": "UPI app provider",
-        "hi": "UPI ऐप प्रदाता"
-       },
-       "value": {
-        "en": "20% of MDR = 8 bps (₹8 on ₹10,000).",
-        "hg": "MDR ka 20% = 8 bps (₹10,000 par ₹8).",
-        "hi": "MDR का 20% = 8 bps (₹10,000 पर ₹8)।"
-       }
-      },
-      {
-       "name": {
-        "en": "PSP / partner bank",
-        "hg": "PSP / partner bank",
-        "hi": "PSP / साझेदार बैंक"
-       },
-       "value": {
-        "en": "10% of MDR = 4 bps (₹4 on ₹10,000).",
-        "hg": "MDR ka 10% = 4 bps (₹10,000 par ₹4).",
-        "hi": "MDR का 10% = 4 bps (₹10,000 पर ₹4)।"
-       }
-      },
-      {
-       "name": {
-        "en": "Small merchant fund",
-        "hg": "Small merchant fund",
-        "hi": "छोटे व्यापारी कोष"
-       },
-       "value": {
-        "en": "5% of total MDR collections to a fund promoting UPI acceptance among small merchants.",
-        "hg": "Kul MDR sangrah ka 5% chhote vyapariyon me UPI apnane ko badhava dene wale kosh me.",
-        "hi": "कुल MDR संग्रह का 5% छोटे व्यापारियों में UPI अपनाने को बढ़ावा देने वाले कोष में।"
-       }
-      }
-     ]
-    },
-    {
-     "label": {
-      "en": "Status and exam points",
-      "hg": "Sthiti aur exam bindu",
-      "hi": "स्थिति और परीक्षा बिंदु"
-     },
-     "rows": [
-      {
-       "name": {
-        "en": "Announcement and planned start",
-        "hg": "Announcement and planned start",
-        "hi": "घोषणा और नियोजित शुरुआत"
-       },
-       "value": {
-        "en": "Announced 15 September 2026; planned effective 15 October 2026.",
-        "hg": "15 September 2026 ko ghoshit; 15 October 2026 se lagu hona tha.",
-        "hi": "15 सितंबर 2026 को घोषित; 15 अक्टूबर 2026 से लागू होना था।"
-       }
-      },
-      {
-       "name": {
-        "en": "Deferred — not started",
-        "hg": "Deferred — not started",
-        "hi": "टाला गया — शुरू नहीं हुआ"
-       },
-       "value": {
-        "en": "NPCI deferred rollout (first past Diwali); in December 2026 the Finance Ministry told Rajya Sabha implementation is deferred with no fresh date. Zero-MDR regime since January 2020 continued.",
-        "hg": "NPCI ne lagu karna taala (pehle Diwali ke baad); December 2026 me Vittta Mantralaya ne Rajya Sabha ko bataya ki lagu karna tala hai aur nayi tareekh nahi hai. January 2020 se chala zero-MDR jaari raha.",
-        "hi": "NPCI ने लागू करना टाला (पहले दिवाली के बाद); दिसंबर 2026 में वित्त मंत्रालय ने राज्यसभा को बताया कि लागू करना टला है और नई तारीख़ नहीं है। जनवरी 2020 से चला शून्य-MDR जारी रहा।"
-       }
-      },
-      {
-       "name": {
-        "en": "Daily limits are not charges",
-        "hg": "Daily limits are not charges",
-        "hi": "दैनिक सीमा शुल्क नहीं है"
-       },
-       "value": {
-        "en": "Daily UPI limits (₹1–5 lakh range) are security limits, not charging thresholds. No monthly quota for individuals.",
-        "hg": "Roz ki UPI seema (₹1–5 lakh dayra) suraksha seema hai, shulk ki chaukhat nahi. Vyaktiyon ke liye mahine ka kota nahi.",
-        "hi": "रोज़ की UPI सीमा (₹1–5 लाख दायरा) सुरक्षा सीमा है, शुल्क की चौखट नहीं। व्यक्तियों के लिए महीने का कोटा नहीं।"
-       }
-      }
-     ]
-    }
-   ],
-   "takeaways": {
-    "en": [
-     "Free forever in the framework: all P2P, merchant payments up to ₹2,000, small merchants up to ₹1 lakh/month — about 96% of merchant transactions.",
-     "Above ₹2,000: 0.4% capped ₹300; essential sectors flat ₹5; capital markets 0.02% capped ₹300.",
-     "Split 40-30-20-10: issuing bank, acquiring bank, UPI app, PSP bank. Example ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40.",
-     "Status trap: announced Sept 2026, planned 15 Oct 2026, but deferred — not in force in December 2026."
-    ],
-    "hg": [
-     "Framework me hamesha muft: saara P2P, ₹2,000 tak vyapari bhugtan, mahine ₹1 lakh tak chhote vyapari — lagbhag 96% vyapari len-den.",
-     "₹2,000 se upar: 0.4% adhiktam ₹300; aavashyak kshetra sapaat ₹5; poonji bazaar 0.02% adhiktam ₹300.",
-     "Bantwara 40-30-20-10: jaari-karta bank, adhigrahan bank, UPI app, PSP bank. Udaharan ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40.",
-     "Sthiti ka jaal: Sept 2026 ghoshit, 15 Oct 2026 se hona tha, par tala gaya — December 2026 me lagu nahi tha."
-    ],
-    "hi": [
-     "ढाँचे में हमेशा मुफ़्त: सारा P2P, ₹2,000 तक व्यापारी भुगतान, महीने ₹1 लाख तक छोटे व्यापारी — लगभग 96% व्यापारी लेन-देन।",
-     "₹2,000 से ऊपर: 0.4% अधिकतम ₹300; आवश्यक क्षेत्र सपाट ₹5; पूँजी बाज़ार 0.02% अधिकतम ₹300।",
-     "बँटवारा 40-30-20-10: जारीकर्ता बैंक, अधिग्रहण बैंक, UPI ऐप, PSP बैंक। उदाहरण ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40।",
-     "स्थिति का जाल: सितंबर 2026 घोषित, 15 अक्टूबर 2026 से होना था, पर टाला गया — दिसंबर 2026 में लागू नहीं था।"
-    ]
-   },
-   "title": {
-    "en": "UPI MDR Framework 2026 — What Is Free, What Is Charged",
-    "hg": "UPI MDR Framework 2026 — Kya Muft, Kya Charge",
-    "hi": "UPI MDR ढाँचा 2026 — क्या मुफ़्त, क्या शुल्क"
-   },
-   "trick": {
-    "en": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
-    "hg": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
-    "hi": "40 bps = 16+12+8+4। आवश्यक याद: R-T-I-F-A = रेलवे, टेलीकॉम, बीमा, ईंधन, कृषि।"
-   }
-  }
- ],
  "oneliner": [
   {
    "category": {
@@ -5543,6 +4695,852 @@
      }
     }
    ]
+  },
+  {
+   "category": {
+    "en": "Imp News — Banking",
+    "hg": "Imp News — Banking",
+    "hi": "ख़ास ख़बर — बैंकिंग"
+   },
+   "date": "2026-12-31",
+   "id": "global-fintech-fest-2026",
+   "intro": {
+    "en": "7th edition, 8–11 September 2026, Jio World Centre, Mumbai, inaugurated by PM Narendra Modi. Theme: 'Potential to Impact: Agentic AI | Tokenisation | Quantum — Trusted, Connected, Global Systems for Inclusive Finance'.",
+    "hg": "7vaan sanskaran, 8–11 September 2026, Jio World Centre, Mumbai, PM Narendra Modi ne udghatan kiya. Vishay: 'Potential to Impact: Agentic AI | Tokenisation | Quantum — Trusted, Connected, Global Systems for Inclusive Finance'.",
+    "hi": "7वाँ संस्करण, 8–11 सितंबर 2026, जियो वर्ल्ड सेंटर, मुंबई, प्रधानमंत्री नरेंद्र मोदी ने उद्घाटन किया। विषय: 'पोटेंशियल टू इम्पैक्ट: एजेंटिक AI | टोकनाइज़ेशन | क्वांटम — ट्रस्टेड, कनेक्टेड, ग्लोबल सिस्टम्स फ़ॉर इन्क्लूसिव फ़ाइनेंस'।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ ₹5,000 PIN-less; above that the UPI PIN is entered on the POS terminal.",
+      "✗ ₹2,000 is the UPI MDR free limit for merchant payments, not Tap & Pay.",
+      "✗ ₹10,000 is not the Tap & Pay PIN-less limit.",
+      "✗ There is a limit — ₹5,000.",
+      "★ Extra: MyUPI, launched the same day, runs on NPCI's FiMI model."
+     ],
+     "hg": [
+      "✓ ₹5,000 bina PIN; usse upar POS terminal par UPI PIN dalna padta hai.",
+      "✗ ₹2,000 vyapari bhugtan ke liye UPI MDR muft seema hai, Tap & Pay ki nahi.",
+      "✗ ₹10,000 Tap & Pay ki bina-PIN seema nahi hai.",
+      "✗ Seema hai — ₹5,000.",
+      "★ Extra: Usi din shuru MyUPI NPCI ke FiMI model par chalta hai."
+     ],
+     "hi": [
+      "✓ ₹5,000 बिना PIN; उससे ऊपर POS टर्मिनल पर UPI PIN डालना पड़ता है।",
+      "✗ ₹2,000 व्यापारी भुगतान के लिए UPI MDR मुफ़्त सीमा है, टैप एंड पे की नहीं।",
+      "✗ ₹10,000 टैप एंड पे की बिना-PIN सीमा नहीं है।",
+      "✗ सीमा है — ₹5,000।",
+      "★ अतिरिक्त: उसी दिन शुरू MyUPI NPCI के FiMI मॉडल पर चलता है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹2,000",
+      "hg": "₹2,000",
+      "hi": "₹2,000"
+     },
+     {
+      "en": "₹5,000",
+      "hg": "₹5,000",
+      "hi": "₹5,000"
+     },
+     {
+      "en": "₹10,000",
+      "hg": "₹10,000",
+      "hi": "₹10,000"
+     },
+     {
+      "en": "No limit",
+      "hg": "Koi seema nahi",
+      "hi": "कोई सीमा नहीं"
+     }
+    ],
+    "question": {
+     "en": "UPI Tap & Pay launched at GFF 2026 allows PIN-less transactions up to:",
+     "hg": "GFF 2026 me shuru UPI Tap & Pay me bina PIN len-den kitni rakam tak hota hai?",
+     "hi": "GFF 2026 में शुरू UPI टैप एंड पे में बिना PIN लेन-देन कितनी रकम तक होता है?"
+    }
+   },
+   "order": 4,
+   "sections": [
+    {
+     "label": {
+      "en": "RBI / NPCI announcements",
+      "hg": "RBI / NPCI ki ghoshnaayein",
+      "hi": "RBI / NPCI की घोषणाएँ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "UPI Tap & Pay",
+        "hg": "UPI Tap & Pay",
+        "hi": "UPI टैप एंड पे"
+       },
+       "value": {
+        "en": "Launched 10 September 2026 by RBI Governor Sanjay Malhotra. Tap an unlocked NFC phone on an NFC POS terminal — no UPI app, no phone internet needed. PIN-less up to ₹5,000; above that, PIN on the POS. RuPay Credit Card on UPI also works.",
+        "hg": "10 September 2026 ko RBI Governor Sanjay Malhotra ne shuru kiya. Unlock NFC phone ko NFC POS terminal par tap karo — UPI app nahi, phone internet bhi nahi chahiye. ₹5,000 tak bina PIN; usse upar POS par PIN. RuPay Credit Card on UPI bhi chalta hai.",
+        "hi": "10 सितंबर 2026 को RBI गवर्नर संजय मल्होत्रा ने शुरू किया। अनलॉक NFC फ़ोन को NFC POS टर्मिनल पर टैप करो — UPI ऐप नहीं, फ़ोन इंटरनेट भी नहीं चाहिए। ₹5,000 तक बिना PIN; उससे ऊपर POS पर PIN। RuPay क्रेडिट कार्ड ऑन UPI भी चलता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "MyUPI (FiMI)",
+        "hg": "MyUPI (FiMI)",
+        "hi": "MyUPI (FiMI)"
+       },
+       "value": {
+        "en": "AI-powered UPI support platform on NPCI's small language model FiMI (Finance Model for India). One view of transactions and AutoPay mandates across banks/apps, Safety Switch to block UPI debits, mobile-number unlinking, automated chargebacks.",
+        "hg": "NPCI ke chhote bhasha model FiMI (Finance Model for India) par AI-powered UPI sahayata platform. Bank/app ke paar len-den aur AutoPay mandate ka ek drishya, UPI debit rokne ka Safety Switch, mobile number unlink, svachalit chargeback.",
+        "hi": "NPCI के छोटे भाषा मॉडल FiMI (फ़ाइनेंस मॉडल फ़ॉर इंडिया) पर AI-संचालित UPI सहायता प्लेटफ़ॉर्म। बैंक/ऐप के पार लेन-देन और ऑटोपे मैंडेट का एक दृश्य, UPI डेबिट रोकने का सेफ़्टी स्विच, मोबाइल नंबर अनलिंक, स्वचालित चार्जबैक।"
+       }
+      },
+      {
+       "name": {
+        "en": "Biometric UPI payments",
+        "hg": "Biometric UPI payments",
+        "hi": "बायोमेट्रिक UPI भुगतान"
+       },
+       "value": {
+        "en": "Fingerprint/face instead of PIN (launched at GFF 2025). Biometric-authenticated UPI transactions crossed 6.29 billion by 31 August 2026.",
+        "hg": "PIN ki jagah fingerprint/chehra (GFF 2025 me shuru). 31 August 2026 tak biometric se hue UPI len-den 6.29 arab paar kar gaye.",
+        "hi": "PIN की जगह फ़िंगरप्रिंट/चेहरा (GFF 2025 में शुरू)। 31 अगस्त 2026 तक बायोमेट्रिक से हुए UPI लेन-देन 6.29 अरब पार कर गए।"
+       }
+      },
+      {
+       "name": {
+        "en": "Multicurrency forex on Bharat Connect",
+        "hg": "Multicurrency forex on Bharat Connect",
+        "hi": "भारत कनेक्ट पर बहु-मुद्रा विदेशी विनिमय"
+       },
+       "value": {
+        "en": "Forex services expanded beyond USD to 6 currencies: USD, EUR, GBP, CAD, CHF and AED.",
+        "hg": "Forex seva USD se aage badhkar 6 mudraon tak: USD, EUR, GBP, CAD, CHF aur AED.",
+        "hi": "विदेशी विनिमय सेवा USD से आगे बढ़कर 6 मुद्राओं तक: USD, EUR, GBP, CAD, CHF और AED।"
+       }
+      },
+      {
+       "name": {
+        "en": "Demat 2.0 pilot",
+        "hg": "Demat 2.0 pilot",
+        "hi": "डीमैट 2.0 पायलट"
+       },
+       "value": {
+        "en": "SEBI pilot for tokenisation of corporate bonds using Distributed Ledger Technology (DLT), linked to RBI's wholesale CBDC (e₹).",
+        "hg": "Distributed Ledger Technology (DLT) se corporate bond tokenisation ka SEBI pilot, RBI ke wholesale CBDC (e₹) se juda.",
+        "hi": "डिस्ट्रिब्यूटेड लेजर प्रौद्योगिकी (DLT) से कॉर्पोरेट बॉन्ड टोकनाइज़ेशन का SEBI पायलट, RBI के थोक CBDC (e₹) से जुड़ा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Unified Fintech Forum (UFF) as SRO",
+        "hg": "Unified Fintech Forum (UFF) as SRO",
+        "hi": "यूनिफाइड फिनटेक फ़ोरम (UFF) SRO बना"
+       },
+       "value": {
+        "en": "RBI recognised UFF as the second Self-Regulatory Organisation (SRO) for India's fintech sector.",
+        "hg": "RBI ne UFF ko Bharat ke fintech kshetra ka dusra Swa-Niyamak Sangathan (SRO) maana.",
+        "hi": "RBI ने UFF को भारत के फिनटेक क्षेत्र का दूसरा स्व-नियामक संगठन (SRO) माना।"
+       }
+      },
+      {
+       "name": {
+        "en": "Quantum-secure financial ecosystem",
+        "hg": "Quantum-secure financial ecosystem",
+        "hi": "क्वांटम-सुरक्षित वित्तीय तंत्र"
+       },
+       "value": {
+        "en": "RBI expert committee (Q-SAFE) on quantum-safe encryption for banks/fintechs; report released December 2026 with a 2029 full-adoption roadmap.",
+        "hg": "Bank/fintech ke liye quantum-surakshit encryption par RBI visheshagya samiti (Q-SAFE); report December 2026 me aayi, 2029 tak poora apnane ka roadmap.",
+        "hi": "बैंक/फिनटेक के लिए क्वांटम-सुरक्षित एन्क्रिप्शन पर RBI विशेषज्ञ समिति (Q-SAFE); रिपोर्ट दिसंबर 2026 में आई, 2029 तक पूरा अपनाने का रोडमैप।"
+       }
+      },
+      {
+       "name": {
+        "en": "Digital Payments Intelligence Platform (DPIP)",
+        "hg": "Digital Payments Intelligence Platform (DPIP)",
+        "hi": "डिजिटल भुगतान खुफ़िया प्लेटफ़ॉर्म (DPIP)"
+       },
+       "value": {
+        "en": "RBI Innovation Hub platform using AI/ML to detect digital payment fraud; its MuleHunter.AI identifies mule accounts.",
+        "hg": "RBI Innovation Hub ka platform jo AI/ML se digital bhugtan dhokhadhadi pakadta hai; iska MuleHunter.AI mule account pehchanta hai.",
+        "hi": "RBI इनोवेशन हब का प्लेटफ़ॉर्म जो AI/ML से डिजिटल भुगतान धोखाधड़ी पकड़ता है; इसका MuleHunter.AI म्यूल खाते पहचानता है।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Company launches (verified)",
+      "hg": "Company launches (verify kiye hue)",
+      "hi": "कंपनी लॉन्च (सत्यापित)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Amazon Pay Smart Wallet",
+        "hg": "Amazon Pay Smart Wallet",
+        "hi": "Amazon Pay स्मार्ट वॉलेट"
+       },
+       "value": {
+        "en": "AI agents make UPI payments on behalf of users, starting with flight ticket booking.",
+        "hg": "AI agent upyogkarta ki taraf se UPI bhugtan karte hain, shuruaat flight ticket booking se.",
+        "hi": "AI एजेंट उपयोगकर्ता की तरफ़ से UPI भुगतान करते हैं, शुरुआत फ़्लाइट टिकट बुकिंग से।"
+       }
+      },
+      {
+       "name": {
+        "en": "Amazon Pay + Kotak Mahindra credit card",
+        "hg": "Amazon Pay + Kotak Mahindra credit card",
+        "hi": "Amazon Pay + कोटक महिंद्रा क्रेडिट कार्ड"
+       },
+       "value": {
+        "en": "Co-branded credit card for Amazon Business merchants/MSMEs.",
+        "hg": "Amazon Business vyapariyon/MSME ke liye saha-brand credit card.",
+        "hi": "Amazon Business व्यापारियों/MSME के लिए सह-ब्रांड क्रेडिट कार्ड।"
+       }
+      },
+      {
+       "name": {
+        "en": "PhonePe + Visa cardless payments",
+        "hg": "PhonePe + Visa cardless payments",
+        "hi": "PhonePe + Visa कार्डरहित भुगतान"
+       },
+       "value": {
+        "en": "Tap to Pay (tokenised Visa card on phone), Cross Border Scan to Pay in 14 markets, Smart Accept (phone as POS for small merchants).",
+        "hg": "Tap to Pay (phone par tokenised Visa card), 14 bazaaron me Cross Border Scan to Pay, Smart Accept (chhote vyapari ke liye phone hi POS).",
+        "hi": "टैप टू पे (फ़ोन पर टोकनाइज़्ड Visa कार्ड), 14 बाज़ारों में क्रॉस बॉर्डर स्कैन टू पे, स्मार्ट एक्सेप्ट (छोटे व्यापारी के लिए फ़ोन ही POS)।"
+       }
+      },
+      {
+       "name": {
+        "en": "BharatPe agentic AI + BharatPeX",
+        "hg": "BharatPe agentic AI + BharatPeX",
+        "hi": "BharatPe एजेंटिक AI + BharatPeX"
+       },
+       "value": {
+        "en": "Agentic AI assistant for merchants; BharatPeX enterprise payment gateway (UPI, cards, net banking, IMPS/RTGS in one integration).",
+        "hg": "Vyapariyon ke liye agentic AI sahayak; BharatPeX enterprise payment gateway (UPI, card, net banking, IMPS/RTGS ek hi integration me).",
+        "hi": "व्यापारियों के लिए एजेंटिक AI सहायक; BharatPeX एंटरप्राइज़ पेमेंट गेटवे (UPI, कार्ड, नेट बैंकिंग, IMPS/RTGS एक ही इंटीग्रेशन में)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Protean KYC Search & Reporting",
+        "hg": "Protean KYC Search & Reporting",
+        "hi": "Protean KYC खोज और रिपोर्टिंग"
+       },
+       "value": {
+        "en": "Digital KYC search and reporting solution for stronger compliance and verification.",
+        "hg": "Majboot anupalan aur satyapan ke liye digital KYC khoj aur reporting samadhan.",
+        "hi": "मज़बूत अनुपालन और सत्यापन के लिए डिजिटल KYC खोज और रिपोर्टिंग समाधान।"
+       }
+      },
+      {
+       "name": {
+        "en": "Razorpay Vulcan",
+        "hg": "Razorpay Vulcan",
+        "hi": "Razorpay Vulcan"
+       },
+       "value": {
+        "en": "AI foundation model for payments, built with Nvidia and AWS.",
+        "hg": "Bhugtan ke liye AI foundation model, Nvidia aur AWS ke saath bana.",
+        "hi": "भुगतान के लिए AI फ़ाउंडेशन मॉडल, Nvidia और AWS के साथ बना।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "GFF 2026: 7th edition, 8–11 Sept 2026, Mumbai, inaugurated by PM Modi; theme Agentic AI | Tokenisation | Quantum.",
+     "Two headline UPI launches by RBI Governor Sanjay Malhotra on 10 Sept: Tap & Pay (PIN-less up to ₹5,000) and MyUPI on FiMI.",
+     "UFF became the second fintech SRO; Bharat Connect forex reached 6 currencies; SEBI started Demat 2.0 bond tokenisation pilot.",
+     "Biometric UPI crossed 6.29 billion transactions by 31 August 2026."
+    ],
+    "hg": [
+     "GFF 2026: 7vaan sanskaran, 8–11 Sept 2026, Mumbai, PM Modi ne udghatan kiya; vishay Agentic AI | Tokenisation | Quantum.",
+     "10 Sept ko RBI Governor Sanjay Malhotra ke do bade UPI launch: Tap & Pay (₹5,000 tak bina PIN) aur FiMI par MyUPI.",
+     "UFF dusra fintech SRO bana; Bharat Connect forex 6 mudraon tak pahuncha; SEBI ne Demat 2.0 bond tokenisation pilot shuru kiya.",
+     "Biometric UPI 31 August 2026 tak 6.29 arab len-den paar kar gaya."
+    ],
+    "hi": [
+     "GFF 2026: 7वाँ संस्करण, 8–11 सितंबर 2026, मुंबई, प्रधानमंत्री मोदी ने उद्घाटन किया; विषय एजेंटिक AI | टोकनाइज़ेशन | क्वांटम।",
+     "10 सितंबर को RBI गवर्नर संजय मल्होत्रा के दो बड़े UPI लॉन्च: टैप एंड पे (₹5,000 तक बिना PIN) और FiMI पर MyUPI।",
+     "UFF दूसरा फिनटेक SRO बना; भारत कनेक्ट विदेशी विनिमय 6 मुद्राओं तक पहुँचा; SEBI ने डीमैट 2.0 बॉन्ड टोकनाइज़ेशन पायलट शुरू किया।",
+     "बायोमेट्रिक UPI 31 अगस्त 2026 तक 6.29 अरब लेन-देन पार कर गया।"
+    ]
+   },
+   "title": {
+    "en": "Global Fintech Fest 2026 — Key Announcements",
+    "hg": "Global Fintech Fest 2026 — Mukhya Ghoshnaayein",
+    "hi": "ग्लोबल फिनटेक फेस्ट 2026 — मुख्य घोषणाएँ"
+   },
+   "trick": {
+    "en": "GFF 2026: Tap & Pay 5,000 bina PIN, MyUPI FiMI par, UFF dusra SRO, forex 6 mudra.",
+    "hg": "GFF 2026: Tap & Pay 5,000 bina PIN, MyUPI FiMI par, UFF dusra SRO, forex 6 mudra.",
+    "hi": "GFF 2026: टैप एंड पे 5,000 बिना PIN, MyUPI FiMI पर, UFF दूसरा SRO, विदेशी विनिमय 6 मुद्रा।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Sports",
+    "hg": "Imp News — Sports",
+    "hi": "ख़ास ख़बर — खेल"
+   },
+   "date": "2026-12-31",
+   "id": "tennis-grand-slam-2026",
+   "intro": {
+    "en": "Four Grand Slams, eight singles titles. Two names repeat — Zverev and Rybakina won two each. Venue and surface are asked as often as the winners.",
+    "hg": "Chaar Grand Slam, aath singles khitaab. Do naam dohraaye gaye — Zverev aur Rybakina ne do-do jeete. Sthan aur surface bhi vijeta jitna hi pucha jata hai.",
+    "hi": "चार ग्रैंड स्लैम, आठ एकल खिताब। दो नाम दोहराए गए — ज़्वेरेव और रिबाकिना ने दो-दो जीते। स्थान और सतह भी विजेता जितना ही पूछा जाता है।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ Jannik Sinner (Italy) won Wimbledon 2026 on grass.",
+      "✗ Carlos Alcaraz won the Australian Open 2026.",
+      "✗ Alexander Zverev won the French Open and US Open 2026.",
+      "✗ Novak Djokovic did not win a Grand Slam in 2026.",
+      "★ Extra: Linda Noskova won the Wimbledon women's title; Wimbledon is the only grass-court Slam."
+     ],
+     "hg": [
+      "✓ Jannik Sinner (Italy) ne Wimbledon 2026 grass par jeeta.",
+      "✗ Carlos Alcaraz ne Australian Open 2026 jeeta.",
+      "✗ Alexander Zverev ne French Open aur US Open 2026 jeete.",
+      "✗ Novak Djokovic ne 2026 me koi Grand Slam nahi jeeta.",
+      "★ Extra: Linda Noskova ne Wimbledon mahila khitaab jeeta; Wimbledon ekmatra grass-court Slam hai."
+     ],
+     "hi": [
+      "✓ यानिक सिनर (इटली) ने विंबलडन 2026 घास पर जीता।",
+      "✗ कार्लोस अल्काराज़ ने ऑस्ट्रेलियन ओपन 2026 जीता।",
+      "✗ अलेक्ज़ेंडर ज़्वेरेव ने फ़्रेंच ओपन और US ओपन 2026 जीते।",
+      "✗ नोवाक जोकोविच ने 2026 में कोई ग्रैंड स्लैम नहीं जीता।",
+      "★ अतिरिक्त: लिंडा नोस्कोवा ने विंबलडन महिला खिताब जीता; विंबलडन एकमात्र घास-कोर्ट स्लैम है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Carlos Alcaraz",
+      "hg": "Carlos Alcaraz",
+      "hi": "Carlos Alcaraz"
+     },
+     {
+      "en": "Alexander Zverev",
+      "hg": "Alexander Zverev",
+      "hi": "Alexander Zverev"
+     },
+     {
+      "en": "Jannik Sinner",
+      "hg": "Jannik Sinner",
+      "hi": "Jannik Sinner"
+     },
+     {
+      "en": "Novak Djokovic",
+      "hg": "Novak Djokovic",
+      "hi": "Novak Djokovic"
+     }
+    ],
+    "question": {
+     "en": "Who won the men's singles title at Wimbledon 2026?",
+     "hg": "Wimbledon 2026 me purush singles khitaab kisne jeeta?",
+     "hi": "विंबलडन 2026 में पुरुष एकल खिताब किसने जीता?"
+    }
+   },
+   "order": 6,
+   "sections": [
+    {
+     "label": {
+      "en": "Australian Open — Melbourne, hard court",
+      "hg": "Australian Open — Melbourne, hard court",
+      "hi": "ऑस्ट्रेलियन ओपन — मेलबर्न, हार्ड कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Carlos Alcaraz (Spain)",
+        "hg": "Carlos Alcaraz (Spain)",
+        "hi": "कार्लोस अल्काराज़ (स्पेन)"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Elena Rybakina (Kazakhstan)",
+        "hg": "Elena Rybakina (Kazakhstan)",
+        "hi": "एलेना रिबाकिना (कज़ाख़स्तान)"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "French Open — Paris, clay court",
+      "hg": "French Open — Paris, clay court",
+      "hi": "फ़्रेंच ओपन — पेरिस, क्ले कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Alexander Zverev (Germany)",
+        "hg": "Alexander Zverev (Germany)",
+        "hi": "अलेक्ज़ेंडर ज़्वेरेव (जर्मनी)"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Mirra Andreeva (Russia)",
+        "hg": "Mirra Andreeva (Russia)",
+        "hi": "मिर्रा आंद्रेयेवा (रूस)"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Wimbledon — London, grass court",
+      "hg": "Wimbledon — London, grass court",
+      "hi": "विंबलडन — लंदन, घास कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Jannik Sinner (Italy)",
+        "hg": "Jannik Sinner (Italy)",
+        "hi": "यानिक सिनर (इटली)"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Linda Noskova (Czech Republic)",
+        "hg": "Linda Noskova (Czech Republic)",
+        "hi": "लिंडा नोस्कोवा (चेक गणराज्य)"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "US Open — New York, hard court",
+      "hg": "US Open — New York, hard court",
+      "hi": "US ओपन — न्यूयॉर्क, हार्ड कोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Men's Singles",
+        "hg": "Men's Singles",
+        "hi": "पुरुष एकल"
+       },
+       "value": {
+        "en": "Alexander Zverev (Germany) — his second Slam of 2026",
+        "hg": "Alexander Zverev (Germany) — 2026 ka unka dusra Slam",
+        "hi": "अलेक्ज़ेंडर ज़्वेरेव (जर्मनी) — 2026 का उनका दूसरा स्लैम"
+       }
+      },
+      {
+       "name": {
+        "en": "Women's Singles",
+        "hg": "Women's Singles",
+        "hi": "महिला एकल"
+       },
+       "value": {
+        "en": "Elena Rybakina (Kazakhstan) — her second Slam of 2026",
+        "hg": "Elena Rybakina (Kazakhstan) — 2026 ka unka dusra Slam",
+        "hi": "एलेना रिबाकिना (कज़ाख़स्तान) — 2026 का उनका दूसरा स्लैम"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Double winners of 2026: Alexander Zverev (French + US) and Elena Rybakina (Australian + US).",
+     "Surfaces: Australian and US Open = hard, French Open = clay, Wimbledon = grass.",
+     "Order through the year: Australian (Jan) → French (May–Jun) → Wimbledon (Jun–Jul) → US Open (Aug–Sep).",
+     "Alcaraz took Melbourne, Sinner took Wimbledon — the two young rivals split the year with Zverev."
+    ],
+    "hg": [
+     "2026 ke dohre vijeta: Alexander Zverev (French + US) aur Elena Rybakina (Australian + US).",
+     "Surface: Australian aur US Open = hard, French Open = clay, Wimbledon = grass.",
+     "Saal ka kram: Australian (Jan) → French (May–Jun) → Wimbledon (Jun–Jul) → US Open (Aug–Sep).",
+     "Alcaraz ne Melbourne liya, Sinner ne Wimbledon — do yuva pratidwandiyon ne Zverev ke saath saal baanta."
+    ],
+    "hi": [
+     "2026 के दोहरे विजेता: अलेक्ज़ेंडर ज़्वेरेव (फ़्रेंच + US) और एलेना रिबाकिना (ऑस्ट्रेलियन + US)।",
+     "सतह: ऑस्ट्रेलियन और US ओपन = हार्ड, फ़्रेंच ओपन = क्ले, विंबलडन = घास।",
+     "साल का क्रम: ऑस्ट्रेलियन (जनवरी) → फ़्रेंच (मई–जून) → विंबलडन (जून–जुलाई) → US ओपन (अगस्त–सितंबर)।",
+     "अल्काराज़ ने मेलबर्न लिया, सिनर ने विंबलडन — दो युवा प्रतिद्वंद्वियों ने ज़्वेरेव के साथ साल बाँटा।"
+    ]
+   },
+   "title": {
+    "en": "Tennis Grand Slam Winners 2026",
+    "hg": "Tennis Grand Slam Vijeta 2026",
+    "hi": "टेनिस ग्रैंड स्लैम विजेता 2026"
+   },
+   "trick": {
+    "en": "Zverev–Rybakina double-double: he took Paris+New York, she took Melbourne+New York.",
+    "hg": "Zverev–Rybakina double-double: unhone Paris+New York liya, inhone Melbourne+New York.",
+    "hi": "ज़्वेरेव–रिबाकिना डबल-डबल: उन्होंने पेरिस+न्यूयॉर्क लिया, इन्होंने मेलबर्न+न्यूयॉर्क।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Banking",
+    "hg": "Imp News — Banking",
+    "hi": "ख़ास ख़बर — बैंकिंग"
+   },
+   "date": "2026-12-31",
+   "id": "upi-mdr-2026",
+   "intro": {
+    "en": "Announced 15 September 2026 (PIB/NPCI), planned from 15 October 2026 — but implementation was deferred, and by December 2026 the government told Parliament no fresh date had been announced. Learn the framework, and remember it had not started.",
+    "hg": "15 September 2026 ko ghoshit (PIB/NPCI), 15 October 2026 se lagu hona tha — lekin lagu karna taal diya gaya, aur December 2026 tak sarkar ne Sansad ko bataya ki nayi tareekh ghoshit nahi hui. Framework yaad rakho, aur ye bhi ki wo shuru nahi hua tha.",
+    "hi": "15 सितंबर 2026 को घोषित (PIB/NPCI), 15 अक्टूबर 2026 से लागू होना था — लेकिन लागू करना टाल दिया गया, और दिसंबर 2026 तक सरकार ने संसद को बताया कि नई तारीख़ घोषित नहीं हुई। ढाँचा याद रखो, और यह भी कि वह शुरू नहीं हुआ था।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ ₹40 — 0.4% of ₹10,000, split ₹16 issuing bank, ₹12 acquiring bank, ₹8 UPI app, ₹4 PSP bank.",
+      "✗ ₹0 applies up to ₹2,000 and to small merchants up to ₹1 lakh/month, not here.",
+      "✗ ₹300 is the cap, reached at ₹75,000 and above.",
+      "✗ ₹400 would be 4%, ten times the proposed rate.",
+      "★ Extra: the framework was deferred and had not started by December 2026."
+     ],
+     "hg": [
+      "✓ ₹40 — ₹10,000 ka 0.4%, bantwara ₹16 jaari-karta bank, ₹12 adhigrahan bank, ₹8 UPI app, ₹4 PSP bank.",
+      "✗ ₹0 ₹2,000 tak aur mahine ₹1 lakh tak ke chhote vyapariyon par hai, yahan nahi.",
+      "✗ ₹300 adhiktam seema hai, ₹75,000 aur usse upar par aati hai.",
+      "✗ ₹400 matlab 4%, prastavit dar ka das guna.",
+      "★ Extra: framework tala gaya tha aur December 2026 tak shuru nahi hua tha."
+     ],
+     "hi": [
+      "✓ ₹40 — ₹10,000 का 0.4%, बँटवारा ₹16 जारीकर्ता बैंक, ₹12 अधिग्रहण बैंक, ₹8 UPI ऐप, ₹4 PSP बैंक।",
+      "✗ ₹0 ₹2,000 तक और महीने ₹1 लाख तक के छोटे व्यापारियों पर है, यहाँ नहीं।",
+      "✗ ₹300 अधिकतम सीमा है, ₹75,000 और उससे ऊपर पर आती है।",
+      "✗ ₹400 मतलब 4%, प्रस्तावित दर का दस गुना।",
+      "★ अतिरिक्त: ढाँचा टाला गया था और दिसंबर 2026 तक शुरू नहीं हुआ था।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹0",
+      "hg": "₹0",
+      "hi": "₹0"
+     },
+     {
+      "en": "₹40",
+      "hg": "₹40",
+      "hi": "₹40"
+     },
+     {
+      "en": "₹300",
+      "hg": "₹300",
+      "hi": "₹300"
+     },
+     {
+      "en": "₹400",
+      "hg": "₹400",
+      "hi": "₹400"
+     }
+    ],
+    "question": {
+     "en": "Under the proposed UPI MDR framework, a merchant payment of ₹10,000 would attract MDR of:",
+     "hg": "Prastavit UPI MDR framework ke tahat ₹10,000 ke vyapari bhugtan par MDR kitna hoga?",
+     "hi": "प्रस्तावित UPI MDR ढाँचे के तहत ₹10,000 के व्यापारी भुगतान पर MDR कितना होगा?"
+    }
+   },
+   "order": 8,
+   "sections": [
+    {
+     "label": {
+      "en": "What remains free",
+      "hg": "Kya muft rehta hai",
+      "hi": "क्या मुफ़्त रहता है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "P2P — person to person",
+        "hg": "P2P — person to person",
+        "hi": "P2P — व्यक्ति से व्यक्ति"
+       },
+       "value": {
+        "en": "Completely free, whatever the amount. No fee, no platform charge.",
+        "hg": "Poori tarah muft, rakam chahe kitni bhi ho. Koi shulk nahi, koi platform charge nahi.",
+        "hi": "पूरी तरह मुफ़्त, रकम चाहे कितनी भी हो। कोई शुल्क नहीं, कोई प्लेटफ़ॉर्म शुल्क नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "P2M up to ₹2,000",
+        "hg": "P2M up to ₹2,000",
+        "hi": "₹2,000 तक P2M"
+       },
+       "value": {
+        "en": "Merchant payments up to ₹2,000 carry zero MDR. Over 95% of merchant UPI volume is at or below ₹2,000.",
+        "hg": "₹2,000 tak ke vyapari bhugtan par zero MDR. Vyapari UPI matra ka 95% se zyada hissa ₹2,000 ya usse kam ka hai.",
+        "hi": "₹2,000 तक के व्यापारी भुगतान पर शून्य MDR। व्यापारी UPI मात्रा का 95% से ज़्यादा हिस्सा ₹2,000 या उससे कम का है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Small merchants (P2PM)",
+        "hg": "Small merchants (P2PM)",
+        "hi": "छोटे व्यापारी (P2PM)"
+       },
+       "value": {
+        "en": "Small merchants receiving up to ₹1 lakh per month through UPI QR stay at zero MDR on all transactions.",
+        "hg": "UPI QR se mahine me ₹1 lakh tak pane wale chhote vyapariyon par sab len-den me zero MDR rehta hai.",
+        "hi": "UPI QR से महीने में ₹1 लाख तक पाने वाले छोटे व्यापारियों पर सब लेन-देन में शून्य MDR रहता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Customers never pay MDR",
+        "hg": "Customers never pay MDR",
+        "hi": "ग्राहक कभी MDR नहीं देता"
+       },
+       "value": {
+        "en": "MDR is borne inside the merchant payment ecosystem; merchants cannot pass it to customers and UPI apps cannot add platform fees.",
+        "hg": "MDR vyapari bhugtan tantra ke andar rehta hai; vyapari use grahak par nahi daal sakta aur UPI app platform shulk nahi jod sakte.",
+        "hi": "MDR व्यापारी भुगतान तंत्र के अंदर रहता है; व्यापारी उसे ग्राहक पर नहीं डाल सकता और UPI ऐप प्लेटफ़ॉर्म शुल्क नहीं जोड़ सकते।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Proposed MDR rates (above ₹2,000)",
+      "hg": "Prastavit MDR darein (₹2,000 se upar)",
+      "hi": "प्रस्तावित MDR दरें (₹2,000 से ऊपर)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Standard merchant transactions",
+        "hg": "Standard merchant transactions",
+        "hi": "सामान्य व्यापारी लेन-देन"
+       },
+       "value": {
+        "en": "0.4% (40 bps), capped at ₹300 per transaction for payments of ₹75,000 and above.",
+        "hg": "0.4% (40 bps), ₹75,000 aur usse upar ke bhugtan par prati len-den ₹300 ki adhiktam seema.",
+        "hi": "0.4% (40 bps), ₹75,000 और उससे ऊपर के भुगतान पर प्रति लेन-देन ₹300 की अधिकतम सीमा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Essential sectors — flat ₹5",
+        "hg": "Essential sectors — flat ₹5",
+        "hi": "आवश्यक क्षेत्र — सपाट ₹5"
+       },
+       "value": {
+        "en": "Railways, telecommunications, insurance, fuel and agricultural inputs: flat ₹5 per transaction above ₹2,000.",
+        "hg": "Railway, door-sanchar, beema, indhan aur krishi input: ₹2,000 se upar prati len-den sapaat ₹5.",
+        "hi": "रेलवे, दूरसंचार, बीमा, ईंधन और कृषि इनपुट: ₹2,000 से ऊपर प्रति लेन-देन सपाट ₹5।"
+       }
+      },
+      {
+       "name": {
+        "en": "Capital market transactions",
+        "hg": "Capital market transactions",
+        "hi": "पूँजी बाज़ार लेन-देन"
+       },
+       "value": {
+        "en": "Mutual funds, securities and stockbrokers: 0.02% MDR, capped at ₹300.",
+        "hg": "Mutual fund, pratibhutiyan aur stockbroker: 0.02% MDR, adhiktam ₹300.",
+        "hi": "म्यूचुअल फ़ंड, प्रतिभूतियाँ और स्टॉकब्रोकर: 0.02% MDR, अधिकतम ₹300।"
+       }
+      },
+      {
+       "name": {
+        "en": "Share of transactions affected",
+        "hg": "Share of transactions affected",
+        "hi": "प्रभावित लेन-देन का हिस्सा"
+       },
+       "value": {
+        "en": "About 96% of merchant transactions remain unaffected; MDR would apply to roughly 4%.",
+        "hg": "Lagbhag 96% vyapari len-den aprabhavit rehte hain; MDR lagbhag 4% par lagta.",
+        "hi": "लगभग 96% व्यापारी लेन-देन अप्रभावित रहते हैं; MDR लगभग 4% पर लगता।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Where the MDR money goes",
+      "hg": "MDR ka paisa kahan jata hai",
+      "hi": "MDR का पैसा कहाँ जाता है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Issuing bank (customer's bank)",
+        "hg": "Issuing bank (customer's bank)",
+        "hi": "जारीकर्ता बैंक (ग्राहक का बैंक)"
+       },
+       "value": {
+        "en": "40% of MDR = 16 bps. On ₹10,000 payment, MDR ₹40, issuing bank gets ₹16.",
+        "hg": "MDR ka 40% = 16 bps. ₹10,000 bhugtan par MDR ₹40, jaari-karta bank ko ₹16.",
+        "hi": "MDR का 40% = 16 bps। ₹10,000 भुगतान पर MDR ₹40, जारीकर्ता बैंक को ₹16।"
+       }
+      },
+      {
+       "name": {
+        "en": "Acquiring bank (merchant's bank)",
+        "hg": "Acquiring bank (merchant's bank)",
+        "hi": "अधिग्रहण बैंक (व्यापारी का बैंक)"
+       },
+       "value": {
+        "en": "30% of MDR = 12 bps (₹12 on ₹10,000).",
+        "hg": "MDR ka 30% = 12 bps (₹10,000 par ₹12).",
+        "hi": "MDR का 30% = 12 bps (₹10,000 पर ₹12)।"
+       }
+      },
+      {
+       "name": {
+        "en": "UPI app provider",
+        "hg": "UPI app provider",
+        "hi": "UPI ऐप प्रदाता"
+       },
+       "value": {
+        "en": "20% of MDR = 8 bps (₹8 on ₹10,000).",
+        "hg": "MDR ka 20% = 8 bps (₹10,000 par ₹8).",
+        "hi": "MDR का 20% = 8 bps (₹10,000 पर ₹8)।"
+       }
+      },
+      {
+       "name": {
+        "en": "PSP / partner bank",
+        "hg": "PSP / partner bank",
+        "hi": "PSP / साझेदार बैंक"
+       },
+       "value": {
+        "en": "10% of MDR = 4 bps (₹4 on ₹10,000).",
+        "hg": "MDR ka 10% = 4 bps (₹10,000 par ₹4).",
+        "hi": "MDR का 10% = 4 bps (₹10,000 पर ₹4)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Small merchant fund",
+        "hg": "Small merchant fund",
+        "hi": "छोटे व्यापारी कोष"
+       },
+       "value": {
+        "en": "5% of total MDR collections to a fund promoting UPI acceptance among small merchants.",
+        "hg": "Kul MDR sangrah ka 5% chhote vyapariyon me UPI apnane ko badhava dene wale kosh me.",
+        "hi": "कुल MDR संग्रह का 5% छोटे व्यापारियों में UPI अपनाने को बढ़ावा देने वाले कोष में।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Status and exam points",
+      "hg": "Sthiti aur exam bindu",
+      "hi": "स्थिति और परीक्षा बिंदु"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Announcement and planned start",
+        "hg": "Announcement and planned start",
+        "hi": "घोषणा और नियोजित शुरुआत"
+       },
+       "value": {
+        "en": "Announced 15 September 2026; planned effective 15 October 2026.",
+        "hg": "15 September 2026 ko ghoshit; 15 October 2026 se lagu hona tha.",
+        "hi": "15 सितंबर 2026 को घोषित; 15 अक्टूबर 2026 से लागू होना था।"
+       }
+      },
+      {
+       "name": {
+        "en": "Deferred — not started",
+        "hg": "Deferred — not started",
+        "hi": "टाला गया — शुरू नहीं हुआ"
+       },
+       "value": {
+        "en": "NPCI deferred rollout (first past Diwali); in December 2026 the Finance Ministry told Rajya Sabha implementation is deferred with no fresh date. Zero-MDR regime since January 2020 continued.",
+        "hg": "NPCI ne lagu karna taala (pehle Diwali ke baad); December 2026 me Vittta Mantralaya ne Rajya Sabha ko bataya ki lagu karna tala hai aur nayi tareekh nahi hai. January 2020 se chala zero-MDR jaari raha.",
+        "hi": "NPCI ने लागू करना टाला (पहले दिवाली के बाद); दिसंबर 2026 में वित्त मंत्रालय ने राज्यसभा को बताया कि लागू करना टला है और नई तारीख़ नहीं है। जनवरी 2020 से चला शून्य-MDR जारी रहा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Daily limits are not charges",
+        "hg": "Daily limits are not charges",
+        "hi": "दैनिक सीमा शुल्क नहीं है"
+       },
+       "value": {
+        "en": "Daily UPI limits (₹1–5 lakh range) are security limits, not charging thresholds. No monthly quota for individuals.",
+        "hg": "Roz ki UPI seema (₹1–5 lakh dayra) suraksha seema hai, shulk ki chaukhat nahi. Vyaktiyon ke liye mahine ka kota nahi.",
+        "hi": "रोज़ की UPI सीमा (₹1–5 लाख दायरा) सुरक्षा सीमा है, शुल्क की चौखट नहीं। व्यक्तियों के लिए महीने का कोटा नहीं।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Free forever in the framework: all P2P, merchant payments up to ₹2,000, small merchants up to ₹1 lakh/month — about 96% of merchant transactions.",
+     "Above ₹2,000: 0.4% capped ₹300; essential sectors flat ₹5; capital markets 0.02% capped ₹300.",
+     "Split 40-30-20-10: issuing bank, acquiring bank, UPI app, PSP bank. Example ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40.",
+     "Status trap: announced Sept 2026, planned 15 Oct 2026, but deferred — not in force in December 2026."
+    ],
+    "hg": [
+     "Framework me hamesha muft: saara P2P, ₹2,000 tak vyapari bhugtan, mahine ₹1 lakh tak chhote vyapari — lagbhag 96% vyapari len-den.",
+     "₹2,000 se upar: 0.4% adhiktam ₹300; aavashyak kshetra sapaat ₹5; poonji bazaar 0.02% adhiktam ₹300.",
+     "Bantwara 40-30-20-10: jaari-karta bank, adhigrahan bank, UPI app, PSP bank. Udaharan ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40.",
+     "Sthiti ka jaal: Sept 2026 ghoshit, 15 Oct 2026 se hona tha, par tala gaya — December 2026 me lagu nahi tha."
+    ],
+    "hi": [
+     "ढाँचे में हमेशा मुफ़्त: सारा P2P, ₹2,000 तक व्यापारी भुगतान, महीने ₹1 लाख तक छोटे व्यापारी — लगभग 96% व्यापारी लेन-देन।",
+     "₹2,000 से ऊपर: 0.4% अधिकतम ₹300; आवश्यक क्षेत्र सपाट ₹5; पूँजी बाज़ार 0.02% अधिकतम ₹300।",
+     "बँटवारा 40-30-20-10: जारीकर्ता बैंक, अधिग्रहण बैंक, UPI ऐप, PSP बैंक। उदाहरण ₹10,000 → ₹16+₹12+₹8+₹4 = ₹40।",
+     "स्थिति का जाल: सितंबर 2026 घोषित, 15 अक्टूबर 2026 से होना था, पर टाला गया — दिसंबर 2026 में लागू नहीं था।"
+    ]
+   },
+   "title": {
+    "en": "UPI MDR Framework 2026 — What Is Free, What Is Charged",
+    "hg": "UPI MDR Framework 2026 — Kya Muft, Kya Charge",
+    "hi": "UPI MDR ढाँचा 2026 — क्या मुफ़्त, क्या शुल्क"
+   },
+   "trick": {
+    "en": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
+    "hg": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
+    "hi": "40 bps = 16+12+8+4। आवश्यक याद: R-T-I-F-A = रेलवे, टेलीकॉम, बीमा, ईंधन, कृषि।"
+   }
   }
  ],
  "updated": "2026-12-31",
