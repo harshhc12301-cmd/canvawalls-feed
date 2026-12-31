@@ -4039,6 +4039,415 @@
     "hg": "22 Adhikar, 23 Vibhag, 24 Mulya, 25 Design (Sarkar anumodan), 26 Legal, 26A Legal khatm.",
     "hi": "22 अधिकार, 23 विभाग, 24 मूल्य, 25 डिज़ाइन (सरकार अनुमोदन), 26 लीगल, 26A लीगल ख़त्म।"
    }
+  },
+  {
+   "category": {
+    "en": "Static GK — Polity",
+    "hg": "Static GK — Polity",
+    "hi": "स्थैतिक GK — राजनीति"
+   },
+   "date": "2026-12-31",
+   "id": "constitution-107th-amendment-2026",
+   "intro": {
+    "en": "One-third seats for women in Lok Sabha and State Assemblies, seat strength up by 50%, and a new delimitation framework — this Act makes the 2023 women reservation law workable without waiting for a fresh Census.",
+    "hg": "Lok Sabha aur Rajya Vidhan Sabhaon me mahilaon ke liye ek-tihaai seatein, seaton me 50% vriddhi aur naya delimitation dhancha — ye Act 2023 ke mahila aarakshan kanoon ko nayi janganana ka intezaar kiye bina lagu karne ka raasta kholta hai.",
+    "hi": "लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई सीटें, सीटों में 50% वृद्धि और नया परिसीमन ढाँचा — यह अधिनियम 2023 के महिला आरक्षण कानून को नई जनगणना का इंतज़ार किए बिना लागू करने का रास्ता खोलता है।"
+   },
+   "mcq": {
+    "answer_index": 3,
+    "explanation": {
+     "en": [
+      "✓ 2011 Census — latest published figures available at commencement; no waiting for a fresh Census.",
+      "✗ 1971 Census decides each State's share of Lok Sabha seats, not constituency boundaries.",
+      "✗ 2001 Census figures are not used in this framework.",
+      "✗ Waiting for the next Census was the 2023 position; the 107th Amendment removed that wait.",
+      "★ Extra: new allocation and boundaries then stay frozen until 2051."
+     ],
+     "hg": [
+      "✓ 2011 janganana — lagu hone ke samay uplabdh sabse naye prakashit aankde; nayi janganana ka intezaar nahi.",
+      "✗ 1971 janganana har rajya ka Lok Sabha hissa tay karti hai, kshetra seemayein nahi.",
+      "✗ 2001 janganana ke aankde is dhanche me istemal nahi hote.",
+      "✗ Agli janganana ka intezaar 2023 wali sthiti thi; 107th Amendment ne wo intezaar hata diya.",
+      "★ Extra: naya bantwara aur seemayein phir 2051 tak freeze rahengi."
+     ],
+     "hi": [
+      "✓ 2011 जनगणना — लागू होने के समय उपलब्ध सबसे नए प्रकाशित आँकड़े; नई जनगणना का इंतज़ार नहीं।",
+      "✗ 1971 जनगणना हर राज्य का लोकसभा हिस्सा तय करती है, क्षेत्र सीमाएँ नहीं।",
+      "✗ 2001 जनगणना के आँकड़े इस ढाँचे में इस्तेमाल नहीं होते।",
+      "✗ अगली जनगणना का इंतज़ार 2023 वाली स्थिति थी; 107वें संशोधन ने वह इंतज़ार हटा दिया।",
+      "★ अतिरिक्त: नया बँटवारा और सीमाएँ फिर 2051 तक फ़्रीज़ रहेंगी।"
+     ]
+    },
+    "options": [
+     {
+      "en": "1971 Census",
+      "hg": "1971 janganana",
+      "hi": "1971 जनगणना"
+     },
+     {
+      "en": "2001 Census",
+      "hg": "2001 janganana",
+      "hi": "2001 जनगणना"
+     },
+     {
+      "en": "Next Census after 2026",
+      "hg": "2026 ke baad wali agli janganana",
+      "hi": "2026 के बाद वाली अगली जनगणना"
+     },
+     {
+      "en": "2011 Census",
+      "hg": "2011 janganana",
+      "hi": "2011 जनगणना"
+     }
+    ],
+    "question": {
+     "en": "Under the 107th Amendment framework, constituency boundaries within a State are redrawn on which Census figures?",
+     "hg": "107th Amendment dhanche me rajya ke andar nirvachan kshetra seemayein kis janganana ke aankdon par dobara khinchi jayengi?",
+     "hi": "107वें संशोधन ढाँचे में राज्य के अंदर निर्वाचन क्षेत्र सीमाएँ किस जनगणना के आँकड़ों पर दोबारा खींची जाएँगी?"
+    }
+   },
+   "order": 6,
+   "sections": [
+    {
+     "label": {
+      "en": "At a glance",
+      "hg": "Ek nazar me",
+      "hi": "एक नज़र में"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Bill and Act number",
+        "hg": "Bill aur Act number",
+        "hi": "विधेयक और अधिनियम संख्या"
+       },
+       "value": {
+        "en": "Introduced as the Constitution (132nd Amendment) Bill, 2026 on 30 November 2026; after assent it became the Constitution (107th Amendment) Act, 2026. Exam trap: Bill number and Act number are different.",
+        "hg": "30 November 2026 ko Constitution (132nd Amendment) Bill, 2026 ke roop me pesh hua; anumodan ke baad ye Constitution (107th Amendment) Act, 2026 bana. Exam trap: Bill number aur Act number alag hain.",
+        "hi": "30 नवंबर 2026 को संविधान (132वाँ संशोधन) विधेयक, 2026 के रूप में पेश हुआ; अनुमोदन के बाद यह संविधान (107वाँ संशोधन) अधिनियम, 2026 बना। परीक्षा-जाल: विधेयक संख्या और अधिनियम संख्या अलग हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Women reservation",
+        "hg": "Mahila aarakshan",
+        "hi": "महिला आरक्षण"
+       },
+       "value": {
+        "en": "As nearly as may be one-third (33%) seats reserved for women in Lok Sabha and State Legislative Assemblies, after the first delimitation under the new framework — not immediately on assent.",
+        "hg": "Lok Sabha aur Rajya Vidhan Sabhaon me lagbhag ek-tihaai (33%) seatein mahilaon ke liye aarakshit, naye dhanche ke tahat pehle delimitation ke baad — anumodan milte hi turant nahi.",
+        "hi": "लोकसभा और राज्य विधानसभाओं में लगभग एक-तिहाई (33%) सीटें महिलाओं के लिए आरक्षित, नए ढाँचे के तहत पहले परिसीमन के बाद — अनुमोदन मिलते ही तुरंत नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Lok Sabha ceiling 850",
+        "hg": "Lok Sabha adhiktam 850",
+        "hi": "लोकसभा अधिकतम 850"
+       },
+       "value": {
+        "en": "Maximum strength raised to 850: up to 815 from States and up to 35 from Union Territories. This is a ceiling, not today's strength — the present House has 543 elected seats.",
+        "hg": "Adhiktam sankhya 850 kar di gayi: rajyon se adhiktam 815 aur kendra shasit pradeshon se adhiktam 35. Ye adhiktam seema hai, aaj ki sankhya nahi — vartaman Sadan me 543 nirvachit seatein hain.",
+        "hi": "अधिकतम संख्या 850 कर दी गई: राज्यों से अधिकतम 815 और केंद्र शासित प्रदेशों से अधिकतम 35। यह अधिकतम सीमा है, आज की संख्या नहीं — वर्तमान सदन में 543 निर्वाचित सीटें हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "State Assembly ceiling 650",
+        "hg": "Rajya Vidhan Sabha adhiktam 650",
+        "hi": "राज्य विधानसभा अधिकतम 650"
+       },
+       "value": {
+        "en": "Upper limit of a State Legislative Assembly raised from 500 to 650 members.",
+        "hg": "Rajya Vidhan Sabha ki adhiktam sankhya 500 se badhakar 650 kar di gayi.",
+        "hi": "राज्य विधानसभा की अधिकतम संख्या 500 से बढ़ाकर 650 कर दी गई।"
+       }
+      },
+      {
+       "name": {
+        "en": "Seat increase 50%",
+        "hg": "Seaton me 50% vriddhi",
+        "hi": "सीटों में 50% वृद्धि"
+       },
+       "value": {
+        "en": "At the first delimitation, seats of every State and UT in Lok Sabha, and seats in each Assembly, rise by 50% over the existing number — so women reservation comes without cutting anyone's existing seats.",
+        "hg": "Pehle delimitation par har rajya aur UT ki Lok Sabha seatein aur har Vidhan Sabha ki seatein vartaman sankhya se 50% badhengi — taaki mahila aarakshan kisi ki maujooda seatein kaate bina aaye.",
+        "hi": "पहले परिसीमन पर हर राज्य और केंद्र शासित प्रदेश की लोकसभा सीटें और हर विधानसभा की सीटें वर्तमान संख्या से 50% बढ़ेंगी — ताकि महिला आरक्षण किसी की मौजूदा सीटें काटे बिना आए।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Timeline and voting",
+      "hg": "Ghatnaakram aur matdaan",
+      "hi": "घटनाक्रम और मतदान"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Lok Sabha vote — 1 Dec 2026",
+        "hg": "Lok Sabha matdaan — 1 Dec 2026",
+        "hi": "लोकसभा मतदान — 1 दिसंबर 2026"
+       },
+       "value": {
+        "en": "Passed 363 in favour, 166 against (special majority for a Constitution amendment).",
+        "hg": "363 paksh me, 166 vipaksh me paarit (samvidhan sanshodhan ke liye vishesh bahumat).",
+        "hi": "363 पक्ष में, 166 विपक्ष में पारित (संविधान संशोधन के लिए विशेष बहुमत)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rajya Sabha vote — 3 Dec 2026",
+        "hg": "Rajya Sabha matdaan — 3 Dec 2026",
+        "hi": "राज्यसभा मतदान — 3 दिसंबर 2026"
+       },
+       "value": {
+        "en": "Passed 177 in favour, 65 against.",
+        "hg": "177 paksh me, 65 vipaksh me paarit.",
+        "hi": "177 पक्ष में, 65 विपक्ष में पारित।"
+       }
+      },
+      {
+       "name": {
+        "en": "State ratification — Article 368(2)",
+        "hg": "Rajyon ka anumodan — Anuchhed 368(2)",
+        "hi": "राज्यों का अनुमोदन — अनुच्छेद 368(2)"
+       },
+       "value": {
+        "en": "At least half of 28 States (14) had to ratify. Bihar was among the first States to ratify on 7 December 2026 (with Assam, Andhra Pradesh, Madhya Pradesh and Manipur); the required 14 was reached on 10 December 2026.",
+        "hg": "28 rajyon ke kam se kam aadhe (14) ka anumodan zaroori tha. Bihar 7 December 2026 ko anumodan karne wale pehle rajyon me tha (Assam, Andhra Pradesh, Madhya Pradesh aur Manipur ke saath); zaroori 14 ki sankhya 10 December 2026 ko poori hui.",
+        "hi": "28 राज्यों के कम से कम आधे (14) का अनुमोदन ज़रूरी था। बिहार 7 दिसंबर 2026 को अनुमोदन करने वाले पहले राज्यों में था (असम, आंध्र प्रदेश, मध्य प्रदेश और मणिपुर के साथ); ज़रूरी 14 की संख्या 10 दिसंबर 2026 को पूरी हुई।"
+       }
+      },
+      {
+       "name": {
+        "en": "Presidential assent — 12 Dec 2026",
+        "hg": "Rashtrapati anumodan — 12 Dec 2026",
+        "hi": "राष्ट्रपति अनुमोदन — 12 दिसंबर 2026"
+       },
+       "value": {
+        "en": "President Droupadi Murmu gave assent on 12 December 2026 and the Act came into force the same day, along with the Delimitation Act, 2026 and the Union Territories Laws (Amendment) Act, 2026.",
+        "hg": "Rashtrapati Droupadi Murmu ne 12 December 2026 ko anumodan diya aur Act usi din lagu ho gaya, Delimitation Act, 2026 aur Union Territories Laws (Amendment) Act, 2026 ke saath.",
+        "hi": "राष्ट्रपति द्रौपदी मुर्मू ने 12 दिसंबर 2026 को अनुमोदन दिया और अधिनियम उसी दिन लागू हो गया, परिसीमन अधिनियम, 2026 और केंद्र शासित प्रदेश विधि (संशोधन) अधिनियम, 2026 के साथ।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Census and freeze — exam favourite",
+      "hg": "Janganana aur freeze — exam pasandeeda",
+      "hi": "जनगणना और फ़्रीज़ — परीक्षा-पसंदीदा"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "State share — 1971 Census",
+        "hg": "Rajyon ka hissa — 1971 janganana",
+        "hi": "राज्यों का हिस्सा — 1971 जनगणना"
+       },
+       "value": {
+        "en": "Each State's share of Lok Sabha seats stays tied to the 1971 Census, so every State grows in the same proportion and relative strength stays broadly the same.",
+        "hg": "Har rajya ka Lok Sabha seaton me hissa 1971 ki janganana se juda rahega, isliye har rajya ek hi anupaat me badhega aur aapas ki taakat lagbhag waisi hi rahegi.",
+        "hi": "हर राज्य का लोकसभा सीटों में हिस्सा 1971 की जनगणना से जुड़ा रहेगा, इसलिए हर राज्य एक ही अनुपात में बढ़ेगा और आपस की ताक़त लगभग वैसी ही रहेगी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Constituency delimitation — 2011 Census",
+        "hg": "Nirvachan kshetra delimitation — 2011 janganana",
+        "hi": "निर्वाचन क्षेत्र परिसीमन — 2011 जनगणना"
+       },
+       "value": {
+        "en": "Boundaries of constituencies within States and UTs are redrawn on the latest published Census figures available at commencement — the 2011 Census. No waiting for a fresh Census.",
+        "hg": "Rajyon aur UT ke andar nirvachan kshetron ki seemayein lagu hone ke samay uplabdh sabse nayi prakashit janganana — 2011 ki janganana — par dobara khinchi jayengi. Nayi janganana ka intezaar nahi.",
+        "hi": "राज्यों और केंद्र शासित प्रदेशों के अंदर निर्वाचन क्षेत्रों की सीमाएँ लागू होने के समय उपलब्ध सबसे नई प्रकाशित जनगणना — 2011 की जनगणना — पर दोबारा खींची जाएँगी। नई जनगणना का इंतज़ार नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Freeze until 2051",
+        "hg": "2051 tak freeze",
+        "hi": "2051 तक फ़्रीज़"
+       },
+       "value": {
+        "en": "The new seat allocation and constituency boundaries then remain unchanged until 2051.",
+        "hg": "Naya seat bantwara aur nirvachan kshetra seemayein phir 2051 tak nahi badlengi.",
+        "hi": "नया सीट बँटवारा और निर्वाचन क्षेत्र सीमाएँ फिर 2051 तक नहीं बदलेंगी।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Key provisions",
+      "hg": "Mukhya pravdhan",
+      "hi": "मुख्य प्रावधान"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Delimitation Commission",
+        "hg": "Delimitation Commission",
+        "hi": "परिसीमन आयोग"
+       },
+       "value": {
+        "en": "Headed by a serving or retired Supreme Court judge appointed by the Central Government, with the Chief Election Commissioner (or a nominated Election Commissioner) and the State Election Commissioner concerned as members. Constituted on 30 December 2026 under retired Justice Satish Chandra Sharma for two years.",
+        "hg": "Kendra Sarkar dwara niyukt vartaman ya seva-nivritt Supreme Court nyayadhish iske pramukh honge, Mukhya Chunav Aayukt (ya namit Chunav Aayukt) aur sambandhit Rajya Chunav Aayukt sadasya honge. 30 December 2026 ko seva-nivritt Nyaymurti Satish Chandra Sharma ke netritva me do saal ke liye gathit hua.",
+        "hi": "केंद्र सरकार द्वारा नियुक्त वर्तमान या सेवा-निवृत्त सर्वोच्च न्यायालय न्यायाधीश इसके प्रमुख होंगे, मुख्य चुनाव आयुक्त (या नामित चुनाव आयुक्त) और संबंधित राज्य चुनाव आयुक्त सदस्य होंगे। 30 दिसंबर 2026 को सेवा-निवृत्त न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में दो साल के लिए गठित हुआ।"
+       }
+      },
+      {
+       "name": {
+        "en": "SC/ST women",
+        "hg": "SC/ST mahilayein",
+        "hi": "SC/ST महिलाएँ"
+       },
+       "value": {
+        "en": "Within seats reserved for Scheduled Castes and Scheduled Tribes, as nearly as may be one-third are reserved for SC/ST women.",
+        "hg": "Anusuchit Jati aur Anusuchit Janjati ke liye aarakshit seaton ke andar lagbhag ek-tihaai seatein SC/ST mahilaon ke liye aarakshit hongi.",
+        "hi": "अनुसूचित जाति और अनुसूचित जनजाति के लिए आरक्षित सीटों के अंदर लगभग एक-तिहाई सीटें SC/ST महिलाओं के लिए आरक्षित होंगी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rotation",
+        "hg": "Rotation (baari-baari)",
+        "hi": "रोटेशन (बारी-बारी)"
+       },
+       "value": {
+        "en": "Seats reserved for women are allotted by rotation among constituencies in the State or UT.",
+        "hg": "Mahilaon ke liye aarakshit seatein rajya ya UT ke nirvachan kshetron me baari-baari (rotation) se di jayengi.",
+        "hi": "महिलाओं के लिए आरक्षित सीटें राज्य या केंद्र शासित प्रदेश के निर्वाचन क्षेत्रों में बारी-बारी (रोटेशन) से दी जाएँगी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Duration 15 years",
+        "hg": "Avadhi 15 saal",
+        "hi": "अवधि 15 साल"
+       },
+       "value": {
+        "en": "Reservation stays for 15 years counted from the commencement of the 106th Amendment Act, 2023; Parliament may extend it by law.",
+        "hg": "Aarakshan 106th Amendment Act, 2023 ke lagu hone se gin kar 15 saal tak rahega; Sansad kanoon banakar ise badha sakti hai.",
+        "hi": "आरक्षण 106वें संशोधन अधिनियम, 2023 के लागू होने से गिनकर 15 साल तक रहेगा; संसद कानून बनाकर इसे बढ़ा सकती है।"
+       }
+      },
+      {
+       "name": {
+        "en": "UT coverage",
+        "hg": "UT me lagu",
+        "hi": "केंद्र शासित प्रदेशों में लागू"
+       },
+       "value": {
+        "en": "Covers Legislative Assemblies of Delhi, Puducherry and Jammu & Kashmir too.",
+        "hg": "Delhi, Puducherry aur Jammu-Kashmir ki Vidhan Sabhaon par bhi lagu hota hai.",
+        "hi": "दिल्ली, पुदुचेरी और जम्मू-कश्मीर की विधानसभाओं पर भी लागू होता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "J&K in Presidential electoral college",
+        "hg": "J&K Rashtrapati nirvachak mandal me",
+        "hi": "जम्मू-कश्मीर राष्ट्रपति निर्वाचक मंडल में"
+       },
+       "value": {
+        "en": "Jammu & Kashmir joins Delhi and Puducherry in the electoral college for the President's election (Articles 54–55).",
+        "hg": "Jammu-Kashmir Rashtrapati chunav ke nirvachak mandal me Delhi aur Puducherry ke saath shamil ho gaya (Anuchhed 54–55).",
+        "hi": "जम्मू-कश्मीर राष्ट्रपति चुनाव के निर्वाचक मंडल में दिल्ली और पुदुचेरी के साथ शामिल हो गया (अनुच्छेद 54–55)।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Related amendments",
+      "hg": "Sambandhit sanshodhan",
+      "hi": "संबंधित संशोधन"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "42nd Amendment, 1976",
+        "hg": "42nd Sanshodhan, 1976",
+        "hi": "42वाँ संशोधन, 1976"
+       },
+       "value": {
+        "en": "Froze inter-State seat allocation on the 1971 Census.",
+        "hg": "Rajyon ke beech seat bantwara 1971 ki janganana par freeze kar diya.",
+        "hi": "राज्यों के बीच सीट बँटवारा 1971 की जनगणना पर फ़्रीज़ कर दिया।"
+       }
+      },
+      {
+       "name": {
+        "en": "84th Amendment, 2001",
+        "hg": "84th Sanshodhan, 2001",
+        "hi": "84वाँ संशोधन, 2001"
+       },
+       "value": {
+        "en": "Extended that freeze on seat allocation.",
+        "hg": "Seat bantware par lage freeze ko aage badhaya.",
+        "hi": "सीट बँटवारे पर लगे फ़्रीज़ को आगे बढ़ाया।"
+       }
+      },
+      {
+       "name": {
+        "en": "106th Amendment, 2023",
+        "hg": "106th Sanshodhan, 2023",
+        "hi": "106वाँ संशोधन, 2023"
+       },
+       "value": {
+        "en": "Nari Shakti Vandan Adhiniyam — one-third women reservation, but linked to a fresh Census followed by delimitation.",
+        "hg": "Nari Shakti Vandan Adhiniyam — ek-tihaai mahila aarakshan, lekin nayi janganana ke baad delimitation se juda tha.",
+        "hi": "नारी शक्ति वंदन अधिनियम — एक-तिहाई महिला आरक्षण, लेकिन नई जनगणना के बाद परिसीमन से जुड़ा था।"
+       }
+      },
+      {
+       "name": {
+        "en": "107th Amendment, 2026",
+        "hg": "107th Sanshodhan, 2026",
+        "hi": "107वाँ संशोधन, 2026"
+       },
+       "value": {
+        "en": "New delimitation framework: 50% more seats, reservation after first delimitation on 2011 Census figures, freeze until 2051.",
+        "hg": "Naya delimitation dhancha: 50% zyada seatein, 2011 janganana par pehle delimitation ke baad aarakshan, 2051 tak freeze.",
+        "hi": "नया परिसीमन ढाँचा: 50% ज़्यादा सीटें, 2011 जनगणना पर पहले परिसीमन के बाद आरक्षण, 2051 तक फ़्रीज़।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Bill 132nd, Act 107th — numbers differ, exam trap.",
+     "850 is the Lok Sabha ceiling (815 States + 35 UTs); today's House is still 543.",
+     "Two Census years: State share 1971, constituency boundaries 2011; freeze until 2051.",
+     "Reservation starts after the first delimitation, for 15 years from the 2023 Act, extendable by Parliament."
+    ],
+    "hg": [
+     "Bill 132nd, Act 107th — number alag hain, exam trap.",
+     "850 Lok Sabha ki adhiktam seema hai (815 rajya + 35 UT); aaj ka Sadan abhi 543 ka hai.",
+     "Do janganana saal: rajyon ka hissa 1971, kshetra seemayein 2011; 2051 tak freeze.",
+     "Aarakshan pehle delimitation ke baad shuru hoga, 2023 Act se 15 saal, Sansad badha sakti hai."
+    ],
+    "hi": [
+     "विधेयक 132वाँ, अधिनियम 107वाँ — संख्या अलग हैं, परीक्षा-जाल।",
+     "850 लोकसभा की अधिकतम सीमा है (815 राज्य + 35 केंद्र शासित प्रदेश); आज का सदन अभी 543 का है।",
+     "दो जनगणना साल: राज्यों का हिस्सा 1971, क्षेत्र सीमाएँ 2011; 2051 तक फ़्रीज़।",
+     "आरक्षण पहले परिसीमन के बाद शुरू होगा, 2023 अधिनियम से 15 साल, संसद बढ़ा सकती है।"
+    ]
+   },
+   "title": {
+    "en": "Constitution (107th Amendment) Act, 2026 — Women Reservation & Delimitation",
+    "hg": "Constitution (107th Amendment) Act, 2026 — Mahila Aarakshan aur Delimitation",
+    "hi": "संविधान (107वाँ संशोधन) अधिनियम, 2026 — महिला आरक्षण और परिसीमन"
+   },
+   "trick": {
+    "en": "132 Bill → 107 Act; 850 ceiling, 50% seats badhe, 33% mahila; hissa 1971, seema 2011, freeze 2051.",
+    "hg": "132 Bill → 107 Act; 850 adhiktam, 50% seatein badhe, 33% mahila; hissa 1971, seema 2011, freeze 2051.",
+    "hi": "132 विधेयक → 107 अधिनियम; 850 अधिकतम, 50% सीटें बढ़े, 33% महिला; हिस्सा 1971, सीमा 2011, फ़्रीज़ 2051।"
+   }
   }
  ],
  "topics": [
