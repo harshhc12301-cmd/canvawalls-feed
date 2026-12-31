@@ -3,432 +3,869 @@
  "items": [
   {
    "id": "2026-12-31-01",
-   "category": "rbi-economy",
+   "category": "reports-index",
    "headline": {
-    "hinglish": "November GST collection ₹2.16 lakh crore",
-    "hindi": "नवंबर GST संग्रह ₹2.16 लाख करोड़",
-    "english": "November GST collection ₹2.16 lakh crore"
+    "hinglish": "RBI Financial Stability Report December 2026 jaari",
+    "hindi": "RBI वित्तीय स्थिरता रिपोर्ट दिसंबर 2026 जारी",
+    "english": "RBI releases Financial Stability Report, December 2026"
    },
    "points": {
     "hinglish": [
-     "November ka gross GST collection ₹2.16 lakh crore raha, 1 December 2026 ko jaari hua.",
-     "Ye pichle saal se 27.2% zyada tha."
+     "30 December 2026 ko RBI ne December 2026 Financial Stability Report (FSR) jaari ki.",
+     "Report kehti hai bank aur non-bank balance sheet mazboot hain — poonji, liquidity, asset quality aur munafa sab theek."
     ],
     "hindi": [
-     "नवंबर का सकल GST संग्रह ₹2.16 लाख करोड़ रहा, 1 दिसंबर 2026 को जारी हुआ।",
-     "यह पिछले साल से 27.2% ज़्यादा था।"
+     "30 दिसंबर 2026 को RBI ने दिसंबर 2026 वित्तीय स्थिरता रिपोर्ट (FSR) जारी की।",
+     "रिपोर्ट कहती है बैंक और गैर-बैंक बैलेंस शीट मज़बूत हैं — पूँजी, तरलता, परिसंपत्ति गुणवत्ता और लाभ सब ठीक।"
     ],
     "english": [
-     "November gross GST collection was ₹2.16 lakh crore, reported on 1 December 2026.",
-     "It was 27.2% higher than a year earlier."
+     "On 30 December 2026, RBI released the December 2026 Financial Stability Report (FSR).",
+     "It says bank and non-bank balance sheets are strong — capital, liquidity, asset quality and profitability all sound."
     ]
    },
    "detail": {
     "hinglish": [
-     "GST gantavya-aadharit kar hai: rajasv us rajya ko jata hai jahan vastu ya seva ka upbhog hota hai, jahan banti hai wahan nahi.",
-     "October se twist: November sangrah ₹2.16 lakh crore October ke ₹2.31 lakh crore se kam tha, par uski saalana vriddhi 27.2% October ki 22.9% se zyada thi.",
-     "Sanrachna yaad: rajya ke andar supply = CGST + SGST, rajyon ke beech supply aur import = IGST."
+     "FSR saal me do baar (half-yearly) aati hai aur ye FSDC ki Sub-Committee ka saajha mulyankan hai, sirf RBI ki raay nahi.",
+     "Macro stress test twist: kharab hypothetical haalaat me bhi bankon ka kul capital ratio niyamak nyuntam se kaafi upar raha.",
+     "Risk side bhi yaad rakho: geopolitical jhatke, cyber aur AI se jude risk par satarkta ki chetaavni di gayi."
     ],
     "hindi": [
-     "GST गंतव्य-आधारित कर है: राजस्व उस राज्य को जाता है जहाँ वस्तु या सेवा का उपभोग होता है, जहाँ बनती है वहाँ नहीं।",
-     "अक्टूबर से ट्विस्ट: नवंबर संग्रह ₹2.16 लाख करोड़ अक्टूबर के ₹2.31 लाख करोड़ से कम था, पर उसकी सालाना वृद्धि 27.2% अक्टूबर की 22.9% से ज़्यादा थी।",
-     "संरचना याद: राज्य के अंदर आपूर्ति = CGST + SGST, राज्यों के बीच आपूर्ति और आयात = IGST।"
+     "FSR साल में दो बार (अर्धवार्षिक) आती है और यह FSDC की उप-समिति का साझा मूल्यांकन है, सिर्फ़ RBI की राय नहीं।",
+     "मैक्रो स्ट्रेस टेस्ट ट्विस्ट: ख़राब काल्पनिक हालात में भी बैंकों का कुल पूँजी अनुपात नियामक न्यूनतम से काफ़ी ऊपर रहा।",
+     "जोखिम पक्ष भी याद रखो: भू-राजनीतिक झटके, साइबर और AI से जुड़े जोखिम पर सतर्कता की चेतावनी दी गई।"
     ],
     "english": [
-     "GST is a destination-based tax: revenue goes to the state where goods or services are consumed, not where they are produced.",
-     "Twist with October: November collection ₹2.16 lakh crore was lower than October's ₹2.31 lakh crore, but its yearly growth 27.2% was higher than October's 22.9%.",
-     "Structure recall: intra-state supply = CGST + SGST, inter-state supply and imports = IGST."
+     "The FSR comes twice a year (half-yearly) and is the collective assessment of the FSDC Sub-Committee, not RBI's view alone.",
+     "Macro stress-test twist: even under adverse hypothetical scenarios, banks' aggregate capital ratios stayed well above regulatory minima.",
+     "Remember the risk side too: vigilance was urged on geopolitical shocks and cyber and AI-related risks."
     ]
    },
    "static_link": {
-    "hinglish": "Static link: GST destination-based apratyaksh kar hai — kar usi rajya ko jata hai jahan upbhog hota hai.",
-    "hindi": "स्थैतिक लिंक: GST गंतव्य-आधारित अप्रत्यक्ष कर है — कर उसी राज्य को जाता है जहाँ उपभोग होता है।",
-    "english": "Static link: GST is a destination-based indirect tax — tax goes to the state where goods are consumed."
+    "hinglish": "Static link: FSDC ke adhyaksh Kendriya Vitt Mantri hote hain; FSR usi ki Sub-Committee ka mulyankan hai.",
+    "hindi": "स्थैतिक लिंक: FSDC के अध्यक्ष केंद्रीय वित्त मंत्री होते हैं; FSR उसी की उप-समिति का मूल्यांकन है।",
+    "english": "Static link: FSDC is chaired by the Union Finance Minister; the FSR is its Sub-Committee's assessment."
    },
    "trick": {
-    "hinglish": "November GST 2.16 October ke 2.31 ke baad 'sweet sixteen' — rakam chhoti, vriddhi tez.",
-    "hindi": "नवंबर GST 2.16 अक्टूबर के 2.31 के बाद 'स्वीट सिक्सटीन' — रकम छोटी, वृद्धि तेज़।",
-    "english": "November GST 2.16 is 'sweet sixteen' after October's 2.31 — smaller amount, faster growth."
+    "hinglish": "FSR = Financial System ka Report-card, saal me do baar — June aur December.",
+    "hindi": "FSR = वित्तीय प्रणाली का रिपोर्ट-कार्ड, साल में दो बार — जून और दिसंबर।",
+    "english": "FSR is the financial system's report card, twice a year — June and December."
    },
    "mcq": {
     "question": {
-     "hinglish": "November 2026 gross GST collection was:",
-     "hindi": "नवंबर 2026 में सकल GST संग्रह था:",
-     "english": "November 2026 gross GST collection was:"
+     "hinglish": "Financial Stability Report kitni baar jaari hoti hai?",
+     "hindi": "वित्तीय स्थिरता रिपोर्ट कितनी बार जारी होती है?",
+     "english": "How often is the Financial Stability Report released?"
     },
     "options": [
      {
-      "hinglish": "₹2.06 lakh crore",
-      "hindi": "₹2.06 lakh crore",
-      "english": "₹2.06 lakh crore"
+      "hinglish": "Saal me do baar",
+      "hindi": "साल में दो बार",
+      "english": "Twice a year"
      },
      {
-      "hinglish": "₹2.31 lakh crore",
-      "hindi": "₹2.31 lakh crore",
-      "english": "₹2.31 lakh crore"
+      "hinglish": "Har teen saal",
+      "hindi": "हर तीन साल",
+      "english": "Every three years"
      },
      {
-      "hinglish": "₹2.26 lakh crore",
-      "hindi": "₹2.26 lakh crore",
-      "english": "₹2.26 lakh crore"
+      "hinglish": "Har mahine",
+      "hindi": "हर महीने",
+      "english": "Monthly"
      },
      {
-      "hinglish": "₹2.16 lakh crore",
-      "hindi": "₹2.16 lakh crore",
-      "english": "₹2.16 lakh crore"
+      "hinglish": "Saal me ek baar",
+      "hindi": "साल में एक बार",
+      "english": "Once a year"
      }
     ],
-    "answer_index": 3,
+    "answer_index": 0,
     "explanation": {
-     "hinglish": "✓ November gross GST ₹2.16 lakh crore tha, 27.2% zyada.\n✗ ₹2.06 lakh crore: yahan sahi nahi — November gross GST ₹2.16 lakh crore tha, 27.2% zyada.\n✗ ₹2.31 lakh crore: yahan sahi nahi — November gross GST ₹2.16 lakh crore tha, 27.2% zyada.\n✗ ₹2.26 lakh crore: yahan sahi nahi — November gross GST ₹2.16 lakh crore tha, 27.2% zyada.",
-     "hindi": "✓ नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।\n✗ ₹2.06 lakh crore: यहाँ सही नहीं — नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।\n✗ ₹2.31 lakh crore: यहाँ सही नहीं — नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।\n✗ ₹2.26 lakh crore: यहाँ सही नहीं — नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।",
-     "english": "✓ November gross GST was ₹2.16 lakh crore, up 27.2%.\n✗ ₹2.06 lakh crore: not correct here — November gross GST was ₹2.16 lakh crore, up 27.2%.\n✗ ₹2.31 lakh crore: not correct here — November gross GST was ₹2.16 lakh crore, up 27.2%.\n✗ ₹2.26 lakh crore: not correct here — November gross GST was ₹2.16 lakh crore, up 27.2%."
+     "hinglish": "✓ FSR half-yearly hai — saal me do baar, June aur December ke aas-paas.\n✗ Har teen saal: teen saal ka cycle FSR ka nahi hai.\n✗ Har mahine: monthly report RBI Bulletin jaisi hoti hai, FSR nahi.\n✗ Saal me ek baar: ye Trend & Progress wali annual report se confuse karne wala option hai.\n★ December 2026 FSR 30 December ko aayi; stress test me bhi bank capital nyuntam se kaafi upar raha.",
+     "hindi": "✓ FSR अर्धवार्षिक है — साल में दो बार, जून और दिसंबर के आस-पास।\n✗ हर तीन साल: तीन साल का चक्र FSR का नहीं है।\n✗ हर महीने: मासिक रिपोर्ट RBI बुलेटिन जैसी होती है, FSR नहीं।\n✗ साल में एक बार: यह ट्रेंड एंड प्रोग्रेस वाली वार्षिक रिपोर्ट से भ्रमित करने वाला विकल्प है।\n★ दिसंबर 2026 FSR 30 दिसंबर को आई; स्ट्रेस टेस्ट में भी बैंक पूँजी न्यूनतम से काफ़ी ऊपर रही।",
+     "english": "✓ The FSR is half-yearly — twice a year, around June and December.\n✗ Every three years: a three-year cycle is not the FSR's.\n✗ Monthly: monthly is like the RBI Bulletin, not the FSR.\n✗ Once a year: this confuses it with the annual Trend & Progress report.\n★ The December 2026 FSR came on 30 December; even in stress tests bank capital stayed well above minima."
     }
    }
   },
   {
    "id": "2026-12-31-02",
-   "category": "banking-finance",
+   "category": "appointments",
    "headline": {
-    "hinglish": "November me UPI: 24.7 billion transaction",
-    "hindi": "नवंबर में UPI: 24.7 अरब लेन-देन",
-    "english": "UPI in November: 24.7 billion transactions"
+    "hinglish": "Sunil Kumar Singh CBDT ke naye Chairman",
+    "hindi": "सुनील कुमार सिंह CBDT के नए अध्यक्ष",
+    "english": "Sunil Kumar Singh appointed CBDT Chairman"
    },
    "points": {
     "hinglish": [
-     "November 2026 me UPI par 24.7 billion transaction hue.",
-     "Inki keemat ₹31.12 lakh crore thi."
+     "Sunil Kumar Singh ko Central Board of Direct Taxes (CBDT) ka Chairman niyukt kiya gaya hai.",
+     "Wo 1 January 2027 ko ya uske baad pad sambhalenge, Ravi Agrawal ki jagah."
     ],
     "hindi": [
-     "नवंबर 2026 में UPI पर 24.7 अरब लेन-देन हुए।",
-     "इनका मूल्य ₹31.12 लाख करोड़ था।"
+     "सुनील कुमार सिंह को केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) का अध्यक्ष नियुक्त किया गया है।",
+     "वह 1 जनवरी 2027 को या उसके बाद पद संभालेंगे, रवि अग्रवाल की जगह।"
     ],
     "english": [
-     "UPI did 24.7 billion transactions in November 2026.",
-     "Their value was ₹31.12 lakh crore."
+     "Sunil Kumar Singh has been appointed Chairman of the Central Board of Direct Taxes (CBDT).",
+     "He will take charge on or after 1 January 2027, succeeding Ravi Agrawal."
     ]
    },
    "detail": {
     "hinglish": [
-     "November UPI October ke record se gira: transaction 25.47 billion se 24.7 billion aur keemat ₹31.53 lakh crore se ₹31.12 lakh crore ho gayi.",
-     "UPI chalane wali NPCI ka HQ Mumbai hai aur ye 2008 me RBI aur Indian Banks' Association ne banayi thi.",
-     "Twist: 24.7 billion me ginti hai, ₹31.12 lakh crore keemat hai — inhe ulta karna jaal hai."
+     "Sunil Kumar Singh 1991-batch IRS (Income Tax) adhikari hain aur abhi CBDT ke Member hain; Ravi Agrawal ka karyakaal 31 December 2026 ko khatm hota hai.",
+     "Niyukti Appointments Committee of the Cabinet ne manzoor ki, order 29 December 2026 ko jaari hua.",
+     "Twist: CBDT pratyaksh kar (income tax) dekhta hai, CBIC apratyaksh kar (GST/customs) — dono board alag hain."
     ],
     "hindi": [
-     "नवंबर UPI अक्टूबर के रिकॉर्ड से गिरा: लेन-देन 25.47 अरब से 24.7 अरब और मूल्य ₹31.53 लाख करोड़ से ₹31.12 लाख करोड़ हो गया।",
-     "UPI चलाने वाली NPCI का मुख्यालय मुंबई है और यह 2008 में RBI और Indian Banks' Association ने बनाई थी।",
-     "ट्विस्ट: 24.7 अरब में गिनती है, ₹31.12 लाख करोड़ मूल्य है — इन्हें उल्टा करना जाल है।"
+     "सुनील कुमार सिंह 1991-बैच IRS (आयकर) अधिकारी हैं और अभी CBDT के सदस्य हैं; रवि अग्रवाल का कार्यकाल 31 दिसंबर 2026 को ख़त्म होता है।",
+     "नियुक्ति कैबिनेट की नियुक्ति समिति ने मंज़ूर की, आदेश 29 दिसंबर 2026 को जारी हुआ।",
+     "ट्विस्ट: CBDT प्रत्यक्ष कर (आयकर) देखता है, CBIC अप्रत्यक्ष कर (GST/सीमा शुल्क) — दोनों बोर्ड अलग हैं।"
     ],
     "english": [
-     "November UPI slipped from October's record: transactions fell from 25.47 billion to 24.7 billion and value from ₹31.53 lakh crore to ₹31.12 lakh crore.",
-     "NPCI, which runs UPI, is headquartered in Mumbai and was set up in 2008 by RBI and the Indian Banks' Association.",
-     "Twist: 24.7 is the count in billions, ₹31.12 lakh crore is the value — swapping them is the trap."
+     "Sunil Kumar Singh is a 1991-batch IRS (Income Tax) officer and currently a CBDT Member; Ravi Agrawal's tenure ends on 31 December 2026.",
+     "The Appointments Committee of the Cabinet approved it; the order was issued on 29 December 2026.",
+     "Twist: CBDT handles direct taxes (income tax), CBIC indirect taxes (GST/customs) — two different boards."
     ]
    },
    "static_link": {
-    "hinglish": "Static link: UPI chalane wale NPCI ka HQ Mumbai me hai.",
-    "hindi": "स्थैतिक लिंक: UPI चलाने वाले NPCI का मुख्यालय मुंबई में है।",
-    "english": "Static link: NPCI, which runs UPI, has its headquarters in Mumbai."
+    "hinglish": "Static link: CBDT Vitt Mantralaya ke Revenue Department ke under aata hai aur pratyaksh kar prashasan ka sabse upar ka board hai.",
+    "hindi": "स्थैतिक लिंक: CBDT वित्त मंत्रालय के राजस्व विभाग के अधीन आता है और प्रत्यक्ष कर प्रशासन का सबसे ऊपर का बोर्ड है।",
+    "english": "Static link: CBDT comes under the Finance Ministry's Department of Revenue and is the apex body for direct tax administration."
    },
    "trick": {
-    "hinglish": "25-billion ki party ke baad November UPI 24.7 par thanda pada — record rekha se bas neeche.",
-    "hindi": "25-अरब की पार्टी के बाद नवंबर UPI 24.7 पर ठंडा पड़ा — रिकॉर्ड रेखा से बस नीचे।",
-    "english": "After the 25-billion party, November UPI cooled to 24.7 — just below the record line."
+    "hinglish": "Naye saal, naya CBDT chief: Sunil Singh 1 January se, Agrawal 31 December tak.",
+    "hindi": "नए साल, नया CBDT प्रमुख: सुनील सिंह 1 जनवरी से, अग्रवाल 31 दिसंबर तक।",
+    "english": "New year, new CBDT chief: Sunil Singh from 1 January, Agrawal till 31 December."
    },
    "mcq": {
     "question": {
-     "hinglish": "UPI transactions in November 2026 were worth:",
-     "hindi": "नवंबर 2026 में UPI लेन-देन का मूल्य था:",
-     "english": "UPI transactions in November 2026 were worth:"
+     "hinglish": "CBDT kis kar ka prashasan dekhta hai?",
+     "hindi": "CBDT किस कर का प्रशासन देखता है?",
+     "english": "Which taxes does CBDT administer?"
     },
     "options": [
      {
-      "hinglish": "₹30.12 lakh crore",
-      "hindi": "₹30.12 lakh crore",
-      "english": "₹30.12 lakh crore"
+      "hinglish": "GST",
+      "hindi": "GST",
+      "english": "GST"
      },
      {
-      "hinglish": "₹31.53 lakh crore",
-      "hindi": "₹31.53 lakh crore",
-      "english": "₹31.53 lakh crore"
+      "hinglish": "Customs",
+      "hindi": "सीमा शुल्क (कस्टम्स)",
+      "english": "Customs"
      },
      {
-      "hinglish": "₹31.12 lakh crore",
-      "hindi": "₹31.12 lakh crore",
-      "english": "₹31.12 lakh crore"
+      "hinglish": "Direct taxes (income tax)",
+      "hindi": "प्रत्यक्ष कर (आयकर)",
+      "english": "Direct taxes (income tax)"
      },
      {
-      "hinglish": "₹32.12 lakh crore",
-      "hindi": "₹32.12 lakh crore",
-      "english": "₹32.12 lakh crore"
+      "hinglish": "Excise only",
+      "hindi": "केवल उत्पाद शुल्क",
+      "english": "Excise only"
      }
     ],
     "answer_index": 2,
     "explanation": {
-     "hinglish": "✓ November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.\n✗ ₹30.12 lakh crore: yahan sahi nahi — November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.\n✗ ₹31.53 lakh crore: yahan sahi nahi — November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.\n✗ ₹32.12 lakh crore: yahan sahi nahi — November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.",
-     "hindi": "✓ नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।\n✗ ₹30.12 lakh crore: यहाँ सही नहीं — नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।\n✗ ₹31.53 lakh crore: यहाँ सही नहीं — नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।\n✗ ₹32.12 lakh crore: यहाँ सही नहीं — नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।",
-     "english": "✓ November UPI value was ₹31.12 lakh crore from 24.7 billion transactions.\n✗ ₹30.12 lakh crore: not correct here — November UPI value was ₹31.12 lakh crore from 24.7 billion transactions.\n✗ ₹31.53 lakh crore: not correct here — November UPI value was ₹31.12 lakh crore from 24.7 billion transactions.\n✗ ₹32.12 lakh crore: not correct here — November UPI value was ₹31.12 lakh crore from 24.7 billion transactions."
+     "hinglish": "✓ CBDT pratyaksh kar, khaaskar income tax, ka prashasan dekhta hai.\n✗ GST: GST apratyaksh kar hai, CBIC ke paas jata hai.\n✗ Customs: Customs bhi CBIC ke under hai.\n✗ Excise only: excise bhi apratyaksh kar hai, CBDT ka kaam nahi.\n★ Sunil Kumar Singh 1 January 2027 se Ravi Agrawal ki jagah CBDT Chairman banenge.",
+     "hindi": "✓ CBDT प्रत्यक्ष कर, ख़ासकर आयकर, का प्रशासन देखता है।\n✗ GST: GST अप्रत्यक्ष कर है, CBIC के पास जाता है।\n✗ सीमा शुल्क (कस्टम्स): सीमा शुल्क भी CBIC के अधीन है।\n✗ केवल उत्पाद शुल्क: उत्पाद शुल्क भी अप्रत्यक्ष कर है, CBDT का काम नहीं।\n★ सुनील कुमार सिंह 1 जनवरी 2027 से रवि अग्रवाल की जगह CBDT अध्यक्ष बनेंगे।",
+     "english": "✓ CBDT administers direct taxes, mainly income tax.\n✗ GST: GST is an indirect tax under CBIC.\n✗ Customs: Customs is also under CBIC.\n✗ Excise only: Excise is an indirect tax too, not CBDT's work.\n★ Sunil Kumar Singh succeeds Ravi Agrawal as CBDT Chairman from 1 January 2027."
     }
    }
   },
   {
    "id": "2026-12-31-03",
-   "category": "rbi-economy",
+   "category": "banking-finance",
    "headline": {
-    "hinglish": "RBI ne repo rate 6.00% kiya",
-    "hindi": "RBI ने रेपो दर 6.00% की",
-    "english": "RBI hikes repo rate to 6.00%"
+    "hinglish": "Jio Allianz ko IRDAI registration, 30th general insurer",
+    "hindi": "Jio Allianz को IRDAI पंजीकरण, 30वाँ सामान्य बीमाकर्ता",
+    "english": "Jio Allianz gets IRDAI registration, 30th general insurer"
    },
    "points": {
     "hinglish": [
-     "4 December 2026 ko RBI ki 64th MPC ne repo rate 50 basis point badhakar 6.00% kiya, vote 5-1 raha.",
-     "SDF rate 5.75% hua; MSF aur Bank Rate 6.25% hue.",
-     "Rukh calibrated tightening ka ho gaya."
+     "29 December 2026 ko IRDAI ne apni 139th Authority meeting me Jio Allianz General Insurance ko registration certificate diya.",
+     "Isse Bharat me general insurers ki sankhya 30 ho gayi."
     ],
     "hindi": [
-     "4 दिसंबर 2026 को RBI की 64वीं MPC ने रेपो दर 50 आधार अंक बढ़ाकर 6.00% की, मत 5-1 रहा।",
-     "SDF दर 5.75% हुई; MSF और बैंक दर 6.25% हुईं।",
-     "रुख कैलिब्रेटेड सख़्ती का हो गया।"
+     "29 दिसंबर 2026 को IRDAI ने अपनी 139वीं प्राधिकरण बैठक में Jio Allianz General Insurance को पंजीकरण प्रमाणपत्र दिया।",
+     "इससे भारत में सामान्य बीमाकर्ताओं की संख्या 30 हो गई।"
     ],
     "english": [
-     "On 4 December 2026, RBI's 64th MPC raised the repo rate by 50 basis points to 6.00%, by a 5-1 vote.",
-     "SDF rate became 5.75%; MSF and Bank Rate became 6.25%.",
-     "The stance changed to calibrated tightening."
+     "On 29 December 2026, IRDAI at its 139th Authority meeting granted a registration certificate to Jio Allianz General Insurance.",
+     "This takes the number of general insurers in India to 30."
     ]
    },
    "detail": {
     "hinglish": [
-     "Repo dar 5.50% se badhkar 6.00% hui; 50 basis point = 0.50 pratishat ank, aur vote 5-1 raha.",
-     "Corridor twist: SDF 5.75% farsh hai (bank adhishesh RBI ke paas rakhte hain), MSF aur Bank Rate 6.25% chhat hain — repo beech me hai.",
-     "MPC me chhah sadasya hain, teen RBI se aur teen sarkar dwara niyukt; rukh calibrated tightening ho gaya."
+     "Company Jio Financial Services aur Allianz Europe B.V. dwara promoted hai — dono ki hissedari barabar (50:50) hai.",
+     "Ye 2026 me IRDAI ka paanchva registration tha: teen general insurer, ek standalone health insurer aur ek reinsurer.",
+     "Twist: 30 general insurers ki kul sankhya hai, 139 meeting ka number hai — dono ko ulta karna jaal hai."
     ],
     "hindi": [
-     "रेपो दर 5.50% से बढ़कर 6.00% हुई; 50 आधार अंक = 0.50 प्रतिशत अंक, और वोट 5-1 रहा।",
-     "कॉरिडोर ट्विस्ट: SDF 5.75% फ़र्श है (बैंक अधिशेष RBI के पास रखते हैं), MSF और बैंक दर 6.25% छत हैं — रेपो बीच में है।",
-     "MPC में छह सदस्य हैं, तीन RBI से और तीन सरकार द्वारा नियुक्त; रुख़ कैलिब्रेटेड टाइटनिंग हो गया।"
+     "कंपनी Jio Financial Services और Allianz Europe B.V. द्वारा प्रवर्तित है — दोनों की हिस्सेदारी बराबर (50:50) है।",
+     "यह 2026 में IRDAI का पाँचवाँ पंजीकरण था: तीन सामान्य बीमाकर्ता, एक स्टैंडअलोन स्वास्थ्य बीमाकर्ता और एक पुनर्बीमाकर्ता।",
+     "ट्विस्ट: 30 सामान्य बीमाकर्ताओं की कुल संख्या है, 139 बैठक का नंबर है — दोनों को उल्टा करना जाल है।"
     ],
     "english": [
-     "The repo rate rose from 5.50% to 6.00%; 50 basis points = 0.50 percentage point, and the vote was 5-1.",
-     "Corridor twist: SDF 5.75% is the floor (banks park surplus with RBI), MSF and Bank Rate 6.25% are the ceiling — repo sits in the middle.",
-     "The MPC has six members, three from RBI and three appointed by the government; the stance moved to calibrated tightening."
+     "The company is promoted by Jio Financial Services and Allianz Europe B.V., with equal 50:50 stakes.",
+     "It was IRDAI's fifth registration of 2026: three general insurers, one standalone health insurer and one reinsurer.",
+     "Twist: 30 is the total count of general insurers, 139 is the meeting number — swapping them is the trap."
     ]
    },
    "static_link": {
-    "hinglish": "Static link: MPC me 6 sadasya hote hain aur wahi repo rate tay karti hai; repo par RBI bankon ko udhaar deta hai.",
-    "hindi": "स्थैतिक लिंक: MPC में 6 सदस्य होते हैं और वही रेपो दर तय करती है; रेपो पर RBI बैंकों को उधार देता है।",
-    "english": "Static link: The MPC has 6 members and decides the repo rate; repo is the rate at which RBI lends to banks."
+    "hinglish": "Static link: IRDAI ka HQ Hyderabad me hai aur ye IRDA Act, 1999 ke under bana tha.",
+    "hindi": "स्थैतिक लिंक: IRDAI का मुख्यालय हैदराबाद में है और यह IRDA अधिनियम, 1999 के अधीन बना था।",
+    "english": "Static link: IRDAI is headquartered in Hyderabad and was set up under the IRDA Act, 1999."
    },
    "trick": {
-    "hinglish": "Repo gol 6 par pahuncha — neeche farsh 5.75, upar chhat 6.25, sandwich ki tarah.",
-    "hindi": "रेपो गोल 6 पर पहुँचा — नीचे फ़र्श 5.75, ऊपर छत 6.25, सैंडविच की तरह।",
-    "english": "Repo reached a round 6 — floor 5.75 below, ceiling 6.25 above, like a sandwich."
+    "hinglish": "Jio-Allianz 50:50 jodi, general insurer number 30 — 'tees par Jio'.",
+    "hindi": "Jio-Allianz 50:50 जोड़ी, सामान्य बीमाकर्ता नंबर 30 — 'तीस पर Jio'।",
+    "english": "The Jio-Allianz 50:50 pair is general insurer number 30 — 'Jio at thirty'."
    },
    "mcq": {
     "question": {
-     "hinglish": "After the December 2026 MPC decision, the repo rate stood at:",
-     "hindi": "दिसंबर 2026 MPC फ़ैसले के बाद रेपो दर थी:",
-     "english": "After the December 2026 MPC decision, the repo rate stood at:"
+     "hinglish": "Jio Allianz ke registration ke baad Bharat me general insurers kitne hue?",
+     "hindi": "Jio Allianz के पंजीकरण के बाद भारत में सामान्य बीमाकर्ता कितने हुए?",
+     "english": "After Jio Allianz's registration, how many general insurers does India have?"
     },
     "options": [
      {
-      "hinglish": "6.25%",
-      "hindi": "6.25%",
-      "english": "6.25%"
+      "hinglish": "25",
+      "hindi": "25",
+      "english": "25"
      },
      {
-      "hinglish": "5.50%",
-      "hindi": "5.50%",
-      "english": "5.50%"
+      "hinglish": "28",
+      "hindi": "28",
+      "english": "28"
      },
      {
-      "hinglish": "6.00%",
-      "hindi": "6.00%",
-      "english": "6.00%"
+      "hinglish": "30",
+      "hindi": "30",
+      "english": "30"
      },
      {
-      "hinglish": "5.75%",
-      "hindi": "5.75%",
-      "english": "5.75%"
+      "hinglish": "32",
+      "hindi": "32",
+      "english": "32"
      }
     ],
     "answer_index": 2,
     "explanation": {
-     "hinglish": "✓ Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.\n✗ 6.25%: yahan sahi nahi — Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.\n✗ 5.50%: yahan sahi nahi — Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.\n✗ 5.75%: yahan sahi nahi — Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.",
-     "hindi": "✓ रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।\n✗ 6.25%: यहाँ सही नहीं — रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।\n✗ 5.50%: यहाँ सही नहीं — रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।\n✗ 5.75%: यहाँ सही नहीं — रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।",
-     "english": "✓ Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate.\n✗ 6.25%: not correct here — Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate.\n✗ 5.50%: not correct here — Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate.\n✗ 5.75%: not correct here — Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate."
+     "hinglish": "✓ Registration ke baad general insurers ki sankhya 30 ho gayi.\n✗ 25: 25 purani sankhya se bhi kam hai.\n✗ 28: registration se pehle sankhya 29 thi, 28 usse bhi kam hai.\n✗ 32: 32 zyada hai — sahi kul 30 hai.\n★ Jio Financial aur Allianz Europe ki 50:50 hissedari hai; registration IRDAI ki 139th meeting me mila.",
+     "hindi": "✓ पंजीकरण के बाद सामान्य बीमाकर्ताओं की संख्या 30 हो गई।\n✗ 25: 25 पुरानी संख्या से भी कम है।\n✗ 28: पंजीकरण से पहले संख्या 29 थी, 28 उससे भी कम है।\n✗ 32: 32 ज़्यादा है — सही कुल 30 है।\n★ जियो फ़ाइनेंशियल और एलियांज़ यूरोप की 50:50 हिस्सेदारी है; पंजीकरण IRDAI की 139वीं बैठक में मिला।",
+     "english": "✓ The registration took the count of general insurers to 30.\n✗ 25: 25 is below even the earlier count.\n✗ 28: the count before registration was 29; 28 is below even that.\n✗ 32: 32 is too many — the total is 30.\n★ Jio Financial and Allianz Europe hold 50:50; registration came at IRDAI's 139th meeting."
     }
    }
   },
   {
    "id": "2026-12-31-04",
-   "category": "summits",
+   "category": "defence",
    "headline": {
-    "hinglish": "21st G20 Summit Miami me",
-    "hindi": "21वाँ G20 शिखर सम्मेलन मियामी में",
-    "english": "21st G20 Summit in Miami"
+    "hinglish": "DRDO ne Pinaka Long Range Guided Rocket test kiya",
+    "hindi": "DRDO ने पिनाका लंबी दूरी निर्देशित रॉकेट का परीक्षण किया",
+    "english": "DRDO flight-tests Pinaka Long Range Guided Rocket"
    },
    "points": {
     "hinglish": [
-     "21st G20 Summit 14-15 December 2026 ko Miami me hua.",
-     "Isme Doral Declaration apnaya gaya.",
-     "2027 ki G20 adhyakshata UK ke paas hogi."
+     "29 December 2026 ko DRDO ne Pinaka Long Range Guided Rocket (LRGR) ka safal flight-test kiya.",
+     "Test Odisha ke Integrated Test Range, Chandipur se hua."
     ],
     "hindi": [
-     "21वाँ G20 शिखर सम्मेलन 14-15 दिसंबर 2026 को मियामी में हुआ।",
-     "इसमें डोरल घोषणा अपनाई गई।",
-     "2027 की G20 अध्यक्षता UK के पास होगी।"
+     "29 दिसंबर 2026 को DRDO ने पिनाका लंबी दूरी निर्देशित रॉकेट (LRGR) का सफल उड़ान परीक्षण किया।",
+     "परीक्षण ओडिशा के एकीकृत परीक्षण रेंज, चांदीपुर से हुआ।"
     ],
     "english": [
-     "The 21st G20 Summit was held on 14-15 December 2026 in Miami.",
-     "It adopted the Doral Declaration.",
-     "The 2027 G20 presidency will be held by the UK."
+     "On 29 December 2026, DRDO successfully flight-tested the Pinaka Long Range Guided Rocket (LRGR).",
+     "The test was from the Integrated Test Range at Chandipur in Odisha."
     ]
    },
    "detail": {
     "hinglish": [
-     "G20 me 19 desh aur European Union aur African Union hain — naam ke bawjud kul 21 sadasya; African Union Bharat ki 2023 adhyakshata me juda.",
-     "G20 1999 me bana aur iska sthayi sachivalaya nahi hai; ghumti adhyakshata agenda tay karti hai.",
-     "Twist shrinkhala: Miami me 21ve Shikhar Sammelan ne Doral Declaration apnaya, aur 2027 adhyakshata UK ko jayegi — mezbaan shahar, ghoshna aur agla adhyaksh teen alag jawab hain."
+     "Rocket apni adhiktam range ke liye test hua aur Bharatiya Sena ki Provisional Staff Qualitative Requirements (PSQR) poori ki.",
+     "Ye in-service launcher se chhoda gaya — ek hi launcher se alag-alag range ke Pinaka variant chal sakte hain.",
+     "Design Armament Research and Development Establishment ne High Energy Materials Research Laboratory ke saath kiya."
     ],
     "hindi": [
-     "G20 में 19 देश और यूरोपीय संघ व अफ़्रीकी संघ हैं — नाम के बावजूद कुल 21 सदस्य; अफ़्रीकी संघ भारत की 2023 अध्यक्षता में जुड़ा।",
-     "G20 1999 में बना और इसका स्थायी सचिवालय नहीं है; घूमती अध्यक्षता एजेंडा तय करती है।",
-     "ट्विस्ट शृंखला: मियामी में 21वें शिखर सम्मेलन ने डोरल घोषणा अपनाई, और 2027 अध्यक्षता UK को जाएगी — मेज़बान शहर, घोषणा और अगला अध्यक्ष तीन अलग जवाब हैं।"
+     "रॉकेट अपनी अधिकतम दूरी के लिए परीक्षण हुआ और भारतीय सेना की अनंतिम स्टाफ़ गुणात्मक आवश्यकताएँ (PSQR) पूरी कीं।",
+     "यह सेवारत लॉन्चर से छोड़ा गया — एक ही लॉन्चर से अलग-अलग दूरी के पिनाका संस्करण चल सकते हैं।",
+     "डिज़ाइन आयुध अनुसंधान एवं विकास प्रतिष्ठान ने उच्च ऊर्जा सामग्री अनुसंधान प्रयोगशाला के साथ किया।"
     ],
     "english": [
-     "G20 has 19 countries plus the European Union and the African Union — 21 members in all, despite the name; the African Union joined during India's 2023 presidency.",
-     "G20 was founded in 1999 and has no permanent secretariat; the rotating presidency sets the agenda.",
-     "Twist chain: 21st Summit in Miami adopted the Doral Declaration, and the 2027 presidency goes to the UK — host city, declaration and next president are three separate answers."
+     "The rocket was tested to its maximum range and met the Indian Army's Provisional Staff Qualitative Requirements (PSQR).",
+     "It was launched from the in-service launcher — Pinaka variants of different ranges can fire from the same launcher.",
+     "It was designed by the Armament Research and Development Establishment with the High Energy Materials Research Laboratory."
     ]
    },
    "static_link": {
-    "hinglish": "Static link: G20 1999 me bana tha; Bharat 2023 me iska adhyaksh raha.",
-    "hindi": "स्थैतिक लिंक: G20 1999 में बना था; भारत 2023 में इसका अध्यक्ष रहा।",
-    "english": "Static link: G20 was founded in 1999; India held its presidency in 2023."
+    "hinglish": "Static link: DRDO Raksha Mantralaya ke under hai aur iska HQ New Delhi me hai; Pinaka ek multi-barrel rocket launcher system hai.",
+    "hindi": "स्थैतिक लिंक: DRDO रक्षा मंत्रालय के अधीन है और इसका मुख्यालय नई दिल्ली में है; पिनाका एक मल्टी-बैरल रॉकेट लॉन्चर प्रणाली है।",
+    "english": "Static link: DRDO comes under the Ministry of Defence and is headquartered in New Delhi; Pinaka is a multi-barrel rocket launcher system."
    },
    "trick": {
-    "hinglish": "Miami se Doral se UK — jagah, kagaz, agla adhyaksh, isi kram me.",
-    "hindi": "मियामी से डोरल से UK — जगह, कागज़, अगला अध्यक्ष, इसी क्रम में।",
-    "english": "Miami to Doral to UK — place, paper, next president, in that order."
+    "hinglish": "Pinaka Chandipur se chala — 'Chandipur ka Pinaka, ek launcher sab range'.",
+    "hindi": "पिनाका चांदीपुर से चला — 'चांदीपुर का पिनाका, एक लॉन्चर सब दूरी'।",
+    "english": "Pinaka flew from Chandipur — 'one launcher, every range'."
    },
    "mcq": {
     "question": {
-     "hinglish": "The 2027 G20 presidency will be held by:",
-     "hindi": "2027 की G20 अध्यक्षता किसके पास होगी?",
-     "english": "The 2027 G20 presidency will be held by:"
+     "hinglish": "Pinaka LRGR test kahan se hua?",
+     "hindi": "पिनाका LRGR परीक्षण कहाँ से हुआ?",
+     "english": "From where was the Pinaka LRGR tested?"
     },
     "options": [
      {
-      "hinglish": "USA",
-      "hindi": "USA",
-      "english": "USA"
+      "hinglish": "Pokhran, Rajasthan",
+      "hindi": "पोखरण, राजस्थान",
+      "english": "Pokhran, Rajasthan"
      },
      {
-      "hinglish": "India",
-      "hindi": "India",
-      "english": "India"
+      "hinglish": "Chandipur, Odisha",
+      "hindi": "चाँदीपुर, ओडिशा",
+      "english": "Chandipur, Odisha"
      },
      {
-      "hinglish": "Brazil",
-      "hindi": "Brazil",
-      "english": "Brazil"
+      "hinglish": "Sriharikota, Andhra Pradesh",
+      "hindi": "श्रीहरिकोटा, आंध्र प्रदेश",
+      "english": "Sriharikota, Andhra Pradesh"
      },
      {
-      "hinglish": "UK",
-      "hindi": "UK",
-      "english": "UK"
+      "hinglish": "Wheeler Island, Odisha",
+      "hindi": "व्हीलर द्वीप, ओडिशा",
+      "english": "Wheeler Island, Odisha"
      }
     ],
-    "answer_index": 3,
+    "answer_index": 1,
     "explanation": {
-     "hinglish": "✓ 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.\n✗ USA: yahan sahi nahi — 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.\n✗ India: yahan sahi nahi — 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.\n✗ Brazil: yahan sahi nahi — 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.",
-     "hindi": "✓ 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।\n✗ USA: यहाँ सही नहीं — 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।\n✗ India: यहाँ सही नहीं — 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।\n✗ Brazil: यहाँ सही नहीं — 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।",
-     "english": "✓ The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration.\n✗ USA: not correct here — The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration.\n✗ India: not correct here — The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration.\n✗ Brazil: not correct here — The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration."
+     "hinglish": "✓ Test Integrated Test Range, Chandipur (Odisha) se hua.\n✗ Pokhran, Rajasthan: Pokhran parmanu parikshan ke liye mashhoor hai, is test ke liye nahi.\n✗ Sriharikota, Andhra Pradesh: Sriharikota ISRO ka launch sthal hai.\n✗ Wheeler Island, Odisha: Wheeler Island missile test ke liye hai, par ye test Chandipur se hua.\n★ Pinaka LRGR ne adhiktam range par Army ki PSQR shartein poori ki; alag range ke variant ek hi launcher se chalte hain.",
+     "hindi": "✓ परीक्षण एकीकृत परीक्षण रेंज, चाँदीपुर (ओडिशा) से हुआ।\n✗ पोखरण, राजस्थान: पोकरण परमाणु परीक्षण के लिए प्रसिद्ध है, इस परीक्षण के लिए नहीं।\n✗ श्रीहरिकोटा, आंध्र प्रदेश: श्रीहरिकोटा ISRO का प्रक्षेपण स्थल है।\n✗ व्हीलर द्वीप, ओडिशा: व्हीलर द्वीप मिसाइल परीक्षण के लिए है, पर यह परीक्षण चाँदीपुर से हुआ।\n★ पिनाक LRGR ने अधिकतम रेंज पर सेना की PSQR शर्तें पूरी कीं; अलग रेंज के संस्करण एक ही लॉन्चर से चलते हैं।",
+     "english": "✓ The test was from the Integrated Test Range, Chandipur in Odisha.\n✗ Pokhran, Rajasthan: Pokhran is famous for nuclear tests, not this one.\n✗ Sriharikota, Andhra Pradesh: Sriharikota is ISRO's launch site.\n✗ Wheeler Island, Odisha: Wheeler Island hosts missile tests, but this one was from Chandipur.\n★ Pinaka LRGR met the Army's PSQR at maximum range; variants of different ranges fire from the same launcher."
     }
    }
   },
   {
    "id": "2026-12-31-05",
-   "category": "banking-finance",
+   "category": "rbi-banking",
    "headline": {
-    "hinglish": "RBI Trend & Progress: GNPA 1.5% par",
-    "hindi": "RBI ट्रेंड एंड प्रोग्रेस: GNPA 1.5% पर",
-    "english": "RBI Trend & Progress: GNPA down to 1.5%"
+    "hinglish": "Forex charges website par dikhana hoga, deadline 15 January 2027",
+    "hindi": "Forex शुल्क वेबसाइट पर दिखाना होगा, अंतिम तिथि 15 जनवरी 2027",
+    "english": "Forex charges must be shown on websites by 15 January 2027"
    },
    "points": {
     "hinglish": [
-     "RBI ki Trend & Progress report (28 December 2026) me scheduled commercial bankon ka GNPA March 2026 me 1.7% aur September 2026 me 1.5% raha.",
-     "CRAR March 2026 me 17.7% aur September 2026 me 17.6% raha."
+     "Sab Authorised Persons ko 15 January 2027 tak apni website par cross-border transaction ke charges, kagaz, samay aur shikayat ka rasta saaf dikhana hoga.",
+     "Ye niyam 29 December 2026 ke circular se aaya; pehle yehi pardarshita AD Category-I bankon ke liye boli gayi thi.",
+     "Saath me AI ke zimmedar istemal ki guidance aur digital banking channels ke naye nirdesh bhi jaari hue."
     ],
     "hindi": [
-     "RBI की ट्रेंड एंड प्रोग्रेस रिपोर्ट (28 दिसंबर 2026) में अनुसूचित वाणिज्यिक बैंकों का GNPA मार्च 2026 में 1.7% और सितंबर 2026 में 1.5% रहा।",
-     "CRAR मार्च 2026 में 17.7% और सितंबर 2026 में 17.6% रहा।"
+     "सभी Authorised Persons को 15 जनवरी 2027 तक अपनी वेबसाइट पर सीमा-पार लेनदेन के शुल्क, दस्तावेज़, समय और शिकायत का रास्ता साफ़ दिखाना होगा।",
+     "यह नियम 29 दिसंबर 2026 के परिपत्र से आया; पहले यही पारदर्शिता AD Category-I बैंकों के लिए कही गई थी।",
+     "साथ में AI के ज़िम्मेदार इस्तेमाल का मार्गदर्शन और डिजिटल बैंकिंग चैनलों के नए निर्देश भी जारी हुए।"
     ],
     "english": [
-     "RBI's Trend & Progress report (28 December 2026) put scheduled commercial banks' GNPA at 1.7% in March 2026 and 1.5% in September 2026.",
-     "CRAR was 17.7% in March 2026 and 17.6% in September 2026."
+     "All Authorised Persons must clearly display cross-border transaction charges, documents, timelines and the grievance route on their websites by 15 January 2027.",
+     "The rule came through a 29 December 2026 circular; the same transparency was earlier asked of AD Category-I banks.",
+     "Guidance on responsible AI use and updated digital banking channel directions were also issued."
     ]
    },
    "detail": {
     "hinglish": [
-     "Report Banking Regulation Act, 1949 ki Dhara 36(2) ke antargat jaari hoti hai aur vanijyik bank, sahkari bank aur NBFC ko cover karti hai.",
-     "GNPA matlab gross non-performing assets — 90 din se zyada overdue karz; September 2026 me 1.5% ko kai dashkon ka sabse kam kaha gaya.",
-     "CRAR twist: nyuntam CRAR 9% hai, capital conservation buffer ke saath 11.5% — 17.6% par bank dono se kaafi upar the."
+     "Twist: niyam ki deri par graahak se koi charge nahi liya jayega — deri bank ki, bill graahak ka nahi.",
+     "AI guidance siddhant-aadharit hai: AI strategy, jeevan-chakra prabandhan, teesre paksh ka jokhim, graahak suraksha aur swatantra nigrani isme shamil hain.",
+     "Digital channel nirdesh turant lagu hue aur outsourcing, cybersecurity, digital payment security aur fraud risk ke niyamon se jode gaye."
     ],
     "hindi": [
-     "रिपोर्ट Banking Regulation Act, 1949 की धारा 36(2) के अंतर्गत जारी होती है और वाणिज्यिक बैंक, सहकारी बैंक व NBFC को कवर करती है।",
-     "GNPA मतलब सकल गैर-निष्पादित परिसंपत्तियाँ — 90 दिन से ज़्यादा अतिदेय ऋण; सितंबर 2026 में 1.5% को कई दशकों का सबसे कम कहा गया।",
-     "CRAR ट्विस्ट: न्यूनतम CRAR 9% है, पूँजी संरक्षण बफ़र के साथ 11.5% — 17.6% पर बैंक दोनों से काफ़ी ऊपर थे।"
+     "ट्विस्ट: नियम की देरी पर ग्राहक से कोई शुल्क नहीं लिया जाएगा — देरी बैंक की, बिल ग्राहक का नहीं।",
+     "AI मार्गदर्शन सिद्धांत-आधारित है: AI रणनीति, जीवन-चक्र प्रबंधन, तीसरे पक्ष का जोखिम, ग्राहक सुरक्षा और स्वतंत्र निगरानी इसमें शामिल हैं।",
+     "डिजिटल चैनल निर्देश तुरंत लागू हुए और आउटसोर्सिंग, साइबर सुरक्षा, डिजिटल भुगतान सुरक्षा और धोखाधड़ी जोखिम के नियमों से जोड़े गए।"
     ],
     "english": [
-     "The report is released under Section 36(2) of the Banking Regulation Act, 1949 and covers commercial banks, co-operative banks and NBFCs.",
-     "GNPA means gross non-performing assets — loans overdue for more than 90 days; 1.5% in September 2026 was called a multi-decadal low.",
-     "CRAR twist: minimum CRAR is 9%, or 11.5% with the capital conservation buffer — banks at 17.6% were well above both."
+     "Twist: no charge can be levied on customers for delays in following regulatory guidelines.",
+     "The AI guidance is principle-based, covering AI strategy, lifecycle management, third-party risk, customer protection and independent oversight.",
+     "The digital channel directions took effect immediately and link to outsourcing, cybersecurity, digital payment security and fraud-risk rules."
     ]
    },
    "static_link": {
-    "hinglish": "Static link: Trend & Progress of Banking in India RBI ki banking kshetra par saalana report hai.",
-    "hindi": "स्थैतिक लिंक: ट्रेंड एंड प्रोग्रेस ऑफ़ बैंकिंग इन इंडिया RBI की बैंकिंग क्षेत्र पर सालाना रिपोर्ट है।",
-    "english": "Static link: Trend & Progress of Banking in India is RBI's annual report on the banking sector."
+    "hinglish": "Static link: FEMA 1999 ke tahat Authorised Persons videshi mudra ke len-den karte hain; AD Category-I bank iski sabse badi shreni hai.",
+    "hindi": "स्थैतिक लिंक: FEMA 1999 के तहत Authorised Persons विदेशी मुद्रा के लेनदेन करते हैं; AD Category-I बैंक इसकी सबसे बड़ी श्रेणी है।",
+    "english": "Static link: under FEMA 1999, Authorised Persons deal in foreign exchange; AD Category-I banks are the top category."
    },
    "trick": {
-    "hinglish": "Bure karz ghatkar 1.5, poonji 17.6 par unchi — bura-karz aankda chhota, suraksha aankda bada.",
-    "hindi": "बुरे ऋण घटकर 1.5, पूँजी 17.6 पर ऊँची — बुरा-ऋण आँकड़ा छोटा, सुरक्षा आँकड़ा बड़ा।",
-    "english": "Bad loans down to 1.5, capital up at 17.6 — small bad-loan number, big safety number."
+    "hinglish": "15 January — saal ke pehle mahine ke beech me forex ka rate-card website par, chhupa charge khatm.",
+    "hindi": "15 जनवरी — साल के पहले महीने के बीच में forex का रेट-कार्ड वेबसाइट पर, छुपा शुल्क ख़त्म।",
+    "english": "15 January — mid-way into the first month, the forex rate-card goes on the website; hidden charges end."
    },
    "mcq": {
     "question": {
-     "hinglish": "Scheduled commercial banks' GNPA in September 2026 was:",
-     "hindi": "सितंबर 2026 में अनुसूचित वाणिज्यिक बैंकों का GNPA था:",
-     "english": "Scheduled commercial banks' GNPA in September 2026 was:"
+     "hinglish": "Authorised Persons ko forex charges ki jaankari website par kab tak dikhani hai?",
+     "hindi": "Authorised Persons को forex शुल्क की जानकारी वेबसाइट पर कब तक दिखानी है?",
+     "english": "By when must Authorised Persons display forex charge information on their websites?"
     },
     "options": [
      {
-      "hinglish": "1.85%",
-      "hindi": "1.85%",
-      "english": "1.85%"
+      "hinglish": "31 December 2026",
+      "hindi": "31 दिसंबर 2026",
+      "english": "31 December 2026"
      },
      {
-      "hinglish": "1.7%",
-      "hindi": "1.7%",
-      "english": "1.7%"
+      "hinglish": "15 January 2027",
+      "hindi": "15 जनवरी 2027",
+      "english": "15 January 2027"
      },
      {
-      "hinglish": "2.5%",
-      "hindi": "2.5%",
-      "english": "2.5%"
+      "hinglish": "31 January 2027",
+      "hindi": "31 जनवरी 2027",
+      "english": "31 January 2027"
      },
      {
-      "hinglish": "1.5%",
-      "hindi": "1.5%",
-      "english": "1.5%"
+      "hinglish": "15 February 2027",
+      "hindi": "15 फरवरी 2027",
+      "english": "15 February 2027"
      }
     ],
-    "answer_index": 3,
+    "answer_index": 1,
     "explanation": {
-     "hinglish": "✓ GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.\n✗ 1.85%: yahan sahi nahi — GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.\n✗ 1.7%: yahan sahi nahi — GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.\n✗ 2.5%: yahan sahi nahi — GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.",
-     "hindi": "✓ GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।\n✗ 1.85%: यहाँ सही नहीं — GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।\n✗ 1.7%: यहाँ सही नहीं — GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।\n✗ 2.5%: यहाँ सही नहीं — GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।",
-     "english": "✓ GNPA fell to 1.5% by September 2026, from 1.7% in March 2026.\n✗ 1.85%: not correct here — GNPA fell to 1.5% by September 2026, from 1.7% in March 2026.\n✗ 1.7%: not correct here — GNPA fell to 1.5% by September 2026, from 1.7% in March 2026.\n✗ 2.5%: not correct here — GNPA fell to 1.5% by September 2026, from 1.7% in March 2026."
+     "hinglish": "✓ Deadline 15 January 2027 hai.\n✗ 31 December 2026: circular 29 December ko aaya, itni jaldi deadline nahi thi.\n✗ 31 January 2027: mahina sahi, tareekh galat hai.\n✗ 15 February 2027: ek mahina zyada hai.\n★ Extra: niyam ki deri par graahak se charge nahi liya ja sakta.",
+     "hindi": "✓ अंतिम तिथि 15 जनवरी 2027 है।\n✗ 31 दिसंबर 2026: परिपत्र 29 दिसंबर को आया, इतनी जल्दी अंतिम तिथि नहीं थी।\n✗ 31 जनवरी 2027: महीना सही, तारीख़ ग़लत है।\n✗ 15 फरवरी 2027: एक महीना ज़्यादा है।\n★ अतिरिक्त: नियम की देरी पर ग्राहक से शुल्क नहीं लिया जा सकता।",
+     "english": "✓ The deadline is 15 January 2027.\n✗ 31 December 2026: the circular came on 29 December, so the deadline was not that soon.\n✗ 31 January 2027: right month, wrong date.\n✗ 15 February 2027: one month too late.\n★ Extra: customers cannot be charged for delays in following regulatory guidelines."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-06",
+   "category": "banking-finance",
+   "headline": {
+    "hinglish": "Equitas Small Finance Bank ko USD 80 million funding, IFC se USD 50 million",
+    "hindi": "Equitas Small Finance Bank को USD 80 मिलियन फंडिंग, IFC से USD 50 मिलियन",
+    "english": "Equitas Small Finance Bank raises USD 80 million, USD 50 million from IFC"
+   },
+   "points": {
+    "hinglish": [
+     "Chennai ke Equitas Small Finance Bank ne do vyavasthaon se kul USD 80 million jutaye, ghoshna 28 December 2026 ko hui.",
+     "USD 50 million IFC se videshi mudra udhaar ke roop me aaya; baaki USD 30 million ke barabar rupya funding private sroton se mili.",
+     "Paisa micro aur small udyamon ko karz dene me lagega, mahilaon ke aur kheti se jude udyam isme shamil hain."
+    ],
+    "hindi": [
+     "चेन्नई के Equitas Small Finance Bank ने दो व्यवस्थाओं से कुल USD 80 मिलियन जुटाए, घोषणा 28 दिसंबर 2026 को हुई।",
+     "USD 50 मिलियन IFC से विदेशी मुद्रा उधार के रूप में आया; बाक़ी USD 30 मिलियन के बराबर रुपया फंडिंग निजी स्रोतों से मिली।",
+     "पैसा सूक्ष्म और छोटे उद्यमों को कर्ज़ देने में लगेगा, महिलाओं के और खेती से जुड़े उद्यम इसमें शामिल हैं।"
+    ],
+    "english": [
+     "Chennai-based Equitas Small Finance Bank raised USD 80 million through two arrangements, announced on 28 December 2026.",
+     "USD 50 million came from IFC as foreign-currency borrowing; the rest is rupee funding equal to USD 30 million from private sources.",
+     "The money will fund lending to micro and small enterprises, including women-owned and agriculture-related ones."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Twist: ye share bechna nahi hai, udhaar hai — bank ke malik nahi badle, karz dene ki taakat badhi.",
+     "IFC World Bank Group ka hissa hai aur private sector ko finance karta hai.",
+     "Videshi mudra udhaar ke liye bankon ko nirdharit framework ke andar rehna hota hai, isliye rakam aur uddeshya dono ghoshit kiye gaye."
+    ],
+    "hindi": [
+     "ट्विस्ट: यह शेयर बेचना नहीं है, उधार है — बैंक के मालिक नहीं बदले, कर्ज़ देने की ताक़त बढ़ी।",
+     "IFC World Bank Group का हिस्सा है और निजी क्षेत्र को वित्त देता है।",
+     "विदेशी मुद्रा उधार के लिए बैंकों को निर्धारित ढाँचे के अंदर रहना होता है, इसलिए रकम और उद्देश्य दोनों घोषित किए गए।"
+    ],
+    "english": [
+     "Twist: this is borrowing, not a share sale — ownership did not change, lending capacity did.",
+     "IFC is part of the World Bank Group and finances the private sector.",
+     "Banks must borrow in foreign currency within a set framework, so both the amount and purpose were disclosed."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: Small Finance Bank chhote graahakon, kisanon aur chhote udyamon ko banking seva dene ke liye bane hain.",
+    "hindi": "स्थैतिक लिंक: Small Finance Bank छोटे ग्राहकों, किसानों और छोटे उद्यमों को बैंकिंग सेवा देने के लिए बने हैं।",
+    "english": "Static link: Small Finance Banks exist to serve small customers, farmers and small enterprises."
+   },
+   "trick": {
+    "hinglish": "80 me 50 IFC ka — aadhe se zyada hissa ek hi bade dost ka, baaki 30 private.",
+    "hindi": "80 में 50 IFC का — आधे से ज़्यादा हिस्सा एक ही बड़े दोस्त का, बाक़ी 30 निजी।",
+    "english": "Of the 80, IFC gives 50 — more than half from one big friend, the other 30 private."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "Equitas Small Finance Bank ki USD 80 million funding me IFC ka hissa kitna hai?",
+     "hindi": "Equitas Small Finance Bank की USD 80 मिलियन फंडिंग में IFC का हिस्सा कितना है?",
+     "english": "How much of Equitas Small Finance Bank's USD 80 million funding comes from IFC?"
+    },
+    "options": [
+     {
+      "hinglish": "USD 30 million",
+      "hindi": "USD 30 मिलियन",
+      "english": "USD 30 million"
+     },
+     {
+      "hinglish": "USD 40 million",
+      "hindi": "USD 40 मिलियन",
+      "english": "USD 40 million"
+     },
+     {
+      "hinglish": "USD 50 million",
+      "hindi": "USD 50 मिलियन",
+      "english": "USD 50 million"
+     },
+     {
+      "hinglish": "USD 80 million",
+      "hindi": "USD 80 मिलियन",
+      "english": "USD 80 million"
+     }
+    ],
+    "answer_index": 2,
+    "explanation": {
+     "hinglish": "✓ IFC ka hissa USD 50 million hai.\n✗ USD 30 million: ye private sroton wali rupya funding hai.\n✗ USD 40 million: aadha hota, par IFC ka hissa aadhe se zyada hai.\n✗ USD 80 million: ye kul rakam hai, sirf IFC ki nahi.\n★ Extra: paisa micro aur small udyamon ke karz me lagega.",
+     "hindi": "✓ IFC का हिस्सा USD 50 मिलियन है।\n✗ USD 30 मिलियन: यह निजी स्रोतों वाली रुपया फंडिंग है।\n✗ USD 40 मिलियन: आधा होता, पर IFC का हिस्सा आधे से ज़्यादा है।\n✗ USD 80 मिलियन: यह कुल रकम है, सिर्फ़ IFC की नहीं।\n★ अतिरिक्त: पैसा सूक्ष्म और छोटे उद्यमों के कर्ज़ में लगेगा।",
+     "english": "✓ IFC's share is USD 50 million.\n✗ USD 30 million: that is the rupee funding from private sources.\n✗ USD 40 million: that would be half, but IFC's share is more than half.\n✗ USD 80 million: that is the total, not IFC's part alone.\n★ Extra: the money will fund micro and small enterprise lending."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-07",
+   "category": "markets-finance",
+   "headline": {
+    "hinglish": "NSEIX aur Singapore ki IIX ka samjhota, Orange Bonds ko badhava",
+    "hindi": "NSEIX और सिंगापुर की IIX का समझौता, Orange Bonds को बढ़ावा",
+    "english": "NSEIX and Singapore's IIX sign MoU to promote Orange Bonds"
+   },
+   "points": {
+    "hinglish": [
+     "GIFT City sthit NSE International Exchange aur Singapore ki Impact Investment Exchange ne 29 December 2026 ko samjhota kiya.",
+     "Maqsad Orange Bonds ki listing aur trading ke avsar banana hai, taaki mahila sashaktikaran aur jalvayu kaam ke liye paisa aaye.",
+     "NSEIX ne Orange Pledge par bhi hastakshar kiye; India Orange Summit ki yojana hai jisme NSEIX anchor partner hoga."
+    ],
+    "hindi": [
+     "GIFT City स्थित NSE International Exchange और सिंगापुर की Impact Investment Exchange ने 29 दिसंबर 2026 को समझौता किया।",
+     "मक़सद Orange Bonds की लिस्टिंग और ट्रेडिंग के अवसर बनाना है, ताकि महिला सशक्तिकरण और जलवायु काम के लिए पैसा आए।",
+     "NSEIX ने Orange Pledge पर भी हस्ताक्षर किए; India Orange Summit की योजना है जिसमें NSEIX एंकर पार्टनर होगा।"
+    ],
+    "english": [
+     "GIFT City-based NSE International Exchange and Singapore's Impact Investment Exchange signed an MoU on 29 December 2026.",
+     "The aim is to create listing and trading opportunities for Orange Bonds, channelling money to women's empowerment and climate action.",
+     "NSEIX also signed the Orange Pledge; an India Orange Summit is planned with NSEIX as anchor partner."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Orange Bond ke teen siddhant: mahilaon ke paksh me paisa lagana, netritva me vividhata, aur pardarshi reporting.",
+     "Twist: Orange Bond koi phal wala bond nahi — rang mahila sashaktikaran ka prateek hai, jaise Green Bond paryavaran ka.",
+     "NSEIX par pehle se USD 10 billion se zyada labelled bonds listed hain."
+    ],
+    "hindi": [
+     "Orange Bond के तीन सिद्धांत: महिलाओं के पक्ष में पैसा लगाना, नेतृत्व में विविधता, और पारदर्शी रिपोर्टिंग।",
+     "ट्विस्ट: Orange Bond कोई फल वाला बॉन्ड नहीं — रंग महिला सशक्तिकरण का प्रतीक है, जैसे Green Bond पर्यावरण का।",
+     "NSEIX पर पहले से USD 10 बिलियन से ज़्यादा लेबल्ड बॉन्ड सूचीबद्ध हैं।"
+    ],
+    "english": [
+     "Orange Bonds rest on three principles: gender-positive capital allocation, diversity in leadership, and transparent reporting.",
+     "Twist: an Orange Bond is not about the fruit — the colour stands for women's empowerment, as green stands for the environment.",
+     "NSEIX already has over USD 10 billion of labelled bonds listed."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: GIFT City ka IFSC Bharat ka antarrashtriya vittiya kendra hai; wahan ke exchange videshi mudra me kaam karte hain.",
+    "hindi": "स्थैतिक लिंक: GIFT City का IFSC भारत का अंतरराष्ट्रीय वित्तीय केंद्र है; वहाँ के एक्सचेंज विदेशी मुद्रा में काम करते हैं।",
+    "english": "Static link: GIFT City's IFSC is India's international financial centre; its exchanges operate in foreign currency."
+   },
+   "trick": {
+    "hinglish": "Narangi rang mahilaon ke naam — Orange Bond matlab mahila sashaktikaran ke liye paisa.",
+    "hindi": "नारंगी रंग महिलाओं के नाम — Orange Bond मतलब महिला सशक्तिकरण के लिए पैसा।",
+    "english": "Orange for women — an Orange Bond means money for women's empowerment."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "Orange Bonds mukhya roop se kis uddeshya ke liye paisa jutate hain?",
+     "hindi": "Orange Bonds मुख्य रूप से किस उद्देश्य के लिए पैसा जुटाते हैं?",
+     "english": "Orange Bonds mainly raise money for which purpose?"
+    },
+    "options": [
+     {
+      "hinglish": "Sadak aur pul banana",
+      "hindi": "सड़क और पुल बनाना",
+      "english": "Building roads and bridges"
+     },
+     {
+      "hinglish": "Mahila sashaktikaran aur jalvayu kaam",
+      "hindi": "महिला सशक्तिकरण और जलवायु काम",
+      "english": "Women's empowerment and climate action"
+     },
+     {
+      "hinglish": "Rakhsha upkaran kharidna",
+      "hindi": "रक्षा उपकरण खरीदना",
+      "english": "Buying defence equipment"
+     },
+     {
+      "hinglish": "Sona aayat karna",
+      "hindi": "सोना आयात करना",
+      "english": "Importing gold"
+     }
+    ],
+    "answer_index": 1,
+    "explanation": {
+     "hinglish": "✓ Orange Bond mahila sashaktikaran aur jalvayu kaam ke liye paisa jutata hai.\n✗ Sadak aur pul: ye buniyadi dhanche wale bond ka kaam hai.\n✗ Rakhsha upkaran: iska Orange Bond se lena-dena nahi.\n✗ Sona aayat: ye bhi alag vishay hai.\n★ Extra: samjhota GIFT City ke NSEIX aur Singapore ki IIX ke beech hua.",
+     "hindi": "✓ Orange Bond महिला सशक्तिकरण और जलवायु काम के लिए पैसा जुटाता है।\n✗ सड़क और पुल: यह बुनियादी ढाँचे वाले बॉन्ड का काम है।\n✗ रक्षा उपकरण: इसका Orange Bond से लेना-देना नहीं।\n✗ सोना आयात: यह भी अलग विषय है।\n★ अतिरिक्त: समझौता GIFT City के NSEIX और सिंगापुर की IIX के बीच हुआ।",
+     "english": "✓ Orange Bonds raise money for women's empowerment and climate action.\n✗ Roads and bridges: that is infrastructure-bond territory.\n✗ Defence equipment: unrelated to Orange Bonds.\n✗ Gold imports: also a different subject.\n★ Extra: the MoU is between GIFT City's NSEIX and Singapore's IIX."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-08",
+   "category": "economy-social-security",
+   "headline": {
+    "hinglish": "EPF prashasanik shulk 0.50% hi rahega, kam se kam ₹500 mahina",
+    "hindi": "EPF प्रशासनिक शुल्क 0.50% ही रहेगा, कम से कम ₹500 महीना",
+    "english": "EPF administrative charges stay at 0.50%, minimum ₹500 a month"
+   },
+   "points": {
+    "hinglish": [
+     "Kendriya sarkar ne EPF Scheme 2026 ke tahat niyokta ka prashasanik shulk vetan ka 0.50% tay kiya — dar purani wali hi hai, badhi nahi.",
+     "Kam se kam shulk: chalu pratishthan ke liye ₹500 mahina, bina yogdaan sadasya wale band pratishthan ke liye ₹75 mahina.",
+     "Adhisuchna 28 December 2026 ko jaari, 29 December ko Gazette me chhapi, par lagu 29 June 2026 se hai."
+    ],
+    "hindi": [
+     "केंद्रीय सरकार ने EPF Scheme 2026 के तहत नियोक्ता का प्रशासनिक शुल्क वेतन का 0.50% तय किया — दर पुरानी वाली ही है, बढ़ी नहीं।",
+     "कम से कम शुल्क: चालू प्रतिष्ठान के लिए ₹500 महीना, बिना योगदान सदस्य वाले बंद प्रतिष्ठान के लिए ₹75 महीना।",
+     "अधिसूचना 28 दिसंबर 2026 को जारी, 29 दिसंबर को Gazette में छपी, पर लागू 29 जून 2026 से है।"
+    ],
+    "english": [
+     "The Centre fixed employers' EPF administrative charges at 0.50% of wages under the EPF Scheme 2026 — the old rate is retained, not raised.",
+     "Minimum charges: ₹500 a month for functional establishments, ₹75 a month for non-functional ones with no contributory members.",
+     "The notification was issued on 28 December 2026 and gazetted on 29 December, but applies from 29 June 2026."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Twist: ye shulk karmchari ke PF se nahi katta — niyokta alag se deta hai, karmchari ka yogdaan vaisa hi rehta hai.",
+     "29 June 2026 wahi tareekh hai jab EPF Scheme 2026 Social Security Code 2020 ke tahat lagu hui, isliye pichhli tareekh se lagu hai.",
+     "2018 wali purani adhisuchna ki jagah ab ye nayi adhisuchna aayi hai, dar aur nyuntam rakam dono wahi rakhe gaye."
+    ],
+    "hindi": [
+     "ट्विस्ट: यह शुल्क कर्मचारी के PF से नहीं कटता — नियोक्ता अलग से देता है, कर्मचारी का योगदान वैसा ही रहता है।",
+     "29 जून 2026 वही तारीख़ है जब EPF Scheme 2026 Social Security Code 2020 के तहत लागू हुई, इसलिए पिछली तारीख़ से लागू है।",
+     "2018 वाली पुरानी अधिसूचना की जगह अब यह नई अधिसूचना आई है, दर और न्यूनतम रकम दोनों वही रखे गए।"
+    ],
+    "english": [
+     "Twist: this charge is not cut from the employee's PF — the employer pays it separately and employee contributions are unchanged.",
+     "29 June 2026 is when the EPF Scheme 2026 took effect under the Code on Social Security 2020, hence the retrospective date.",
+     "This notification replaces the 2018 one, keeping both the rate and the minimum amounts unchanged."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: EPFO sangathit kshetra ke karmchariyon ke bhavishya nidhi khate sambhalta hai; prashasanik shulk usi vyavastha ka kharcha hai.",
+    "hindi": "स्थैतिक लिंक: EPFO संगठित क्षेत्र के कर्मचारियों के भविष्य निधि खाते सँभालता है; प्रशासनिक शुल्क उसी व्यवस्था का ख़र्च है।",
+    "english": "Static link: EPFO manages provident fund accounts of organised-sector workers; administrative charges pay for running that system."
+   },
+   "trick": {
+    "hinglish": "Aadha pratishat, paanch sau kam se kam — 0.50 aur 500, dono me paanch yaad rakho.",
+    "hindi": "आधा प्रतिशत, पाँच सौ कम से कम — 0.50 और 500, दोनों में पाँच याद रखो।",
+    "english": "Half a percent, five hundred minimum — remember the five in both 0.50 and 500."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "Chalu pratishthan ke liye EPF prashasanik shulk kam se kam kitna hai?",
+     "hindi": "चालू प्रतिष्ठान के लिए EPF प्रशासनिक शुल्क कम से कम कितना है?",
+     "english": "What is the minimum EPF administrative charge for a functional establishment?"
+    },
+    "options": [
+     {
+      "hinglish": "₹75 mahina",
+      "hindi": "₹75 महीना",
+      "english": "₹75 a month"
+     },
+     {
+      "hinglish": "₹250 mahina",
+      "hindi": "₹250 महीना",
+      "english": "₹250 a month"
+     },
+     {
+      "hinglish": "₹500 mahina",
+      "hindi": "₹500 महीना",
+      "english": "₹500 a month"
+     },
+     {
+      "hinglish": "₹1,000 mahina",
+      "hindi": "₹1,000 महीना",
+      "english": "₹1,000 a month"
+     }
+    ],
+    "answer_index": 2,
+    "explanation": {
+     "hinglish": "✓ Chalu pratishthan ke liye kam se kam ₹500 mahina hai.\n✗ ₹75 mahina: ye bina yogdaan sadasya wale band pratishthan ke liye hai.\n✗ ₹250 mahina: aisi koi rakam tay nahi hui.\n✗ ₹1,000 mahina: ye tay rakam se dugna hai.\n★ Extra: dar vetan ka 0.50% hai aur 29 June 2026 se lagu hai.",
+     "hindi": "✓ चालू प्रतिष्ठान के लिए कम से कम ₹500 महीना है।\n✗ ₹75 महीना: यह बिना योगदान सदस्य वाले बंद प्रतिष्ठान के लिए है।\n✗ ₹250 महीना: ऐसी कोई रकम तय नहीं हुई।\n✗ ₹1,000 महीना: यह तय रकम से दुगना है।\n★ अतिरिक्त: दर वेतन का 0.50% है और 29 जून 2026 से लागू है।",
+     "english": "✓ The minimum for a functional establishment is ₹500 a month.\n✗ ₹75 a month: that is for non-functional establishments with no contributory members.\n✗ ₹250 a month: no such amount was fixed.\n✗ ₹1,000 a month: double the fixed amount.\n★ Extra: the rate is 0.50% of wages, effective 29 June 2026."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-09",
+   "category": "science-space",
+   "headline": {
+    "hinglish": "Gaganyaan G1 ka Orbital Module parikshan paas, launch 2027 ki pehli timahi me",
+    "hindi": "Gaganyaan G1 का Orbital Module परीक्षण पास, लॉन्च 2027 की पहली तिमाही में",
+    "english": "Gaganyaan G1 Orbital Module clears tests, launch in first quarter of 2027"
+   },
+   "points": {
+    "hinglish": [
+     "Gaganyaan ke pehle bina-manav mission G1 ke Orbital Module ne 27 December 2026 ko Bengaluru me paryavaran parikshan poore kiye.",
+     "Module par 450 se zyada sensor lage the aur use launch ke andaz se 1.48 guna zyada kampan par parkha gaya.",
+     "Ab module January 2027 me Sriharikota bheja jayega; G1 launch 2027 ki pehli timahi me lakshit hai."
+    ],
+    "hindi": [
+     "Gaganyaan के पहले बिना-मानव मिशन G1 के Orbital Module ने 27 दिसंबर 2026 को बेंगलुरु में पर्यावरण परीक्षण पूरे किए।",
+     "मॉड्यूल पर 450 से ज़्यादा सेंसर लगे थे और उसे लॉन्च के अंदाज़ से 1.48 गुना ज़्यादा कंपन पर परखा गया।",
+     "अब मॉड्यूल जनवरी 2027 में श्रीहरिकोटा भेजा जाएगा; G1 लॉन्च 2027 की पहली तिमाही में लक्षित है।"
+    ],
+    "english": [
+     "The Orbital Module for Gaganyaan's first uncrewed mission G1 completed environmental tests in Bengaluru on 27 December 2026.",
+     "The module carried over 450 sensors and was shaken at 1.48 times the vibration expected during launch.",
+     "The module will now go to Sriharikota in January 2027; the G1 launch is targeted for the first quarter of 2027."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Isse pehle Thermovac parikshan me module ko khaali jagah jaisi sthiti me garam-thanda karke parkha gaya tha.",
+     "Twist: G1 me manav nahi jayega — pehle bina-manav udaan se suraksha pakki hogi, phir manav mission aayega.",
+     "Sriharikota me parachute jodna, eendhan bharna aur antim jaanch ke baad module rocket se judega."
+    ],
+    "hindi": [
+     "इससे पहले Thermovac परीक्षण में मॉड्यूल को ख़ाली जगह जैसी स्थिति में गरम-ठंडा करके परखा गया था।",
+     "ट्विस्ट: G1 में मानव नहीं जाएगा — पहले बिना-मानव उड़ान से सुरक्षा पक्की होगी, फिर मानव मिशन आएगा।",
+     "श्रीहरिकोटा में पैराशूट जोड़ना, ईंधन भरना और अंतिम जाँच के बाद मॉड्यूल रॉकेट से जुड़ेगा।"
+    ],
+    "english": [
+     "Earlier, in Thermovac tests, the module was put through hot and cold cycles in vacuum-like conditions.",
+     "Twist: G1 carries no crew — safety is proven on uncrewed flights first, then comes the crewed mission.",
+     "At Sriharikota, parachutes will be fitted, propellant filled and final checks done before the module joins the rocket."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: Gaganyaan Bharat ka pehla manav antariksh mission hai; Orbital Module me Crew Module aur Service Module hote hain.",
+    "hindi": "स्थैतिक लिंक: Gaganyaan भारत का पहला मानव अंतरिक्ष मिशन है; Orbital Module में Crew Module और Service Module होते हैं।",
+    "english": "Static link: Gaganyaan is India's first human space mission; the Orbital Module contains the Crew Module and Service Module."
+   },
+   "trick": {
+    "hinglish": "G1 matlab pehli bina-manav kasauti — 450 sensor, dedh guna kampan, phir Sriharikota.",
+    "hindi": "G1 मतलब पहली बिना-मानव कसौटी — 450 सेंसर, डेढ़ गुना कंपन, फिर श्रीहरिकोटा।",
+    "english": "G1 is the first uncrewed test — 450 sensors, one-and-a-half times the shaking, then Sriharikota."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "Gaganyaan G1 mission ka launch kab lakshit hai?",
+     "hindi": "Gaganyaan G1 मिशन का लॉन्च कब लक्षित है?",
+     "english": "When is the Gaganyaan G1 launch targeted?"
+    },
+    "options": [
+     {
+      "hinglish": "2026 ki antim timahi",
+      "hindi": "2026 की अंतिम तिमाही",
+      "english": "Last quarter of 2026"
+     },
+     {
+      "hinglish": "2027 ki pehli timahi",
+      "hindi": "2027 की पहली तिमाही",
+      "english": "First quarter of 2027"
+     },
+     {
+      "hinglish": "2027 ki antim timahi",
+      "hindi": "2027 की अंतिम तिमाही",
+      "english": "Last quarter of 2027"
+     },
+     {
+      "hinglish": "2028 ki pehli timahi",
+      "hindi": "2028 की पहली तिमाही",
+      "english": "First quarter of 2028"
+     }
+    ],
+    "answer_index": 1,
+    "explanation": {
+     "hinglish": "✓ G1 launch 2027 ki pehli timahi me lakshit hai.\n✗ 2026 ki antim timahi: us samay parikshan chal rahe the.\n✗ 2027 ki antim timahi: lakshya isse pehle ka hai.\n✗ 2028 ki pehli timahi: manav mission ka samay iske aas-paas hai, G1 ka nahi.\n★ Extra: Orbital Module January 2027 me Sriharikota jayega.",
+     "hindi": "✓ G1 लॉन्च 2027 की पहली तिमाही में लक्षित है।\n✗ 2026 की अंतिम तिमाही: उस समय परीक्षण चल रहे थे।\n✗ 2027 की अंतिम तिमाही: लक्ष्य इससे पहले का है।\n✗ 2028 की पहली तिमाही: मानव मिशन का समय इसके आस-पास है, G1 का नहीं।\n★ अतिरिक्त: Orbital Module जनवरी 2027 में श्रीहरिकोटा जाएगा।",
+     "english": "✓ The G1 launch is targeted for the first quarter of 2027.\n✗ Last quarter of 2026: tests were still under way then.\n✗ Last quarter of 2027: the target is earlier than that.\n✗ First quarter of 2028: that is around the crewed mission, not G1.\n★ Extra: the Orbital Module goes to Sriharikota in January 2027."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-10",
+   "category": "defence",
+   "headline": {
+    "hinglish": "Parakram aur Prashast: Coast Guard ke pehle AI wale fast patrol jahaz launch",
+    "hindi": "Parakram और Prashast: Coast Guard के पहले AI वाले तेज़ गश्ती जहाज़ लॉन्च",
+    "english": "Parakram and Prashast: Coast Guard's first AI-equipped fast patrol vessels launched"
+   },
+   "points": {
+    "hinglish": [
+     "Mazagon Dock ne 29 December 2026 ko Mumbai me Indian Coast Guard ke liye Parakram aur Prashast naam ke do fast patrol jahaz launch kiye.",
+     "Ye 14 jahazon ki shrinkhala ke pehle do hain; dono ki delivery 2027 me hogi.",
+     "Ye Coast Guard ke pehle fast patrol jahaz hain jinme desh me bana AI aadharit predictive maintenance system hai."
+    ],
+    "hindi": [
+     "Mazagon Dock ने 29 दिसंबर 2026 को मुंबई में Indian Coast Guard के लिए Parakram और Prashast नाम के दो तेज़ गश्ती जहाज़ लॉन्च किए।",
+     "ये 14 जहाज़ों की श्रृंखला के पहले दो हैं; दोनों की डिलीवरी 2027 में होगी।",
+     "ये Coast Guard के पहले तेज़ गश्ती जहाज़ हैं जिनमें देश में बना AI आधारित predictive maintenance system है।"
+    ],
+    "english": [
+     "Mazagon Dock launched two fast patrol vessels, Parakram and Prashast, for the Indian Coast Guard in Mumbai on 29 December 2026.",
+     "They are the first two of a 14-vessel series; both will be delivered in 2027.",
+     "They are the Coast Guard's first fast patrol vessels with an indigenously developed AI-based predictive maintenance system."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Har jahaz 55 metre lamba hai, raftaar 33 knots se zyada, aur isme 42 Coast Guard karmi reh sakte hain.",
+     "Kaam: tat gasht, machhli kshetra ki raksha, taskari aur samudri dakaiti rokna, khoj-bachav.",
+     "Twist: AI yahan hathiyar nahi chalata — machine ki kharabi pehle bata deta hai taaki jahaz band na pade."
+    ],
+    "hindi": [
+     "हर जहाज़ 55 मीटर लंबा है, रफ़्तार 33 knots से ज़्यादा, और इसमें 42 Coast Guard कर्मी रह सकते हैं।",
+     "काम: तट गश्त, मत्स्य क्षेत्र की रक्षा, तस्करी और समुद्री डकैती रोकना, खोज-बचाव।",
+     "ट्विस्ट: AI यहाँ हथियार नहीं चलाता — मशीन की ख़राबी पहले बता देता है ताकि जहाज़ बंद न पड़े।"
+    ],
+    "english": [
+     "Each vessel is 55 metres long, exceeds 33 knots, and carries 42 Coast Guard personnel.",
+     "Their work: coastal patrol, fisheries protection, anti-smuggling and anti-piracy, and search and rescue.",
+     "Twist: the AI does not fire weapons — it warns of machinery faults early so the vessel does not break down."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: Indian Coast Guard Bharat ke samudri kshetra aur tat ki suraksha karta hai; Mazagon Dock Mumbai ka sarkari jahaz-nirman kendra hai.",
+    "hindi": "स्थैतिक लिंक: Indian Coast Guard भारत के समुद्री क्षेत्र और तट की सुरक्षा करता है; Mazagon Dock मुंबई का सरकारी जहाज़-निर्माण केंद्र है।",
+    "english": "Static link: the Indian Coast Guard guards India's maritime zones and coast; Mazagon Dock is Mumbai's state-owned shipbuilder."
+   },
+   "trick": {
+    "hinglish": "Parakram-Prashast, dono P — pehle do jahaz, AI se machine ki pehredari.",
+    "hindi": "Parakram-Prashast, दोनों P — पहले दो जहाज़, AI से मशीन की पहरेदारी।",
+    "english": "Parakram-Prashast, both with P — the first two vessels, AI watching over the machinery."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "Parakram aur Prashast kis shrinkhala ke pehle jahaz hain?",
+     "hindi": "Parakram और Prashast किस श्रृंखला के पहले जहाज़ हैं?",
+     "english": "Parakram and Prashast are the first vessels of which series?"
+    },
+    "options": [
+     {
+      "hinglish": "8 fast patrol jahaz",
+      "hindi": "8 तेज़ गश्ती जहाज़",
+      "english": "8 fast patrol vessels"
+     },
+     {
+      "hinglish": "10 fast patrol jahaz",
+      "hindi": "10 तेज़ गश्ती जहाज़",
+      "english": "10 fast patrol vessels"
+     },
+     {
+      "hinglish": "14 fast patrol jahaz",
+      "hindi": "14 तेज़ गश्ती जहाज़",
+      "english": "14 fast patrol vessels"
+     },
+     {
+      "hinglish": "16 fast patrol jahaz",
+      "hindi": "16 तेज़ गश्ती जहाज़",
+      "english": "16 fast patrol vessels"
+     }
+    ],
+    "answer_index": 2,
+    "explanation": {
+     "hinglish": "✓ Ye 14 fast patrol jahazon ki shrinkhala ke pehle do hain.\n✗ 8 jahaz: ye kisi aur purani shrinkhala ki sankhya hai.\n✗ 10 jahaz: sankhya isse kam hai.\n✗ 16 jahaz: sankhya isse zyada hai.\n★ Extra: dono jahaz 2027 me Coast Guard ko milenge.",
+     "hindi": "✓ ये 14 तेज़ गश्ती जहाज़ों की श्रृंखला के पहले दो हैं।\n✗ 8 जहाज़: यह किसी और पुरानी श्रृंखला की संख्या है।\n✗ 10 जहाज़: संख्या इससे कम है।\n✗ 16 जहाज़: संख्या इससे ज़्यादा है।\n★ अतिरिक्त: दोनों जहाज़ 2027 में Coast Guard को मिलेंगे।",
+     "english": "✓ They are the first two of a 14 fast patrol vessel series.\n✗ 8 vessels: that is the size of another, older series.\n✗ 10 vessels: fewer than the actual series.\n✗ 16 vessels: more than the actual series.\n★ Extra: both vessels will be delivered to the Coast Guard in 2027."
     }
    }
   }
