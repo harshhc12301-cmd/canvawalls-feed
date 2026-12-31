@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "2026-12-31-01",
+   "category": "rbi-economy",
+   "headline": {
+    "hinglish": "November GST collection ₹2.16 lakh crore",
+    "hindi": "नवंबर GST संग्रह ₹2.16 लाख करोड़",
+    "english": "November GST collection ₹2.16 lakh crore"
+   },
+   "points": {
+    "hinglish": [
+     "November ka gross GST collection ₹2.16 lakh crore raha, 1 December 2026 ko jaari hua.",
+     "Ye pichle saal se 27.2% zyada tha."
+    ],
+    "hindi": [
+     "नवंबर का सकल GST संग्रह ₹2.16 लाख करोड़ रहा, 1 दिसंबर 2026 को जारी हुआ।",
+     "यह पिछले साल से 27.2% ज़्यादा था।"
+    ],
+    "english": [
+     "November gross GST collection was ₹2.16 lakh crore, reported on 1 December 2026.",
+     "It was 27.2% higher than a year earlier."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "GST gantavya-aadharit kar hai: rajasv us rajya ko jata hai jahan vastu ya seva ka upbhog hota hai, jahan banti hai wahan nahi.",
+     "October se twist: November sangrah ₹2.16 lakh crore October ke ₹2.31 lakh crore se kam tha, par uski saalana vriddhi 27.2% October ki 22.9% se zyada thi.",
+     "Sanrachna yaad: rajya ke andar supply = CGST + SGST, rajyon ke beech supply aur import = IGST."
+    ],
+    "hindi": [
+     "GST गंतव्य-आधारित कर है: राजस्व उस राज्य को जाता है जहाँ वस्तु या सेवा का उपभोग होता है, जहाँ बनती है वहाँ नहीं।",
+     "अक्टूबर से ट्विस्ट: नवंबर संग्रह ₹2.16 लाख करोड़ अक्टूबर के ₹2.31 लाख करोड़ से कम था, पर उसकी सालाना वृद्धि 27.2% अक्टूबर की 22.9% से ज़्यादा थी।",
+     "संरचना याद: राज्य के अंदर आपूर्ति = CGST + SGST, राज्यों के बीच आपूर्ति और आयात = IGST।"
+    ],
+    "english": [
+     "GST is a destination-based tax: revenue goes to the state where goods or services are consumed, not where they are produced.",
+     "Twist with October: November collection ₹2.16 lakh crore was lower than October's ₹2.31 lakh crore, but its yearly growth 27.2% was higher than October's 22.9%.",
+     "Structure recall: intra-state supply = CGST + SGST, inter-state supply and imports = IGST."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: GST destination-based apratyaksh kar hai — kar usi rajya ko jata hai jahan upbhog hota hai.",
+    "hindi": "स्थैतिक लिंक: GST गंतव्य-आधारित अप्रत्यक्ष कर है — कर उसी राज्य को जाता है जहाँ उपभोग होता है।",
+    "english": "Static link: GST is a destination-based indirect tax — tax goes to the state where goods are consumed."
+   },
+   "trick": {
+    "hinglish": "November GST 2.16 October ke 2.31 ke baad 'sweet sixteen' — rakam chhoti, vriddhi tez.",
+    "hindi": "नवंबर GST 2.16 अक्टूबर के 2.31 के बाद 'स्वीट सिक्सटीन' — रकम छोटी, वृद्धि तेज़।",
+    "english": "November GST 2.16 is 'sweet sixteen' after October's 2.31 — smaller amount, faster growth."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "November 2026 gross GST collection was:",
+     "hindi": "नवंबर 2026 में सकल GST संग्रह था:",
+     "english": "November 2026 gross GST collection was:"
+    },
+    "options": [
+     {
+      "hinglish": "₹2.06 lakh crore",
+      "hindi": "₹2.06 lakh crore",
+      "english": "₹2.06 lakh crore"
+     },
+     {
+      "hinglish": "₹2.31 lakh crore",
+      "hindi": "₹2.31 lakh crore",
+      "english": "₹2.31 lakh crore"
+     },
+     {
+      "hinglish": "₹2.26 lakh crore",
+      "hindi": "₹2.26 lakh crore",
+      "english": "₹2.26 lakh crore"
+     },
+     {
+      "hinglish": "₹2.16 lakh crore",
+      "hindi": "₹2.16 lakh crore",
+      "english": "₹2.16 lakh crore"
+     }
+    ],
+    "answer_index": 3,
+    "explanation": {
+     "hinglish": "✓ November gross GST ₹2.16 lakh crore tha, 27.2% zyada.\n✗ ₹2.06 lakh crore: yahan sahi nahi — November gross GST ₹2.16 lakh crore tha, 27.2% zyada.\n✗ ₹2.31 lakh crore: yahan sahi nahi — November gross GST ₹2.16 lakh crore tha, 27.2% zyada.\n✗ ₹2.26 lakh crore: yahan sahi nahi — November gross GST ₹2.16 lakh crore tha, 27.2% zyada.",
+     "hindi": "✓ नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।\n✗ ₹2.06 lakh crore: यहाँ सही नहीं — नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।\n✗ ₹2.31 lakh crore: यहाँ सही नहीं — नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।\n✗ ₹2.26 lakh crore: यहाँ सही नहीं — नवंबर सकल GST ₹2.16 लाख करोड़ था, 27.2% ज़्यादा।",
+     "english": "✓ November gross GST was ₹2.16 lakh crore, up 27.2%.\n✗ ₹2.06 lakh crore: not correct here — November gross GST was ₹2.16 lakh crore, up 27.2%.\n✗ ₹2.31 lakh crore: not correct here — November gross GST was ₹2.16 lakh crore, up 27.2%.\n✗ ₹2.26 lakh crore: not correct here — November gross GST was ₹2.16 lakh crore, up 27.2%."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-02",
+   "category": "banking-finance",
+   "headline": {
+    "hinglish": "November me UPI: 24.7 billion transaction",
+    "hindi": "नवंबर में UPI: 24.7 अरब लेन-देन",
+    "english": "UPI in November: 24.7 billion transactions"
+   },
+   "points": {
+    "hinglish": [
+     "November 2026 me UPI par 24.7 billion transaction hue.",
+     "Inki keemat ₹31.12 lakh crore thi."
+    ],
+    "hindi": [
+     "नवंबर 2026 में UPI पर 24.7 अरब लेन-देन हुए।",
+     "इनका मूल्य ₹31.12 लाख करोड़ था।"
+    ],
+    "english": [
+     "UPI did 24.7 billion transactions in November 2026.",
+     "Their value was ₹31.12 lakh crore."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "November UPI October ke record se gira: transaction 25.47 billion se 24.7 billion aur keemat ₹31.53 lakh crore se ₹31.12 lakh crore ho gayi.",
+     "UPI chalane wali NPCI ka HQ Mumbai hai aur ye 2008 me RBI aur Indian Banks' Association ne banayi thi.",
+     "Twist: 24.7 billion me ginti hai, ₹31.12 lakh crore keemat hai — inhe ulta karna jaal hai."
+    ],
+    "hindi": [
+     "नवंबर UPI अक्टूबर के रिकॉर्ड से गिरा: लेन-देन 25.47 अरब से 24.7 अरब और मूल्य ₹31.53 लाख करोड़ से ₹31.12 लाख करोड़ हो गया।",
+     "UPI चलाने वाली NPCI का मुख्यालय मुंबई है और यह 2008 में RBI और Indian Banks' Association ने बनाई थी।",
+     "ट्विस्ट: 24.7 अरब में गिनती है, ₹31.12 लाख करोड़ मूल्य है — इन्हें उल्टा करना जाल है।"
+    ],
+    "english": [
+     "November UPI slipped from October's record: transactions fell from 25.47 billion to 24.7 billion and value from ₹31.53 lakh crore to ₹31.12 lakh crore.",
+     "NPCI, which runs UPI, is headquartered in Mumbai and was set up in 2008 by RBI and the Indian Banks' Association.",
+     "Twist: 24.7 is the count in billions, ₹31.12 lakh crore is the value — swapping them is the trap."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: UPI chalane wale NPCI ka HQ Mumbai me hai.",
+    "hindi": "स्थैतिक लिंक: UPI चलाने वाले NPCI का मुख्यालय मुंबई में है।",
+    "english": "Static link: NPCI, which runs UPI, has its headquarters in Mumbai."
+   },
+   "trick": {
+    "hinglish": "25-billion ki party ke baad November UPI 24.7 par thanda pada — record rekha se bas neeche.",
+    "hindi": "25-अरब की पार्टी के बाद नवंबर UPI 24.7 पर ठंडा पड़ा — रिकॉर्ड रेखा से बस नीचे।",
+    "english": "After the 25-billion party, November UPI cooled to 24.7 — just below the record line."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "UPI transactions in November 2026 were worth:",
+     "hindi": "नवंबर 2026 में UPI लेन-देन का मूल्य था:",
+     "english": "UPI transactions in November 2026 were worth:"
+    },
+    "options": [
+     {
+      "hinglish": "₹30.12 lakh crore",
+      "hindi": "₹30.12 lakh crore",
+      "english": "₹30.12 lakh crore"
+     },
+     {
+      "hinglish": "₹31.53 lakh crore",
+      "hindi": "₹31.53 lakh crore",
+      "english": "₹31.53 lakh crore"
+     },
+     {
+      "hinglish": "₹31.12 lakh crore",
+      "hindi": "₹31.12 lakh crore",
+      "english": "₹31.12 lakh crore"
+     },
+     {
+      "hinglish": "₹32.12 lakh crore",
+      "hindi": "₹32.12 lakh crore",
+      "english": "₹32.12 lakh crore"
+     }
+    ],
+    "answer_index": 2,
+    "explanation": {
+     "hinglish": "✓ November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.\n✗ ₹30.12 lakh crore: yahan sahi nahi — November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.\n✗ ₹31.53 lakh crore: yahan sahi nahi — November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.\n✗ ₹32.12 lakh crore: yahan sahi nahi — November UPI keemat ₹31.12 lakh crore thi, 24.7 billion transaction se.",
+     "hindi": "✓ नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।\n✗ ₹30.12 lakh crore: यहाँ सही नहीं — नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।\n✗ ₹31.53 lakh crore: यहाँ सही नहीं — नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।\n✗ ₹32.12 lakh crore: यहाँ सही नहीं — नवंबर UPI मूल्य ₹31.12 लाख करोड़ था, 24.7 अरब लेन-देन से।",
+     "english": "✓ November UPI value was ₹31.12 lakh crore from 24.7 billion transactions.\n✗ ₹30.12 lakh crore: not correct here — November UPI value was ₹31.12 lakh crore from 24.7 billion transactions.\n✗ ₹31.53 lakh crore: not correct here — November UPI value was ₹31.12 lakh crore from 24.7 billion transactions.\n✗ ₹32.12 lakh crore: not correct here — November UPI value was ₹31.12 lakh crore from 24.7 billion transactions."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-03",
+   "category": "rbi-economy",
+   "headline": {
+    "hinglish": "RBI ne repo rate 6.00% kiya",
+    "hindi": "RBI ने रेपो दर 6.00% की",
+    "english": "RBI hikes repo rate to 6.00%"
+   },
+   "points": {
+    "hinglish": [
+     "4 December 2026 ko RBI ki 64th MPC ne repo rate 50 basis point badhakar 6.00% kiya, vote 5-1 raha.",
+     "SDF rate 5.75% hua; MSF aur Bank Rate 6.25% hue.",
+     "Rukh calibrated tightening ka ho gaya."
+    ],
+    "hindi": [
+     "4 दिसंबर 2026 को RBI की 64वीं MPC ने रेपो दर 50 आधार अंक बढ़ाकर 6.00% की, मत 5-1 रहा।",
+     "SDF दर 5.75% हुई; MSF और बैंक दर 6.25% हुईं।",
+     "रुख कैलिब्रेटेड सख़्ती का हो गया।"
+    ],
+    "english": [
+     "On 4 December 2026, RBI's 64th MPC raised the repo rate by 50 basis points to 6.00%, by a 5-1 vote.",
+     "SDF rate became 5.75%; MSF and Bank Rate became 6.25%.",
+     "The stance changed to calibrated tightening."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Repo dar 5.50% se badhkar 6.00% hui; 50 basis point = 0.50 pratishat ank, aur vote 5-1 raha.",
+     "Corridor twist: SDF 5.75% farsh hai (bank adhishesh RBI ke paas rakhte hain), MSF aur Bank Rate 6.25% chhat hain — repo beech me hai.",
+     "MPC me chhah sadasya hain, teen RBI se aur teen sarkar dwara niyukt; rukh calibrated tightening ho gaya."
+    ],
+    "hindi": [
+     "रेपो दर 5.50% से बढ़कर 6.00% हुई; 50 आधार अंक = 0.50 प्रतिशत अंक, और वोट 5-1 रहा।",
+     "कॉरिडोर ट्विस्ट: SDF 5.75% फ़र्श है (बैंक अधिशेष RBI के पास रखते हैं), MSF और बैंक दर 6.25% छत हैं — रेपो बीच में है।",
+     "MPC में छह सदस्य हैं, तीन RBI से और तीन सरकार द्वारा नियुक्त; रुख़ कैलिब्रेटेड टाइटनिंग हो गया।"
+    ],
+    "english": [
+     "The repo rate rose from 5.50% to 6.00%; 50 basis points = 0.50 percentage point, and the vote was 5-1.",
+     "Corridor twist: SDF 5.75% is the floor (banks park surplus with RBI), MSF and Bank Rate 6.25% are the ceiling — repo sits in the middle.",
+     "The MPC has six members, three from RBI and three appointed by the government; the stance moved to calibrated tightening."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: MPC me 6 sadasya hote hain aur wahi repo rate tay karti hai; repo par RBI bankon ko udhaar deta hai.",
+    "hindi": "स्थैतिक लिंक: MPC में 6 सदस्य होते हैं और वही रेपो दर तय करती है; रेपो पर RBI बैंकों को उधार देता है।",
+    "english": "Static link: The MPC has 6 members and decides the repo rate; repo is the rate at which RBI lends to banks."
+   },
+   "trick": {
+    "hinglish": "Repo gol 6 par pahuncha — neeche farsh 5.75, upar chhat 6.25, sandwich ki tarah.",
+    "hindi": "रेपो गोल 6 पर पहुँचा — नीचे फ़र्श 5.75, ऊपर छत 6.25, सैंडविच की तरह।",
+    "english": "Repo reached a round 6 — floor 5.75 below, ceiling 6.25 above, like a sandwich."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "After the December 2026 MPC decision, the repo rate stood at:",
+     "hindi": "दिसंबर 2026 MPC फ़ैसले के बाद रेपो दर थी:",
+     "english": "After the December 2026 MPC decision, the repo rate stood at:"
+    },
+    "options": [
+     {
+      "hinglish": "6.25%",
+      "hindi": "6.25%",
+      "english": "6.25%"
+     },
+     {
+      "hinglish": "5.50%",
+      "hindi": "5.50%",
+      "english": "5.50%"
+     },
+     {
+      "hinglish": "6.00%",
+      "hindi": "6.00%",
+      "english": "6.00%"
+     },
+     {
+      "hinglish": "5.75%",
+      "hindi": "5.75%",
+      "english": "5.75%"
+     }
+    ],
+    "answer_index": 2,
+    "explanation": {
+     "hinglish": "✓ Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.\n✗ 6.25%: yahan sahi nahi — Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.\n✗ 5.50%: yahan sahi nahi — Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.\n✗ 5.75%: yahan sahi nahi — Repo 50 bps badhkar 6.00% hua; 5.75% SDF aur 6.25% MSF/Bank Rate hai.",
+     "hindi": "✓ रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।\n✗ 6.25%: यहाँ सही नहीं — रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।\n✗ 5.50%: यहाँ सही नहीं — रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।\n✗ 5.75%: यहाँ सही नहीं — रेपो 50 आधार अंक बढ़कर 6.00% हुआ; 5.75% SDF और 6.25% MSF/बैंक दर है।",
+     "english": "✓ Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate.\n✗ 6.25%: not correct here — Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate.\n✗ 5.50%: not correct here — Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate.\n✗ 5.75%: not correct here — Repo was raised 50 bps to 6.00%; 5.75% is SDF and 6.25% is MSF/Bank Rate."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-04",
+   "category": "summits",
+   "headline": {
+    "hinglish": "21st G20 Summit Miami me",
+    "hindi": "21वाँ G20 शिखर सम्मेलन मियामी में",
+    "english": "21st G20 Summit in Miami"
+   },
+   "points": {
+    "hinglish": [
+     "21st G20 Summit 14-15 December 2026 ko Miami me hua.",
+     "Isme Doral Declaration apnaya gaya.",
+     "2027 ki G20 adhyakshata UK ke paas hogi."
+    ],
+    "hindi": [
+     "21वाँ G20 शिखर सम्मेलन 14-15 दिसंबर 2026 को मियामी में हुआ।",
+     "इसमें डोरल घोषणा अपनाई गई।",
+     "2027 की G20 अध्यक्षता UK के पास होगी।"
+    ],
+    "english": [
+     "The 21st G20 Summit was held on 14-15 December 2026 in Miami.",
+     "It adopted the Doral Declaration.",
+     "The 2027 G20 presidency will be held by the UK."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "G20 me 19 desh aur European Union aur African Union hain — naam ke bawjud kul 21 sadasya; African Union Bharat ki 2023 adhyakshata me juda.",
+     "G20 1999 me bana aur iska sthayi sachivalaya nahi hai; ghumti adhyakshata agenda tay karti hai.",
+     "Twist shrinkhala: Miami me 21ve Shikhar Sammelan ne Doral Declaration apnaya, aur 2027 adhyakshata UK ko jayegi — mezbaan shahar, ghoshna aur agla adhyaksh teen alag jawab hain."
+    ],
+    "hindi": [
+     "G20 में 19 देश और यूरोपीय संघ व अफ़्रीकी संघ हैं — नाम के बावजूद कुल 21 सदस्य; अफ़्रीकी संघ भारत की 2023 अध्यक्षता में जुड़ा।",
+     "G20 1999 में बना और इसका स्थायी सचिवालय नहीं है; घूमती अध्यक्षता एजेंडा तय करती है।",
+     "ट्विस्ट शृंखला: मियामी में 21वें शिखर सम्मेलन ने डोरल घोषणा अपनाई, और 2027 अध्यक्षता UK को जाएगी — मेज़बान शहर, घोषणा और अगला अध्यक्ष तीन अलग जवाब हैं।"
+    ],
+    "english": [
+     "G20 has 19 countries plus the European Union and the African Union — 21 members in all, despite the name; the African Union joined during India's 2023 presidency.",
+     "G20 was founded in 1999 and has no permanent secretariat; the rotating presidency sets the agenda.",
+     "Twist chain: 21st Summit in Miami adopted the Doral Declaration, and the 2027 presidency goes to the UK — host city, declaration and next president are three separate answers."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: G20 1999 me bana tha; Bharat 2023 me iska adhyaksh raha.",
+    "hindi": "स्थैतिक लिंक: G20 1999 में बना था; भारत 2023 में इसका अध्यक्ष रहा।",
+    "english": "Static link: G20 was founded in 1999; India held its presidency in 2023."
+   },
+   "trick": {
+    "hinglish": "Miami se Doral se UK — jagah, kagaz, agla adhyaksh, isi kram me.",
+    "hindi": "मियामी से डोरल से UK — जगह, कागज़, अगला अध्यक्ष, इसी क्रम में।",
+    "english": "Miami to Doral to UK — place, paper, next president, in that order."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "The 2027 G20 presidency will be held by:",
+     "hindi": "2027 की G20 अध्यक्षता किसके पास होगी?",
+     "english": "The 2027 G20 presidency will be held by:"
+    },
+    "options": [
+     {
+      "hinglish": "USA",
+      "hindi": "USA",
+      "english": "USA"
+     },
+     {
+      "hinglish": "India",
+      "hindi": "India",
+      "english": "India"
+     },
+     {
+      "hinglish": "Brazil",
+      "hindi": "Brazil",
+      "english": "Brazil"
+     },
+     {
+      "hinglish": "UK",
+      "hindi": "UK",
+      "english": "UK"
+     }
+    ],
+    "answer_index": 3,
+    "explanation": {
+     "hinglish": "✓ 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.\n✗ USA: yahan sahi nahi — 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.\n✗ India: yahan sahi nahi — 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.\n✗ Brazil: yahan sahi nahi — 2027 G20 adhyakshata UK ke paas hogi; Miami me Doral Declaration apnaya gaya.",
+     "hindi": "✓ 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।\n✗ USA: यहाँ सही नहीं — 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।\n✗ India: यहाँ सही नहीं — 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।\n✗ Brazil: यहाँ सही नहीं — 2027 G20 अध्यक्षता UK के पास होगी; मियामी में डोरल घोषणा अपनाई गई।",
+     "english": "✓ The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration.\n✗ USA: not correct here — The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration.\n✗ India: not correct here — The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration.\n✗ Brazil: not correct here — The UK holds the 2027 G20 presidency; Miami adopted the Doral Declaration."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-05",
+   "category": "banking-finance",
+   "headline": {
+    "hinglish": "RBI Trend & Progress: GNPA 1.5% par",
+    "hindi": "RBI ट्रेंड एंड प्रोग्रेस: GNPA 1.5% पर",
+    "english": "RBI Trend & Progress: GNPA down to 1.5%"
+   },
+   "points": {
+    "hinglish": [
+     "RBI ki Trend & Progress report (28 December 2026) me scheduled commercial bankon ka GNPA March 2026 me 1.7% aur September 2026 me 1.5% raha.",
+     "CRAR March 2026 me 17.7% aur September 2026 me 17.6% raha."
+    ],
+    "hindi": [
+     "RBI की ट्रेंड एंड प्रोग्रेस रिपोर्ट (28 दिसंबर 2026) में अनुसूचित वाणिज्यिक बैंकों का GNPA मार्च 2026 में 1.7% और सितंबर 2026 में 1.5% रहा।",
+     "CRAR मार्च 2026 में 17.7% और सितंबर 2026 में 17.6% रहा।"
+    ],
+    "english": [
+     "RBI's Trend & Progress report (28 December 2026) put scheduled commercial banks' GNPA at 1.7% in March 2026 and 1.5% in September 2026.",
+     "CRAR was 17.7% in March 2026 and 17.6% in September 2026."
+    ]
+   },
+   "detail": {
+    "hinglish": [
+     "Report Banking Regulation Act, 1949 ki Dhara 36(2) ke antargat jaari hoti hai aur vanijyik bank, sahkari bank aur NBFC ko cover karti hai.",
+     "GNPA matlab gross non-performing assets — 90 din se zyada overdue karz; September 2026 me 1.5% ko kai dashkon ka sabse kam kaha gaya.",
+     "CRAR twist: nyuntam CRAR 9% hai, capital conservation buffer ke saath 11.5% — 17.6% par bank dono se kaafi upar the."
+    ],
+    "hindi": [
+     "रिपोर्ट Banking Regulation Act, 1949 की धारा 36(2) के अंतर्गत जारी होती है और वाणिज्यिक बैंक, सहकारी बैंक व NBFC को कवर करती है।",
+     "GNPA मतलब सकल गैर-निष्पादित परिसंपत्तियाँ — 90 दिन से ज़्यादा अतिदेय ऋण; सितंबर 2026 में 1.5% को कई दशकों का सबसे कम कहा गया।",
+     "CRAR ट्विस्ट: न्यूनतम CRAR 9% है, पूँजी संरक्षण बफ़र के साथ 11.5% — 17.6% पर बैंक दोनों से काफ़ी ऊपर थे।"
+    ],
+    "english": [
+     "The report is released under Section 36(2) of the Banking Regulation Act, 1949 and covers commercial banks, co-operative banks and NBFCs.",
+     "GNPA means gross non-performing assets — loans overdue for more than 90 days; 1.5% in September 2026 was called a multi-decadal low.",
+     "CRAR twist: minimum CRAR is 9%, or 11.5% with the capital conservation buffer — banks at 17.6% were well above both."
+    ]
+   },
+   "static_link": {
+    "hinglish": "Static link: Trend & Progress of Banking in India RBI ki banking kshetra par saalana report hai.",
+    "hindi": "स्थैतिक लिंक: ट्रेंड एंड प्रोग्रेस ऑफ़ बैंकिंग इन इंडिया RBI की बैंकिंग क्षेत्र पर सालाना रिपोर्ट है।",
+    "english": "Static link: Trend & Progress of Banking in India is RBI's annual report on the banking sector."
+   },
+   "trick": {
+    "hinglish": "Bure karz ghatkar 1.5, poonji 17.6 par unchi — bura-karz aankda chhota, suraksha aankda bada.",
+    "hindi": "बुरे ऋण घटकर 1.5, पूँजी 17.6 पर ऊँची — बुरा-ऋण आँकड़ा छोटा, सुरक्षा आँकड़ा बड़ा।",
+    "english": "Bad loans down to 1.5, capital up at 17.6 — small bad-loan number, big safety number."
+   },
+   "mcq": {
+    "question": {
+     "hinglish": "Scheduled commercial banks' GNPA in September 2026 was:",
+     "hindi": "सितंबर 2026 में अनुसूचित वाणिज्यिक बैंकों का GNPA था:",
+     "english": "Scheduled commercial banks' GNPA in September 2026 was:"
+    },
+    "options": [
+     {
+      "hinglish": "1.85%",
+      "hindi": "1.85%",
+      "english": "1.85%"
+     },
+     {
+      "hinglish": "1.7%",
+      "hindi": "1.7%",
+      "english": "1.7%"
+     },
+     {
+      "hinglish": "2.5%",
+      "hindi": "2.5%",
+      "english": "2.5%"
+     },
+     {
+      "hinglish": "1.5%",
+      "hindi": "1.5%",
+      "english": "1.5%"
+     }
+    ],
+    "answer_index": 3,
+    "explanation": {
+     "hinglish": "✓ GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.\n✗ 1.85%: yahan sahi nahi — GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.\n✗ 1.7%: yahan sahi nahi — GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.\n✗ 2.5%: yahan sahi nahi — GNPA September 2026 tak 1.5% ho gaya, March 2026 me 1.7% tha.",
+     "hindi": "✓ GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।\n✗ 1.85%: यहाँ सही नहीं — GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।\n✗ 1.7%: यहाँ सही नहीं — GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।\n✗ 2.5%: यहाँ सही नहीं — GNPA सितंबर 2026 तक 1.5% हो गया, मार्च 2026 में 1.7% था।",
+     "english": "✓ GNPA fell to 1.5% by September 2026, from 1.7% in March 2026.\n✗ 1.85%: not correct here — GNPA fell to 1.5% by September 2026, from 1.7% in March 2026.\n✗ 1.7%: not correct here — GNPA fell to 1.5% by September 2026, from 1.7% in March 2026.\n✗ 2.5%: not correct here — GNPA fell to 1.5% by September 2026, from 1.7% in March 2026."
+    }
+   }
+  }
+ ]
+}
