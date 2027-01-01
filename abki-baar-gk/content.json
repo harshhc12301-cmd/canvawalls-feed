@@ -1087,6 +1087,268 @@
     "hg": "KCC yaad trick 5-3-2-4: ₹5 lakh rin seema, ₹3 lakh byaj labh seema, ₹2 lakh sirf-sambaddh up-seema aur bina garanti, samay par 4% prabhavi.",
     "hi": "KCC याद ट्रिक 5-3-2-4: ₹5 लाख ऋण सीमा, ₹3 लाख ब्याज लाभ सीमा, ₹2 लाख सिर्फ़-संबद्ध उप-सीमा और बिना गारंटी, समय पर 4% प्रभावी।"
    }
+  },
+  {
+   "category": {
+    "en": "Government Scheme",
+    "hg": "Sarkari Yojana",
+    "hi": "सरकारी योजना"
+   },
+   "date": "2027-01-01",
+   "id": "modified-udan-udan-2-0",
+   "intro": {
+    "en": "Ten years after UDAN began, its modified version puts ₹28,840 crore into new airports, helipads and support for small routes so ordinary citizens can fly.",
+    "hg": "UDAN shuru hone ke das saal baad, iska modified roop naye airport, helipad aur chhote route ki madad me ₹28,840 crore lagata hai taaki aam nagrik ud sake.",
+    "hi": "UDAN शुरू होने के दस साल बाद, इसका संशोधित रूप नए हवाई अड्डों, हेलीपैडों और छोटे रूटों की मदद में ₹28,840 करोड़ लगाता है ताकि आम नागरिक उड़ सके।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ ₹28,840 crore over 10 years, FY 2026-27 to FY 2035-36, through central budgetary support.",
+      "✗ ₹12,159 crore: that is only the component for developing 100 airports.",
+      "✗ FY 2016-17 to 2025-26: that is roughly the original UDAN decade, not Modified UDAN.",
+      "✗ ₹10,043 crore: that is only the Viability Gap Funding part for airlines.",
+      "★ Extra: the scheme also funds 200 helipads and O&M support for about 441 aerodromes."
+     ],
+     "hg": [
+      "✓ ₹28,840 crore, 10 saal me, FY 2026-27 se FY 2035-36 tak, kendriya budget madad se.",
+      "✗ ₹12,159 crore: ye sirf 100 airport banane wala hissa hai.",
+      "✗ FY 2016-17 se 2025-26: ye lagbhag asli UDAN ka dashak hai, Modified UDAN ka nahi.",
+      "✗ ₹10,043 crore: ye sirf airlineon ke liye Viability Gap Funding wala hissa hai.",
+      "★ Extra: yojana me 200 helipad aur lagbhag 441 aerodrome ki O&M madad bhi hai."
+     ],
+     "hi": [
+      "✓ ₹28,840 करोड़, 10 साल में, वित्त वर्ष 2026-27 से 2035-36 तक, केंद्रीय बजट मदद से।",
+      "✗ ₹12,159 करोड़: यह सिर्फ़ 100 हवाई अड्डे बनाने वाला हिस्सा है।",
+      "✗ वित्त वर्ष 2016-17 से 2025-26: यह लगभग असली UDAN का दशक है, संशोधित UDAN का नहीं।",
+      "✗ ₹10,043 करोड़: यह सिर्फ़ एयरलाइनों के लिए वायबिलिटी गैप फ़ंडिंग वाला हिस्सा है।",
+      "★ अतिरिक्त: योजना में 200 हेलीपैड और लगभग 441 एयरोड्रोम की O&M मदद भी है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹28,840 crore — FY 2026-27 to FY 2035-36",
+      "hg": "₹28,840 crore — FY 2026-27 se FY 2035-36",
+      "hi": "₹28,840 करोड़ — वित्त वर्ष 2026-27 से 2035-36"
+     },
+     {
+      "en": "₹12,159 crore — FY 2026-27 to FY 2035-36",
+      "hg": "₹12,159 crore — FY 2026-27 se FY 2035-36",
+      "hi": "₹12,159 करोड़ — वित्त वर्ष 2026-27 से 2035-36"
+     },
+     {
+      "en": "₹28,840 crore — FY 2016-17 to FY 2025-26",
+      "hg": "₹28,840 crore — FY 2016-17 se FY 2025-26",
+      "hi": "₹28,840 करोड़ — वित्त वर्ष 2016-17 से 2025-26"
+     },
+     {
+      "en": "₹10,043 crore — 5 years",
+      "hg": "₹10,043 crore — 5 saal",
+      "hi": "₹10,043 करोड़ — 5 साल"
+     }
+    ],
+    "question": {
+     "en": "What is the total outlay and period of the Modified UDAN scheme?",
+     "hg": "Modified UDAN yojana ki kul rakam aur samay kya hai?",
+     "hi": "संशोधित UDAN योजना की कुल रकम और समय क्या है?"
+    }
+   },
+   "order": 3,
+   "sections": [
+    {
+     "label": {
+      "en": "Original UDAN",
+      "hg": "Asli UDAN",
+      "hi": "असली UDAN"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "UDAN full form",
+        "hg": "UDAN ka poora naam",
+        "hi": "UDAN का पूरा नाम"
+       },
+       "value": {
+        "en": "Ude Desh ka Aam Nagrik (Regional Connectivity Scheme)",
+        "hg": "Ude Desh ka Aam Nagrik (Regional Connectivity Scheme)",
+        "hi": "उड़े देश का आम नागरिक (क्षेत्रीय संपर्क योजना)"
+       }
+      },
+      {
+       "name": {
+        "en": "Launched",
+        "hg": "Shuru kab hui",
+        "hi": "शुरू कब हुई"
+       },
+       "value": {
+        "en": "21 October 2016",
+        "hg": "21 October 2016",
+        "hi": "21 अक्टूबर 2016"
+       }
+      },
+      {
+       "name": {
+        "en": "First flight",
+        "hg": "Pehli udaan",
+        "hi": "पहली उड़ान"
+       },
+       "value": {
+        "en": "Shimla–Delhi, 27 April 2017",
+        "hg": "Shimla–Delhi, 27 April 2017",
+        "hi": "शिमला–दिल्ली, 27 अप्रैल 2017"
+       }
+      },
+      {
+       "name": {
+        "en": "Ministry",
+        "hg": "Mantralaya",
+        "hi": "मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Civil Aviation",
+        "hg": "Nagrik Uddayan Mantralaya",
+        "hi": "नागरिक उड्डयन मंत्रालय"
+       }
+      },
+      {
+       "name": {
+        "en": "Progress by 25 March 2026",
+        "hg": "25 March 2026 tak pragati",
+        "hi": "25 मार्च 2026 तक प्रगति"
+       },
+       "value": {
+        "en": "663 routes across 95 airports, heliports and water aerodromes; over 163 lakh passengers",
+        "hg": "95 airport, heliport aur water aerodrome par 663 route; 163 lakh se zyada yaatri",
+        "hi": "95 हवाई अड्डों, हेलीपोर्टों और वॉटर एयरोड्रोम पर 663 रूट; 163 लाख से ज़्यादा यात्री"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Modified UDAN",
+      "hg": "Modified UDAN",
+      "hi": "संशोधित UDAN"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Approved",
+        "hg": "Manzoori",
+        "hi": "मंज़ूरी"
+       },
+       "value": {
+        "en": "Union Cabinet, March 2026; launched 4 July 2026",
+        "hg": "Kendriya Cabinet, March 2026; shuruaat 4 July 2026",
+        "hi": "केंद्रीय मंत्रिमंडल, मार्च 2026; शुरुआत 4 जुलाई 2026"
+       }
+      },
+      {
+       "name": {
+        "en": "Period and outlay",
+        "hg": "Samay aur rakam",
+        "hi": "समय और रकम"
+       },
+       "value": {
+        "en": "10 years, FY 2026-27 to FY 2035-36; ₹28,840 crore",
+        "hg": "10 saal, FY 2026-27 se FY 2035-36; ₹28,840 crore",
+        "hi": "10 साल, वित्त वर्ष 2026-27 से 2035-36; ₹28,840 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "New airports",
+        "hg": "Naye airport",
+        "hi": "नए हवाई अड्डे"
+       },
+       "value": {
+        "en": "100 from existing unserved airstrips — ₹12,159 crore",
+        "hg": "Maujooda bina-seva wali pattiyon se 100 — ₹12,159 crore",
+        "hi": "मौजूदा बिना-सेवा वाली पट्टियों से 100 — ₹12,159 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "Modern helipads",
+        "hg": "Aadhunik helipad",
+        "hi": "आधुनिक हेलीपैड"
+       },
+       "value": {
+        "en": "200 in hilly, remote, island and aspirational regions — ₹3,661 crore",
+        "hg": "Pahaadi, door-daraaz, dweep aur aakankshi kshetra me 200 — ₹3,661 crore",
+        "hi": "पहाड़ी, दूर-दराज़, द्वीप और आकांक्षी क्षेत्रों में 200 — ₹3,661 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "Operation and maintenance support",
+        "hg": "Sanchaalan aur rakh-rakhaav madad",
+        "hi": "संचालन और रखरखाव मदद"
+       },
+       "value": {
+        "en": "About 441 aerodromes for 3 years — ₹2,577 crore",
+        "hg": "Lagbhag 441 aerodrome ko 3 saal — ₹2,577 crore",
+        "hi": "लगभग 441 एयरोड्रोम को 3 साल — ₹2,577 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "Viability Gap Funding (VGF)",
+        "hg": "Viability Gap Funding (VGF)",
+        "hi": "वायबिलिटी गैप फ़ंडिंग (VGF)"
+       },
+       "value": {
+        "en": "₹10,043 crore support for airline operators over 10 years",
+        "hg": "10 saal me airline operatoron ko ₹10,043 crore ki madad",
+        "hi": "10 साल में एयरलाइन ऑपरेटरों को ₹10,043 करोड़ की मदद"
+       }
+      },
+      {
+       "name": {
+        "en": "Indigenous aircraft",
+        "hg": "Desi vimaan",
+        "hi": "देसी विमान"
+       },
+       "value": {
+        "en": "2 HAL Dhruv helicopters for Pawan Hans, 2 HAL Dornier aircraft for Alliance Air",
+        "hg": "Pawan Hans ke liye 2 HAL Dhruv helicopter, Alliance Air ke liye 2 HAL Dornier vimaan",
+        "hi": "पवन हंस के लिए 2 HAL ध्रुव हेलीकॉप्टर, अलायंस एयर के लिए 2 HAL डॉर्नियर विमान"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "UDAN = Ude Desh ka Aam Nagrik, launched 21 October 2016; first flight Shimla–Delhi on 27 April 2017.",
+     "Modified UDAN: ₹28,840 crore over FY 2026-27 to FY 2035-36.",
+     "Big pieces: 100 airports (₹12,159 crore), 200 helipads (₹3,661 crore), VGF ₹10,043 crore.",
+     "By 25 March 2026, UDAN had 663 routes across 95 aerodromes and over 163 lakh passengers."
+    ],
+    "hg": [
+     "UDAN = Ude Desh ka Aam Nagrik, shuruaat 21 October 2016; pehli udaan Shimla–Delhi 27 April 2017 ko.",
+     "Modified UDAN: FY 2026-27 se FY 2035-36 tak ₹28,840 crore.",
+     "Bade hisse: 100 airport (₹12,159 crore), 200 helipad (₹3,661 crore), VGF ₹10,043 crore.",
+     "25 March 2026 tak UDAN ke 95 aerodrome par 663 route aur 163 lakh se zyada yaatri ho chuke the."
+    ],
+    "hi": [
+     "UDAN = उड़े देश का आम नागरिक, शुरुआत 21 अक्टूबर 2016; पहली उड़ान शिमला–दिल्ली 27 अप्रैल 2017 को।",
+     "संशोधित UDAN: वित्त वर्ष 2026-27 से 2035-36 तक ₹28,840 करोड़।",
+     "बड़े हिस्से: 100 हवाई अड्डे (₹12,159 करोड़), 200 हेलीपैड (₹3,661 करोड़), VGF ₹10,043 करोड़।",
+     "25 मार्च 2026 तक UDAN के 95 एयरोड्रोम पर 663 रूट और 163 लाख से ज़्यादा यात्री हो चुके थे।"
+    ]
+   },
+   "title": {
+    "en": "Modified UDAN (UDAN 2.0) — ₹28,840 Crore for Regional Flying",
+    "hg": "Modified UDAN (UDAN 2.0) — Kshetriya Udaan ke liye ₹28,840 Crore",
+    "hi": "संशोधित UDAN (UDAN 2.0) — क्षेत्रीय उड़ान के लिए ₹28,840 करोड़"
+   },
+   "trick": {
+    "en": "100 airports, 200 helipads, ₹28,840 crore, 10 years — Modified UDAN in one line.",
+    "hg": "100 airport, 200 helipad, ₹28,840 crore, 10 saal — Modified UDAN ek line me.",
+    "hi": "100 हवाई अड्डे, 200 हेलीपैड, ₹28,840 करोड़, 10 साल — संशोधित UDAN एक लाइन में।"
+   }
   }
  ],
  "static": [
@@ -5048,7 +5310,7 @@
      "hi": "विंबलडन 2026 में पुरुष एकल खिताब किसने जीता?"
     }
    },
-   "order": 6,
+   "order": 5,
    "sections": [
     {
      "label": {
@@ -5280,7 +5542,7 @@
      "hi": "ग्वालियर दूरसंचार विनिर्माण क्षेत्र के चरण-I बुनियादी ढाँचे के लिए भारत सरकार कितनी वित्तीय सहायता दे रही है?"
     }
    },
-   "order": 7,
+   "order": 6,
    "sections": [
     {
      "label": {
@@ -5608,7 +5870,7 @@
      "hi": "प्रस्तावित UPI MDR ढाँचे के तहत ₹10,000 के व्यापारी भुगतान पर MDR कितना होगा?"
     }
    },
-   "order": 8,
+   "order": 7,
    "sections": [
     {
      "label": {
@@ -5869,8 +6131,2092 @@
     "hg": "40 bps = 16+12+8+4. Essential yaad: R-T-I-F-A = Railway, Telecom, Insurance, Fuel, Agri.",
     "hi": "40 bps = 16+12+8+4। आवश्यक याद: R-T-I-F-A = रेलवे, टेलीकॉम, बीमा, ईंधन, कृषि।"
    }
+  },
+  {
+   "category": {
+    "en": "Economy",
+    "hg": "Economy",
+    "hi": "अर्थव्यवस्था"
+   },
+   "date": "2027-01-01",
+   "id": "manufacturing-pmi-nov-2026",
+   "intro": {
+    "en": "Factory activity expanded at its fastest pace in nine months in November 2026. The trap: October's reading was 54.7, not 55.3 — 55.3 was only the market forecast.",
+    "hg": "November 2026 me factory gatividhi nau mahine ki sabse tez raftaar se badhi. Jaal ye hai: October ka aankda 54.7 tha, 55.3 nahi — 55.3 sirf bazaar ka anumaan tha.",
+    "hi": "नवंबर 2026 में फ़ैक्टरी गतिविधि नौ महीने की सबसे तेज़ रफ़्तार से बढ़ी। जाल यह है: अक्टूबर का आँकड़ा 54.7 था, 55.3 नहीं — 55.3 सिर्फ़ बाज़ार का अनुमान था।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ 54.7: October 2026 final reading; November rose one point to 55.7.",
+      "✗ 55.3: that was the market forecast for November, not October's actual figure.",
+      "✗ 55.1: that was September 2026.",
+      "✗ 52.8: that was August 2026, the weakest of these months.",
+      "★ Extra: November's flash estimate was 56.0, final came at 55.7 — still a nine-month high."
+     ],
+     "hg": [
+      "✓ 54.7: October 2026 ka final aankda; November me ek ank badhkar 55.7 hua.",
+      "✗ 55.3: ye November ke liye bazaar ka anumaan tha, October ka asal aankda nahi.",
+      "✗ 55.1: ye September 2026 ka tha.",
+      "✗ 52.8: ye August 2026 ka tha, in mahino me sabse kamzor.",
+      "★ Extra: November ka flash anumaan 56.0 tha, final 55.7 aaya — phir bhi nau mahine ka sabse uncha."
+     ],
+     "hi": [
+      "✓ 54.7: अक्टूबर 2026 का अंतिम आँकड़ा; नवंबर में एक अंक बढ़कर 55.7 हुआ।",
+      "✗ 55.3: यह नवंबर के लिए बाज़ार का अनुमान था, अक्टूबर का असली आँकड़ा नहीं।",
+      "✗ 55.1: यह सितंबर 2026 का था।",
+      "✗ 52.8: यह अगस्त 2026 का था, इन महीनों में सबसे कमज़ोर।",
+      "★ अतिरिक्त: नवंबर का फ़्लैश अनुमान 56.0 था, अंतिम 55.7 आया — फिर भी नौ महीने का सबसे ऊँचा।"
+     ]
+    },
+    "options": [
+     {
+      "en": "55.3",
+      "hg": "55.3",
+      "hi": "55.3"
+     },
+     {
+      "en": "55.1",
+      "hg": "55.1",
+      "hi": "55.1"
+     },
+     {
+      "en": "54.7",
+      "hg": "54.7",
+      "hi": "54.7"
+     },
+     {
+      "en": "52.8",
+      "hg": "52.8",
+      "hi": "52.8"
+     }
+    ],
+    "question": {
+     "en": "What was India's Manufacturing PMI in October 2026, just before it rose to 55.7 in November?",
+     "hg": "November me 55.7 hone se pehle, October 2026 me India ka Manufacturing PMI kitna tha?",
+     "hi": "नवंबर में 55.7 होने से पहले, अक्टूबर 2026 में भारत का विनिर्माण PMI कितना था?"
+    }
+   },
+   "order": 8,
+   "sections": [
+    {
+     "label": {
+      "en": "Key figures",
+      "hg": "Mukhya aankde",
+      "hi": "मुख्य आँकड़े"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "November 2026 PMI",
+        "hg": "November 2026 PMI",
+        "hi": "नवंबर 2026 PMI"
+       },
+       "value": {
+        "en": "55.7",
+        "hg": "55.7",
+        "hi": "55.7"
+       }
+      },
+      {
+       "name": {
+        "en": "October 2026 PMI",
+        "hg": "October 2026 PMI",
+        "hi": "अक्टूबर 2026 PMI"
+       },
+       "value": {
+        "en": "54.7",
+        "hg": "54.7",
+        "hi": "54.7"
+       }
+      },
+      {
+       "name": {
+        "en": "September 2026 PMI",
+        "hg": "September 2026 PMI",
+        "hi": "सितंबर 2026 PMI"
+       },
+       "value": {
+        "en": "55.1",
+        "hg": "55.1",
+        "hi": "55.1"
+       }
+      },
+      {
+       "name": {
+        "en": "August 2026 PMI",
+        "hg": "August 2026 PMI",
+        "hi": "अगस्त 2026 PMI"
+       },
+       "value": {
+        "en": "52.8",
+        "hg": "52.8",
+        "hi": "52.8"
+       }
+      },
+      {
+       "name": {
+        "en": "July 2026 PMI",
+        "hg": "July 2026 PMI",
+        "hi": "जुलाई 2026 PMI"
+       },
+       "value": {
+        "en": "53.5",
+        "hg": "53.5",
+        "hi": "53.5"
+       }
+      },
+      {
+       "name": {
+        "en": "Highest since",
+        "hg": "Sabse uncha kab se",
+        "hi": "सबसे ऊँचा कब से"
+       },
+       "value": {
+        "en": "February 2026 (56.9) — nine-month high",
+        "hg": "February 2026 (56.9) — nau mahine ka sabse uncha",
+        "hi": "फ़रवरी 2026 (56.9) — नौ महीने का सबसे ऊँचा"
+       }
+      },
+      {
+       "name": {
+        "en": "Flash (preliminary) estimate",
+        "hg": "Flash (shuruaati) anumaan",
+        "hi": "फ़्लैश (शुरुआती) अनुमान"
+       },
+       "value": {
+        "en": "56.0",
+        "hg": "56.0",
+        "hi": "56.0"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "What PMI means",
+      "hg": "PMI ka matlab",
+      "hi": "PMI का मतलब"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Full form",
+        "hg": "Poora naam",
+        "hi": "पूरा नाम"
+       },
+       "value": {
+        "en": "Purchasing Managers' Index",
+        "hg": "Purchasing Managers' Index",
+        "hi": "परचेज़िंग मैनेजर्स इंडेक्स"
+       }
+      },
+      {
+       "name": {
+        "en": "Compiled by",
+        "hg": "Taiyaar karne wala",
+        "hi": "तैयार करने वाला"
+       },
+       "value": {
+        "en": "S&P Global (HSBC India Manufacturing PMI)",
+        "hg": "S&P Global (HSBC India Manufacturing PMI)",
+        "hi": "S&P Global (HSBC भारत विनिर्माण PMI)"
+       }
+      },
+      {
+       "name": {
+        "en": "Above 50",
+        "hg": "50 se upar",
+        "hi": "50 से ऊपर"
+       },
+       "value": {
+        "en": "Expansion / growth",
+        "hg": "Vistaar / badhotri",
+        "hi": "विस्तार / बढ़ोतरी"
+       }
+      },
+      {
+       "name": {
+        "en": "Exactly 50",
+        "hg": "Bilkul 50",
+        "hi": "बिल्कुल 50"
+       },
+       "value": {
+        "en": "No change",
+        "hg": "Koi badlaav nahi",
+        "hi": "कोई बदलाव नहीं"
+       }
+      },
+      {
+       "name": {
+        "en": "Below 50",
+        "hg": "50 se neeche",
+        "hi": "50 से नीचे"
+       },
+       "value": {
+        "en": "Contraction / decline",
+        "hg": "Sikudan / girawat",
+        "hi": "सिकुड़न / गिरावट"
+       }
+      },
+      {
+       "name": {
+        "en": "November drivers",
+        "hg": "November ki wajah",
+        "hi": "नवंबर की वजह"
+       },
+       "value": {
+        "en": "Stronger new orders, higher output, faster hiring",
+        "hg": "Zyada naye order, zyada utpaadan, tez bharti",
+        "hi": "ज़्यादा नए ऑर्डर, ज़्यादा उत्पादन, तेज़ भर्ती"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "November 2026 Manufacturing PMI: 55.7, a nine-month high.",
+     "October 2026 was 54.7 — 55.3 was only the forecast, a classic trap.",
+     "PMI above 50 means expansion; below 50 means contraction.",
+     "Compiled by S&P Global from a survey of about 400 manufacturers."
+    ],
+    "hg": [
+     "November 2026 Manufacturing PMI: 55.7, nau mahine ka sabse uncha.",
+     "October 2026 me 54.7 tha — 55.3 sirf anumaan tha, yahi jaal hai.",
+     "PMI 50 se upar matlab vistaar; 50 se neeche matlab sikudan.",
+     "S&P Global lagbhag 400 nirmaataon ke survey se taiyaar karta hai."
+    ],
+    "hi": [
+     "नवंबर 2026 विनिर्माण PMI: 55.7, नौ महीने का सबसे ऊँचा।",
+     "अक्टूबर 2026 में 54.7 था — 55.3 सिर्फ़ अनुमान था, यही जाल है।",
+     "PMI 50 से ऊपर मतलब विस्तार; 50 से नीचे मतलब सिकुड़न।",
+     "S&P Global लगभग 400 निर्माताओं के सर्वे से तैयार करता है।"
+    ]
+   },
+   "title": {
+    "en": "India Manufacturing PMI — 55.7 in November 2026",
+    "hg": "India Manufacturing PMI — November 2026 me 55.7",
+    "hi": "भारत विनिर्माण PMI — नवंबर 2026 में 55.7"
+   },
+   "trick": {
+    "en": "55.7 in November, 54.7 in October — both end in 7, November is one full point higher.",
+    "hg": "November 55.7, October 54.7 — dono ke ant me 7, November poora ek ank upar.",
+    "hi": "नवंबर 55.7, अक्टूबर 54.7 — दोनों के अंत में 7, नवंबर पूरा एक अंक ऊपर।"
+   }
+  },
+  {
+   "category": {
+    "en": "Energy",
+    "hg": "Energy",
+    "hi": "ऊर्जा"
+   },
+   "date": "2027-01-01",
+   "id": "shanti-act-bassi-nuclear-project",
+   "intro": {
+    "en": "Land acquisition has begun at Bassi in Neemuch district for a 2,800 MW nuclear plant — the first project taken up after the SHANTI Act, 2025 opened the sector to licensed private participation.",
+    "hg": "Neemuch jile ke Bassi me 2,800 MW nuclear plant ke liye zameen adhigrahan shuru ho gaya hai — SHANTI Act, 2025 ke baad liya gaya ye pehla project hai, jisne is kshetra ko license wale private bhaagidaron ke liye khola.",
+    "hi": "नीमच ज़िले के बस्सी में 2,800 MW परमाणु संयंत्र के लिए भूमि अधिग्रहण शुरू हो गया है — SHANTI अधिनियम, 2025 के बाद ली गई यह पहली परियोजना है, जिसने इस क्षेत्र को लाइसेंस वाले निजी भागीदारों के लिए खोला।"
+   },
+   "mcq": {
+    "answer_index": 3,
+    "explanation": {
+     "en": [
+      "✓ NTPC Parmanu Urja Nigam Limited: NTPC's nuclear subsidiary is developing Bassi's 2,800 MW plant.",
+      "✗ NPCIL: it is developing Chutka (1,400 MW) in Mandla, not Bassi.",
+      "✗ ASHVINI: the NPCIL–NTPC joint venture is behind Mahi-Banswara in Rajasthan.",
+      "✗ Department of Atomic Energy directly: the developer here is NTPC's subsidiary.",
+      "★ Extra: Bassi, Chutka and Mahi-Banswara together show the three models — NTPC alone, NPCIL alone, and joint venture."
+     ],
+     "hg": [
+      "✓ NTPC Parmanu Urja Nigam Limited: NTPC ki nuclear subsidiary Bassi ka 2,800 MW plant bana rahi hai.",
+      "✗ NPCIL: ye Mandla me Chutka (1,400 MW) bana raha hai, Bassi nahi.",
+      "✗ ASHVINI: NPCIL–NTPC joint venture Rajasthan ke Mahi-Banswara ke peeche hai.",
+      "✗ Department of Atomic Energy seedha: yahan banane wala NTPC ki subsidiary hai.",
+      "★ Extra: Bassi, Chutka aur Mahi-Banswara teeno model dikhate hain — NTPC akela, NPCIL akela, aur joint venture."
+     ],
+     "hi": [
+      "✓ NTPC परमाणु ऊर्जा निगम लिमिटेड: NTPC की परमाणु सहायक कंपनी बस्सी का 2,800 MW संयंत्र बना रही है।",
+      "✗ NPCIL: यह मंडला में चुटका (1,400 MW) बना रहा है, बस्सी नहीं।",
+      "✗ ASHVINI: NPCIL–NTPC संयुक्त उपक्रम राजस्थान के माही-बांसवाड़ा के पीछे है।",
+      "✗ परमाणु ऊर्जा विभाग सीधे: यहाँ बनाने वाला NTPC की सहायक कंपनी है।",
+      "★ अतिरिक्त: बस्सी, चुटका और माही-बांसवाड़ा तीनों मॉडल दिखाते हैं — NTPC अकेला, NPCIL अकेला, और संयुक्त उपक्रम।"
+     ]
+    },
+    "options": [
+     {
+      "en": "NPCIL",
+      "hg": "NPCIL",
+      "hi": "एनपीसीआईएल अकेले"
+     },
+     {
+      "en": "ASHVINI (NPCIL–NTPC joint venture)",
+      "hg": "ASHVINI (NPCIL–NTPC joint venture)",
+      "hi": "अश्विनी (एनपीसीआईएल–एनटीपीसी संयुक्त उद्यम)"
+     },
+     {
+      "en": "Department of Atomic Energy directly",
+      "hg": "Department of Atomic Energy directly",
+      "hi": "परमाणु ऊर्जा विभाग सीधे"
+     },
+     {
+      "en": "NTPC Parmanu Urja Nigam Limited",
+      "hg": "NTPC Parmanu Urja Nigam Limited",
+      "hi": "एनटीपीसी परमाणु ऊर्जा निगम लिमिटेड"
+     }
+    ],
+    "question": {
+     "en": "The Bassi nuclear project, the first under the SHANTI Act, is being developed by which organisation?",
+     "hg": "SHANTI Act ke tahat pehla Bassi nuclear project kaunsi sanstha bana rahi hai?",
+     "hi": "SHANTI अधिनियम के तहत पहली बस्सी परमाणु परियोजना कौन-सी संस्था बना रही है?"
+    }
+   },
+   "order": 9,
+   "sections": [
+    {
+     "label": {
+      "en": "Bassi project",
+      "hg": "Bassi project",
+      "hi": "बस्सी परियोजना"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Location",
+        "hg": "Jagah",
+        "hi": "जगह"
+       },
+       "value": {
+        "en": "Bassi village, Rampura tehsil, Neemuch district, Madhya Pradesh",
+        "hg": "Bassi gaon, Rampura tehsil, Neemuch jila, Madhya Pradesh",
+        "hi": "बस्सी गाँव, रामपुरा तहसील, नीमच ज़िला, मध्य प्रदेश"
+       }
+      },
+      {
+       "name": {
+        "en": "Developer",
+        "hg": "Banane wala",
+        "hi": "बनाने वाला"
+       },
+       "value": {
+        "en": "NTPC, through NTPC Parmanu Urja Nigam Limited",
+        "hg": "NTPC, apni NTPC Parmanu Urja Nigam Limited ke through",
+        "hi": "NTPC, अपनी NTPC परमाणु ऊर्जा निगम लिमिटेड के माध्यम से"
+       }
+      },
+      {
+       "name": {
+        "en": "Proposed capacity",
+        "hg": "Prastaavit kshamata",
+        "hi": "प्रस्तावित क्षमता"
+       },
+       "value": {
+        "en": "2,800 MW",
+        "hg": "2,800 MW",
+        "hi": "2,800 MW"
+       }
+      },
+      {
+       "name": {
+        "en": "Reactors",
+        "hg": "Reactor",
+        "hi": "रिएक्टर"
+       },
+       "value": {
+        "en": "4 × 700 MW indigenous Pressurised Heavy Water Reactors (PHWR)",
+        "hg": "4 × 700 MW desi Pressurised Heavy Water Reactor (PHWR)",
+        "hi": "4 × 700 MW देसी प्रेशराइज़्ड हेवी वॉटर रिएक्टर (PHWR)"
+       }
+      },
+      {
+       "name": {
+        "en": "Water source",
+        "hg": "Paani ka srot",
+        "hi": "पानी का स्रोत"
+       },
+       "value": {
+        "en": "Gandhi Sagar Reservoir on the Chambal River",
+        "hg": "Chambal nadi par Gandhi Sagar jalaashay",
+        "hi": "चंबल नदी पर गांधी सागर जलाशय"
+       }
+      },
+      {
+       "name": {
+        "en": "Present step",
+        "hg": "Abhi ka kadam",
+        "hi": "अभी का कदम"
+       },
+       "value": {
+        "en": "Land acquisition through Social Impact Assessment under the RFCTLARR Act, 2013",
+        "hg": "RFCTLARR Act, 2013 ke tahat Social Impact Assessment se zameen adhigrahan",
+        "hi": "RFCTLARR अधिनियम, 2013 के तहत सामाजिक प्रभाव आकलन से भूमि अधिग्रहण"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "SHANTI Act and related projects",
+      "hg": "SHANTI Act aur jude project",
+      "hi": "SHANTI अधिनियम और जुड़ी परियोजनाएँ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "SHANTI full form",
+        "hg": "SHANTI ka poora naam",
+        "hi": "SHANTI का पूरा नाम"
+       },
+       "value": {
+        "en": "Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act, 2025",
+        "hg": "Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act, 2025",
+        "hi": "सस्टेनेबल हार्नेसिंग एंड एडवांसमेंट ऑफ़ न्यूक्लियर एनर्जी फ़ॉर ट्रांसफ़ॉर्मिंग इंडिया अधिनियम, 2025"
+       }
+      },
+      {
+       "name": {
+        "en": "Replaces",
+        "hg": "Kis ki jagah liya",
+        "hi": "किसकी जगह लिया"
+       },
+       "value": {
+        "en": "Atomic Energy Act, 1962 and Civil Liability for Nuclear Damage Act, 2010",
+        "hg": "Atomic Energy Act, 1962 aur Civil Liability for Nuclear Damage Act, 2010",
+        "hi": "परमाणु ऊर्जा अधिनियम, 1962 और परमाणु क्षति नागरिक दायित्व अधिनियम, 2010"
+       }
+      },
+      {
+       "name": {
+        "en": "What it opens",
+        "hg": "Kya kholta hai",
+        "hi": "क्या खोलता है"
+       },
+       "value": {
+        "en": "Nuclear sector to licensed private companies and joint ventures",
+        "hg": "Nuclear kshetra license wali private companiyon aur joint venture ke liye",
+        "hi": "परमाणु क्षेत्र लाइसेंस वाली निजी कंपनियों और संयुक्त उपक्रमों के लिए"
+       }
+      },
+      {
+       "name": {
+        "en": "Chutka project",
+        "hg": "Chutka project",
+        "hi": "चुटका परियोजना"
+       },
+       "value": {
+        "en": "Mandla district, MP — 1,400 MW (2 × 700 MW), NPCIL; land acquisition also under way",
+        "hg": "Mandla jila, MP — 1,400 MW (2 × 700 MW), NPCIL; zameen adhigrahan bhi jaari",
+        "hi": "मंडला ज़िला, MP — 1,400 MW (2 × 700 MW), NPCIL; भूमि अधिग्रहण भी जारी"
+       }
+      },
+      {
+       "name": {
+        "en": "Mahi-Banswara project",
+        "hg": "Mahi-Banswara project",
+        "hi": "माही-बांसवाड़ा परियोजना"
+       },
+       "value": {
+        "en": "Rajasthan — 2,800 MW (4 × 700 MW) by ASHVINI, the NPCIL–NTPC joint venture",
+        "hg": "Rajasthan — 2,800 MW (4 × 700 MW), ASHVINI (NPCIL–NTPC joint venture) dwara",
+        "hi": "राजस्थान — 2,800 MW (4 × 700 MW), ASHVINI (NPCIL–NTPC संयुक्त उपक्रम) द्वारा"
+       }
+      },
+      {
+       "name": {
+        "en": "India's nuclear target",
+        "hg": "India ka nuclear lakshya",
+        "hi": "भारत का परमाणु लक्ष्य"
+       },
+       "value": {
+        "en": "100 GW by 2047",
+        "hg": "2047 tak 100 GW",
+        "hi": "2047 तक 100 GW"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Bassi (Neemuch, MP) is the first nuclear project taken up under the SHANTI Act, 2025.",
+     "Capacity 2,800 MW = 4 × 700 MW PHWRs, developed by NTPC — not NPCIL.",
+     "Water from Gandhi Sagar Reservoir on the Chambal.",
+     "SHANTI Act replaced the 1962 and 2010 Acts; national target is 100 GW by 2047."
+    ],
+    "hg": [
+     "Bassi (Neemuch, MP) SHANTI Act, 2025 ke tahat liya gaya pehla nuclear project hai.",
+     "Kshamata 2,800 MW = 4 × 700 MW PHWR, banane wala NTPC hai — NPCIL nahi.",
+     "Paani Chambal par Gandhi Sagar jalaashay se milega.",
+     "SHANTI Act ne 1962 aur 2010 ke Act ki jagah li; lakshya 2047 tak 100 GW hai."
+    ],
+    "hi": [
+     "बस्सी (नीमच, MP) SHANTI अधिनियम, 2025 के तहत ली गई पहली परमाणु परियोजना है।",
+     "क्षमता 2,800 MW = 4 × 700 MW PHWR, बनाने वाला NTPC है — NPCIL नहीं।",
+     "पानी चंबल पर गांधी सागर जलाशय से मिलेगा।",
+     "SHANTI अधिनियम ने 1962 और 2010 के अधिनियमों की जगह ली; लक्ष्य 2047 तक 100 GW है।"
+    ]
+   },
+   "title": {
+    "en": "First Project Under SHANTI Act — Bassi, Madhya Pradesh",
+    "hg": "SHANTI Act ka Pehla Project — Bassi, Madhya Pradesh",
+    "hi": "SHANTI अधिनियम की पहली परियोजना — बस्सी, मध्य प्रदेश"
+   },
+   "trick": {
+    "en": "Bassi = NTPC, Chutka = NPCIL, Mahi-Banswara = both together (ASHVINI).",
+    "hg": "Bassi = NTPC, Chutka = NPCIL, Mahi-Banswara = dono saath (ASHVINI).",
+    "hi": "बस्सी = NTPC, चुटका = NPCIL, माही-बांसवाड़ा = दोनों साथ (ASHVINI)।"
+   }
+  },
+  {
+   "category": {
+    "en": "Capital Market",
+    "hg": "Capital Market",
+    "hi": "पूँजी बाज़ार"
+   },
+   "date": "2027-01-01",
+   "id": "india-largest-ipo-market-oct-2026",
+   "intro": {
+    "en": "In October 2026 India led the world in IPOs — most listings and most money raised — powered by one record issue, Jio Platforms.",
+    "hg": "October 2026 me India IPO me duniya me sabse aage raha — sabse zyada listing aur sabse zyada paisa — ek record issue, Jio Platforms, ki badaulat.",
+    "hi": "अक्टूबर 2026 में भारत IPO में दुनिया में सबसे आगे रहा — सबसे ज़्यादा लिस्टिंग और सबसे ज़्यादा पैसा — एक रिकॉर्ड इश्यू, जियो प्लेटफ़ॉर्म्स, की बदौलत।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ Jio Platforms — ₹30,188 crore: the largest IPO in Indian market history.",
+      "✗ Hyundai Motor India — ₹30,188 crore: Hyundai held the old record, but at ₹27,859 crore.",
+      "✗ Jio Platforms — ₹27,859 crore: right company, wrong size — that figure is Hyundai's.",
+      "✗ Hyundai Motor India — ₹48,547 crore: ₹48,547 crore was the whole month's public equity mobilisation.",
+      "★ Extra: Jio alone supplied about two-thirds of October's IPO money (₹47,075 crore)."
+     ],
+     "hg": [
+      "✓ Jio Platforms — ₹30,188 crore: Indian bazaar ke itihaas ka sabse bada IPO.",
+      "✗ Hyundai Motor India — ₹30,188 crore: purana record Hyundai ka tha, par ₹27,859 crore ka.",
+      "✗ Jio Platforms — ₹27,859 crore: company sahi, rakam galat — ye aankda Hyundai ka hai.",
+      "✗ Hyundai Motor India — ₹48,547 crore: ₹48,547 crore poore mahine ka public equity paisa tha.",
+      "★ Extra: akele Jio ne October ke IPO paise (₹47,075 crore) ka lagbhag do-tihaai diya."
+     ],
+     "hi": [
+      "✓ जियो प्लेटफ़ॉर्म्स — ₹30,188 करोड़: भारतीय बाज़ार के इतिहास का सबसे बड़ा IPO।",
+      "✗ हुंडई मोटर इंडिया — ₹30,188 करोड़: पुराना रिकॉर्ड हुंडई का था, पर ₹27,859 करोड़ का।",
+      "✗ जियो प्लेटफ़ॉर्म्स — ₹27,859 करोड़: कंपनी सही, रकम गलत — यह आँकड़ा हुंडई का है।",
+      "✗ हुंडई मोटर इंडिया — ₹48,547 करोड़: ₹48,547 करोड़ पूरे महीने का पब्लिक इक्विटी पैसा था।",
+      "★ अतिरिक्त: अकेले जियो ने अक्टूबर के IPO पैसे (₹47,075 करोड़) का लगभग दो-तिहाई दिया।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Jio Platforms — ₹30,188 crore",
+      "hg": "Jio Platforms — ₹30,188 crore",
+      "hi": "जियो प्लेटफ़ॉर्म्स — ₹30,188 करोड़"
+     },
+     {
+      "en": "Hyundai Motor India — ₹30,188 crore",
+      "hg": "Hyundai Motor India — ₹30,188 crore",
+      "hi": "हुंडई मोटर इंडिया — ₹30,188 करोड़"
+     },
+     {
+      "en": "Jio Platforms — ₹27,859 crore",
+      "hg": "Jio Platforms — ₹27,859 crore",
+      "hi": "जियो प्लेटफ़ॉर्म्स — ₹27,859 करोड़"
+     },
+     {
+      "en": "Hyundai Motor India — ₹48,547 crore",
+      "hg": "Hyundai Motor India — ₹48,547 crore",
+      "hi": "हुंडई मोटर इंडिया — ₹48,547 करोड़"
+     }
+    ],
+    "question": {
+     "en": "Which company came out with India's largest-ever IPO in October 2026, and of what size?",
+     "hg": "October 2026 me India ka ab tak ka sabse bada IPO kis company ka tha aur kitne ka tha?",
+     "hi": "अक्टूबर 2026 में भारत का अब तक का सबसे बड़ा IPO किस कंपनी का था और कितने का था?"
+    }
+   },
+   "order": 10,
+   "sections": [
+    {
+     "label": {
+      "en": "Global picture — October 2026",
+      "hg": "Duniya bhar ki tasveer — October 2026",
+      "hi": "दुनिया भर की तस्वीर — अक्टूबर 2026"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "India's IPO listings",
+        "hg": "India ki IPO listing",
+        "hi": "भारत की IPO लिस्टिंग"
+       },
+       "value": {
+        "en": "46",
+        "hg": "46",
+        "hi": "46"
+       }
+      },
+      {
+       "name": {
+        "en": "Amount raised",
+        "hg": "Jutayi gayi rakam",
+        "hi": "जुटाई गई रकम"
+       },
+       "value": {
+        "en": "About US$4.9 billion",
+        "hg": "Lagbhag US$4.9 billion",
+        "hi": "लगभग US$4.9 अरब"
+       }
+      },
+      {
+       "name": {
+        "en": "Share of global IPO fundraising",
+        "hg": "Duniya bhar ke IPO paise me hissa",
+        "hi": "दुनिया भर के IPO पैसे में हिस्सा"
+       },
+       "value": {
+        "en": "About 30%",
+        "hg": "Lagbhag 30%",
+        "hi": "लगभग 30%"
+       }
+      },
+      {
+       "name": {
+        "en": "Next by listings",
+        "hg": "Listing me agle",
+        "hi": "लिस्टिंग में अगले"
+       },
+       "value": {
+        "en": "Taiwan 9 IPOs, United States 8 IPOs",
+        "hg": "Taiwan 9 IPO, United States 8 IPO",
+        "hi": "ताइवान 9 IPO, संयुक्त राज्य अमेरिका 8 IPO"
+       }
+      },
+      {
+       "name": {
+        "en": "Reported in",
+        "hg": "Kahan bataya gaya",
+        "hi": "कहाँ बताया गया"
+       },
+       "value": {
+        "en": "SEBI November 2026 bulletin",
+        "hg": "SEBI November 2026 bulletin",
+        "hi": "SEBI नवंबर 2026 बुलेटिन"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Domestic market",
+      "hg": "Desi bazaar",
+      "hi": "देसी बाज़ार"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Public equity mobilisation",
+        "hg": "Public equity se jutaya paisa",
+        "hi": "पब्लिक इक्विटी से जुटाया पैसा"
+       },
+       "value": {
+        "en": "₹48,547 crore — highest since December 2025",
+        "hg": "₹48,547 crore — December 2025 ke baad sabse zyada",
+        "hi": "₹48,547 करोड़ — दिसंबर 2025 के बाद सबसे ज़्यादा"
+       }
+      },
+      {
+       "name": {
+        "en": "46 IPOs raised",
+        "hg": "46 IPO ne jutaya",
+        "hi": "46 IPO ने जुटाया"
+       },
+       "value": {
+        "en": "₹47,075 crore",
+        "hg": "₹47,075 crore",
+        "hi": "₹47,075 crore"
+       }
+      },
+      {
+       "name": {
+        "en": "8 rights issues raised",
+        "hg": "8 rights issue ne jutaya",
+        "hi": "8 राइट्स इश्यू ने जुटाया"
+       },
+       "value": {
+        "en": "₹1,471 crore",
+        "hg": "₹1,471 crore",
+        "hi": "₹1,471 crore"
+       }
+      },
+      {
+       "name": {
+        "en": "Largest IPO ever in India",
+        "hg": "India ka ab tak ka sabse bada IPO",
+        "hi": "भारत का अब तक का सबसे बड़ा IPO"
+       },
+       "value": {
+        "en": "Jio Platforms — ₹30,188 crore",
+        "hg": "Jio Platforms — ₹30,188 crore",
+        "hi": "जियो प्लेटफ़ॉर्म्स — ₹30,188 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "Previous record",
+        "hg": "Pichhla record",
+        "hi": "पिछला रिकॉर्ड"
+       },
+       "value": {
+        "en": "Hyundai Motor India — ₹27,859 crore",
+        "hg": "Hyundai Motor India — ₹27,859 crore",
+        "hi": "हुंडई मोटर इंडिया — ₹27,859 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "Fresh-issue share",
+        "hg": "Fresh issue ka hissa",
+        "hi": "फ़्रेश इश्यू का हिस्सा"
+       },
+       "value": {
+        "en": "Mainboard 81%, SME 94%",
+        "hg": "Mainboard 81%, SME 94%",
+        "hi": "मेनबोर्ड 81%, SME 94%"
+       }
+      },
+      {
+       "name": {
+        "en": "Demat accounts (October-end)",
+        "hg": "Demat khaate (October ke ant me)",
+        "hi": "डीमैट खाते (अक्टूबर के अंत में)"
+       },
+       "value": {
+        "en": "24.4 crore",
+        "hg": "24.4 crore",
+        "hi": "24.4 crore"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "October 2026: India No.1 IPO market — 46 listings, about US$4.9 billion, ~30% of global IPO money.",
+     "Jio Platforms' ₹30,188 crore IPO is India's largest ever, beating Hyundai Motor India's ₹27,859 crore.",
+     "Public equity mobilisation ₹48,547 crore = IPOs ₹47,075 crore + rights issues ₹1,471 crore.",
+     "Fresh issues dominated: 81% of mainboard and 94% of SME IPO fundraising; demat accounts reached 24.4 crore."
+    ],
+    "hg": [
+     "October 2026: India No.1 IPO bazaar — 46 listing, lagbhag US$4.9 billion, duniya ke IPO paise ka ~30%.",
+     "Jio Platforms ka ₹30,188 crore IPO India ka sabse bada hai, Hyundai Motor India ke ₹27,859 crore se aage.",
+     "Public equity se ₹48,547 crore = IPO ₹47,075 crore + rights issue ₹1,471 crore.",
+     "Fresh issue ka zor raha: mainboard ka 81% aur SME ka 94%; demat khaate 24.4 crore ho gaye."
+    ],
+    "hi": [
+     "अक्टूबर 2026: भारत नंबर-1 IPO बाज़ार — 46 लिस्टिंग, लगभग US$4.9 अरब, दुनिया के IPO पैसे का ~30%।",
+     "जियो प्लेटफ़ॉर्म्स का ₹30,188 करोड़ IPO भारत का सबसे बड़ा है, हुंडई मोटर इंडिया के ₹27,859 करोड़ से आगे।",
+     "पब्लिक इक्विटी से ₹48,547 करोड़ = IPO ₹47,075 करोड़ + राइट्स इश्यू ₹1,471 करोड़।",
+     "फ़्रेश इश्यू का ज़ोर रहा: मेनबोर्ड का 81% और SME का 94%; डीमैट खाते 24.4 करोड़ हो गए।"
+    ]
+   },
+   "title": {
+    "en": "India — World's Largest IPO Market, October 2026",
+    "hg": "India — Duniya ka Sabse Bada IPO Bazaar, October 2026",
+    "hi": "भारत — दुनिया का सबसे बड़ा IPO बाज़ार, अक्टूबर 2026"
+   },
+   "trick": {
+    "en": "46 listings, 4.9 billion dollars, 30% of the world — and Jio alone crossed ₹30,000 crore.",
+    "hg": "46 listing, 4.9 billion dollar, duniya ka 30% — aur akela Jio ₹30,000 crore paar kar gaya.",
+    "hi": "46 लिस्टिंग, 4.9 अरब डॉलर, दुनिया का 30% — और अकेला जियो ₹30,000 करोड़ पार कर गया।"
+   }
+  },
+  {
+   "category": {
+    "en": "Banking",
+    "hg": "Banking",
+    "hi": "बैंकिंग"
+   },
+   "date": "2027-01-01",
+   "id": "rbi-amaravati-regional-office",
+   "intro": {
+    "en": "Only the name changed, not the city: the office still works from Vijayawada, but from 1 December 2026 it is called the Amaravati Regional Office.",
+    "hg": "Sirf naam badla, sheher nahi: office ab bhi Vijayawada se chalta hai, par 1 December 2026 se ise Amaravati Regional Office kaha jayega.",
+    "hi": "सिर्फ़ नाम बदला, शहर नहीं: कार्यालय अब भी विजयवाड़ा से चलता है, पर 1 दिसंबर 2026 से इसे अमरावती क्षेत्रीय कार्यालय कहा जाएगा।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Amaravati Regional Office — Vijayawada: new name from 1 December 2026, office address unchanged in Vijayawada.",
+      "✗ Amaravati — Amaravati: the name changed, the office did not shift to Amaravati.",
+      "✗ Vijayawada Regional Office: Vijayawada is the location, not the new name.",
+      "✗ Old name — Amaravati: both halves are wrong; the old name ended on 30 November 2026.",
+      "★ Extra: Regional Director is Shri Attah Omar Basheer; the Vijayawada relocation was announced on 16 June 2025."
+     ],
+     "hg": [
+      "✓ Amaravati Regional Office — Vijayawada: 1 December 2026 se naya naam, pata Vijayawada me hi raha.",
+      "✗ Amaravati — Amaravati: naam badla, office Amaravati nahi gaya.",
+      "✗ Vijayawada Regional Office: Vijayawada jagah hai, naya naam nahi.",
+      "✗ Purana naam — Amaravati: dono hisse galat; purana naam 30 November 2026 ko khatm ho gaya.",
+      "★ Extra: Regional Director Shri Attah Omar Basheer hain; Vijayawada sthanantaran ki ghoshna 16 June 2025 ko hui thi."
+     ],
+     "hi": [
+      "✓ अमरावती क्षेत्रीय कार्यालय — विजयवाड़ा: 1 दिसंबर 2026 से नया नाम, पता विजयवाड़ा में ही रहा।",
+      "✗ अमरावती — अमरावती: नाम बदला, कार्यालय अमरावती नहीं गया।",
+      "✗ विजयवाड़ा क्षेत्रीय कार्यालय: विजयवाड़ा जगह है, नया नाम नहीं।",
+      "✗ पुराना नाम — अमरावती: दोनों हिस्से गलत; पुराना नाम 30 नवंबर 2026 को खत्म हो गया।",
+      "★ अतिरिक्त: क्षेत्रीय निदेशक श्री अत्ताह उमर बशीर हैं; विजयवाड़ा स्थानांतरण की घोषणा 16 जून 2025 को हुई थी।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Amaravati Regional Office — Amaravati",
+      "hg": "Amaravati Regional Office — Amaravati",
+      "hi": "अमरावती क्षेत्रीय कार्यालय — अमरावती"
+     },
+     {
+      "en": "Amaravati Regional Office — Vijayawada",
+      "hg": "Amaravati Regional Office — Vijayawada",
+      "hi": "अमरावती क्षेत्रीय कार्यालय — विजयवाड़ा"
+     },
+     {
+      "en": "Vijayawada Regional Office — Vijayawada",
+      "hg": "Vijayawada Regional Office — Vijayawada",
+      "hi": "विजयवाड़ा क्षेत्रीय कार्यालय — विजयवाड़ा"
+     },
+     {
+      "en": "Andhra Pradesh Regional Office — Amaravati",
+      "hg": "Andhra Pradesh Regional Office — Amaravati",
+      "hi": "आंध्र प्रदेश क्षेत्रीय कार्यालय — अमरावती"
+     }
+    ],
+    "question": {
+     "en": "From 1 December 2026, RBI's Andhra Pradesh Regional Office is known by which name, and from which city does it function?",
+     "hg": "1 December 2026 se RBI ka Andhra Pradesh Regional Office kis naam se jana jayega aur kis sheher se kaam karega?",
+     "hi": "1 दिसंबर 2026 से RBI का आंध्र प्रदेश क्षेत्रीय कार्यालय किस नाम से जाना जाएगा और किस शहर से काम करेगा?"
+    }
+   },
+   "order": 11,
+   "sections": [
+    {
+     "label": {
+      "en": "The change",
+      "hg": "Badlaav",
+      "hi": "बदलाव"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Old name",
+        "hg": "Purana naam",
+        "hi": "पुराना नाम"
+       },
+       "value": {
+        "en": "Andhra Pradesh Regional Office",
+        "hg": "Andhra Pradesh Regional Office",
+        "hi": "आंध्र प्रदेश क्षेत्रीय कार्यालय"
+       }
+      },
+      {
+       "name": {
+        "en": "New name",
+        "hg": "Naya naam",
+        "hi": "नया नाम"
+       },
+       "value": {
+        "en": "Amaravati Regional Office",
+        "hg": "Amaravati Regional Office",
+        "hi": "अमरावती क्षेत्रीय कार्यालय"
+       }
+      },
+      {
+       "name": {
+        "en": "Effective from",
+        "hg": "Kab se lagu",
+        "hi": "कब से लागू"
+       },
+       "value": {
+        "en": "1 December 2026",
+        "hg": "1 December 2026",
+        "hi": "1 दिसंबर 2026"
+       }
+      },
+      {
+       "name": {
+        "en": "Announced by",
+        "hg": "Ghoshna kisne ki",
+        "hi": "घोषणा किसने की"
+       },
+       "value": {
+        "en": "Reserve Bank of India (press release 2026-2027/1610)",
+        "hg": "Reserve Bank of India (press release 2026-2027/1610)",
+        "hi": "भारतीय रिज़र्व बैंक (प्रेस विज्ञप्ति 2026-2027/1610)"
+       }
+      },
+      {
+       "name": {
+        "en": "Earlier step",
+        "hg": "Pehla kadam",
+        "hi": "पहला कदम"
+       },
+       "value": {
+        "en": "Office relocated to Vijayawada — announced 16 June 2025",
+        "hg": "Office Vijayawada sthanantarit hua — ghoshna 16 June 2025",
+        "hi": "कार्यालय विजयवाड़ा स्थानांतरित हुआ — घोषणा 16 जून 2025"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Office details",
+      "hg": "Office ki jaankari",
+      "hi": "कार्यालय की जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Head",
+        "hg": "Pradhan",
+        "hi": "प्रधान"
+       },
+       "value": {
+        "en": "Shri Attah Omar Basheer, Regional Director",
+        "hg": "Shri Attah Omar Basheer, Regional Director",
+        "hi": "श्री अत्ताह उमर बशीर, क्षेत्रीय निदेशक"
+       }
+      },
+      {
+       "name": {
+        "en": "Present address",
+        "hg": "Maujooda pata",
+        "hi": "मौजूदा पता"
+       },
+       "value": {
+        "en": "'Stalin Central', MG Road, Governorpet, Vijayawada, Andhra Pradesh",
+        "hg": "'Stalin Central', MG Road, Governorpet, Vijayawada, Andhra Pradesh",
+        "hi": "'स्टालिन सेंट्रल', MG रोड, गवर्नरपेट, विजयवाड़ा, आंध्र प्रदेश"
+       }
+      },
+      {
+       "name": {
+        "en": "City where it functions",
+        "hg": "Kaam kis sheher se",
+        "hi": "काम किस शहर से"
+       },
+       "value": {
+        "en": "Vijayawada (name is Amaravati, location unchanged)",
+        "hg": "Vijayawada (naam Amaravati, jagah wahi)",
+        "hi": "विजयवाड़ा (नाम अमरावती, जगह वही)"
+       }
+      },
+      {
+       "name": {
+        "en": "What a regional office does",
+        "hg": "Regional office kya karta hai",
+        "hi": "क्षेत्रीय कार्यालय क्या करता है"
+       },
+       "value": {
+        "en": "RBI's local presence — deals with banks and the public in the state",
+        "hg": "RBI ki sthaniya upasthiti — rajya me bankon aur janta se kaam",
+        "hi": "RBI की स्थानीय उपस्थिति — राज्य में बैंकों और जनता से काम"
+       }
+      },
+      {
+       "name": {
+        "en": "Amaravati",
+        "hg": "Amaravati",
+        "hi": "अमरावती"
+       },
+       "value": {
+        "en": "Capital city of Andhra Pradesh",
+        "hg": "Andhra Pradesh ki rajdhani",
+        "hi": "आंध्र प्रदेश की राजधानी"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Andhra Pradesh Regional Office → Amaravati Regional Office from 1 December 2026.",
+     "The office still functions from Vijayawada — name changed, location did not.",
+     "Headed by Regional Director Shri Attah Omar Basheer.",
+     "It had earlier been relocated to Vijayawada, announced on 16 June 2025."
+    ],
+    "hg": [
+     "Andhra Pradesh Regional Office → Amaravati Regional Office, 1 December 2026 se.",
+     "Office ab bhi Vijayawada se chalta hai — naam badla, jagah nahi.",
+     "Pradhan Regional Director Shri Attah Omar Basheer hain.",
+     "Pehle ye Vijayawada sthanantarit hua tha, ghoshna 16 June 2025 ko hui thi."
+    ],
+    "hi": [
+     "आंध्र प्रदेश क्षेत्रीय कार्यालय → अमरावती क्षेत्रीय कार्यालय, 1 दिसंबर 2026 से।",
+     "कार्यालय अब भी विजयवाड़ा से चलता है — नाम बदला, जगह नहीं।",
+     "प्रधान क्षेत्रीय निदेशक श्री अत्ताह उमर बशीर हैं।",
+     "पहले यह विजयवाड़ा स्थानांतरित हुआ था, घोषणा 16 जून 2025 को हुई थी।"
+    ]
+   },
+   "title": {
+    "en": "RBI Andhra Pradesh Office Renamed Amaravati Regional Office",
+    "hg": "RBI Andhra Pradesh Office ka Naam Amaravati Regional Office",
+    "hi": "RBI आंध्र प्रदेश कार्यालय का नाम अमरावती क्षेत्रीय कार्यालय"
+   },
+   "trick": {
+    "en": "Naam Amaravati, kaam Vijayawada se — name is the capital, office stays in Vijayawada.",
+    "hg": "Naam Amaravati, kaam Vijayawada se — naam rajdhani ka, office Vijayawada me hi.",
+    "hi": "नाम अमरावती, काम विजयवाड़ा से — नाम राजधानी का, कार्यालय विजयवाड़ा में ही।"
+   }
+  },
+  {
+   "category": {
+    "en": "Digital Payments",
+    "hg": "Digital Payments",
+    "hi": "डिजिटल भुगतान"
+   },
+   "date": "2027-01-01",
+   "id": "upi-monthly-volumes-nov-2026",
+   "intro": {
+    "en": "October was the festive peak; November eased slightly in monthly totals but set a new daily-average record because it has fewer days.",
+    "hg": "October tyohaari unchai par tha; November me mahine ka kul thoda kam hua, par din kam hone se roz ka ausat naya record ban gaya.",
+    "hi": "अक्टूबर त्योहारी ऊँचाई पर था; नवंबर में महीने का कुल थोड़ा कम हुआ, पर दिन कम होने से रोज़ का औसत नया रिकॉर्ड बन गया।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ Average daily count — 824 million: November has 30 days, so the daily pace rose above October's 822 million.",
+      "✗ 25.47 billion: that was October's monthly count, the peak month.",
+      "✗ ₹31.53 lakh crore: that was October's record monthly amount; November was ₹31.13 lakh crore.",
+      "✗ 23%: that was October's year-on-year count growth; November's was 21%.",
+      "★ Extra: November still grew strongly year-on-year — count up 21%, amount up 18%."
+     ],
+     "hg": [
+      "✓ Roz ka ausat — 824 million: November me 30 din hote hain, isliye roz ki raftaar October ke 822 million se upar gayi.",
+      "✗ 25.47 billion: ye October ki mahine ki sankhya thi, sabse uncha mahina.",
+      "✗ ₹31.53 lakh crore: ye October ki record rakam thi; November me ₹31.13 lakh crore rahi.",
+      "✗ 23%: ye October ki saal-dar-saal sankhya badhotri thi; November me 21% rahi.",
+      "★ Extra: November me saal-dar-saal badhotri phir bhi mazboot rahi — sankhya 21%, rakam 18% upar."
+     ],
+     "hi": [
+      "✓ रोज़ का औसत — 824 मिलियन: नवंबर में 30 दिन होते हैं, इसलिए रोज़ की रफ़्तार अक्टूबर के 822 मिलियन से ऊपर गई।",
+      "✗ 25.47 अरब: यह अक्टूबर की महीने की संख्या थी, सबसे ऊँचा महीना।",
+      "✗ ₹31.53 लाख करोड़: यह अक्टूबर की रिकॉर्ड रकम थी; नवंबर में ₹31.13 लाख करोड़ रही।",
+      "✗ 23%: यह अक्टूबर की साल-दर-साल संख्या बढ़ोतरी थी; नवंबर में 21% रही।",
+      "★ अतिरिक्त: नवंबर में साल-दर-साल बढ़ोतरी फिर भी मज़बूत रही — संख्या 21%, रकम 18% ऊपर।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Monthly transaction count — 25.47 billion",
+      "hg": "Mahine ki sankhya — 25.47 billion",
+      "hi": "महीने की संख्या — 25.47 अरब"
+     },
+     {
+      "en": "Monthly amount — ₹31.53 lakh crore",
+      "hg": "Mahine ki rakam — ₹31.53 lakh crore",
+      "hi": "महीने की रकम — ₹31.53 लाख करोड़"
+     },
+     {
+      "en": "Average daily count — 824 million",
+      "hg": "Roz ka ausat — 824 million",
+      "hi": "रोज़ का औसत — 824 मिलियन"
+     },
+     {
+      "en": "Year-on-year growth — 23%",
+      "hg": "Saal-dar-saal badhotri — 23%",
+      "hi": "साल-दर-साल बढ़ोतरी — 23%"
+     }
+    ],
+    "question": {
+     "en": "In November 2026, UPI's monthly total fell from October, yet which figure still set a record?",
+     "hg": "November 2026 me UPI ka mahine ka kul October se kam hua, phir bhi kaunsa aankda record bana?",
+     "hi": "नवंबर 2026 में UPI का महीने का कुल अक्टूबर से कम हुआ, फिर भी कौन-सा आँकड़ा रिकॉर्ड बना?"
+    }
+   },
+   "order": 12,
+   "sections": [
+    {
+     "label": {
+      "en": "November 2026",
+      "hg": "November 2026",
+      "hi": "नवंबर 2026"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Transaction count",
+        "hg": "Transaction ki sankhya",
+        "hi": "लेनदेन की संख्या"
+       },
+       "value": {
+        "en": "24.72 billion",
+        "hg": "24.72 billion",
+        "hi": "24.72 अरब"
+       }
+      },
+      {
+       "name": {
+        "en": "Transaction amount",
+        "hg": "Transaction ki rakam",
+        "hi": "लेनदेन की रकम"
+       },
+       "value": {
+        "en": "₹31.13 lakh crore",
+        "hg": "₹31.13 lakh crore",
+        "hi": "₹31.13 लाख करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "Year-on-year growth — count",
+        "hg": "Saal-dar-saal badhotri — sankhya",
+        "hi": "साल-दर-साल बढ़ोतरी — संख्या"
+       },
+       "value": {
+        "en": "21%",
+        "hg": "21%",
+        "hi": "21%"
+       }
+      },
+      {
+       "name": {
+        "en": "Year-on-year growth — amount",
+        "hg": "Saal-dar-saal badhotri — rakam",
+        "hi": "साल-दर-साल बढ़ोतरी — रकम"
+       },
+       "value": {
+        "en": "18%",
+        "hg": "18%",
+        "hi": "18%"
+       }
+      },
+      {
+       "name": {
+        "en": "Average daily count",
+        "hg": "Roz ka ausat — sankhya",
+        "hi": "रोज़ का औसत — संख्या"
+       },
+       "value": {
+        "en": "824 million (record daily average)",
+        "hg": "824 million (record roz ka ausat)",
+        "hi": "824 मिलियन (रिकॉर्ड रोज़ का औसत)"
+       }
+      },
+      {
+       "name": {
+        "en": "Average daily amount",
+        "hg": "Roz ka ausat — rakam",
+        "hi": "रोज़ का औसत — रकम"
+       },
+       "value": {
+        "en": "₹1,03,764 crore",
+        "hg": "₹1,03,764 crore",
+        "hi": "₹1,03,764 crore"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "October and September 2026",
+      "hg": "October aur September 2026",
+      "hi": "अक्टूबर और सितंबर 2026"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "October count",
+        "hg": "October sankhya",
+        "hi": "अक्टूबर संख्या"
+       },
+       "value": {
+        "en": "25.47 billion (peak month)",
+        "hg": "25.47 billion (sabse uncha mahina)",
+        "hi": "25.47 अरब (सबसे ऊँचा महीना)"
+       }
+      },
+      {
+       "name": {
+        "en": "October amount",
+        "hg": "October rakam",
+        "hi": "अक्टूबर रकम"
+       },
+       "value": {
+        "en": "₹31.53 lakh crore (record high)",
+        "hg": "₹31.53 lakh crore (record unchai)",
+        "hi": "₹31.53 लाख करोड़ (रिकॉर्ड ऊँचाई)"
+       }
+      },
+      {
+       "name": {
+        "en": "October YoY growth",
+        "hg": "October saal-dar-saal badhotri",
+        "hi": "अक्टूबर साल-दर-साल बढ़ोतरी"
+       },
+       "value": {
+        "en": "Count 23%, amount 16%",
+        "hg": "Sankhya 23%, rakam 16%",
+        "hi": "संख्या 23%, रकम 16%"
+       }
+      },
+      {
+       "name": {
+        "en": "October daily average",
+        "hg": "October roz ka ausat",
+        "hi": "अक्टूबर रोज़ का औसत"
+       },
+       "value": {
+        "en": "822 million; ₹1,01,707 crore",
+        "hg": "822 million; ₹1,01,707 crore",
+        "hi": "822 मिलियन; ₹1,01,707 करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "September count",
+        "hg": "September sankhya",
+        "hi": "सितंबर संख्या"
+       },
+       "value": {
+        "en": "24.07 billion",
+        "hg": "24.07 billion",
+        "hi": "24.07 अरब"
+       }
+      },
+      {
+       "name": {
+        "en": "September amount",
+        "hg": "September rakam",
+        "hi": "सितंबर रकम"
+       },
+       "value": {
+        "en": "₹29.37 lakh crore",
+        "hg": "₹29.37 lakh crore",
+        "hi": "₹29.37 लाख करोड़"
+       }
+      },
+      {
+       "name": {
+        "en": "UPI full form / developer",
+        "hg": "UPI ka poora naam / banane wala",
+        "hi": "UPI का पूरा नाम / बनाने वाला"
+       },
+       "value": {
+        "en": "Unified Payments Interface, developed by NPCI (National Payments Corporation of India)",
+        "hg": "Unified Payments Interface, NPCI (National Payments Corporation of India) dwara banaya gaya",
+        "hi": "यूनिफ़ाइड पेमेंट्स इंटरफ़ेस, NPCI (नेशनल पेमेंट्स कॉर्पोरेशन ऑफ़ इंडिया) द्वारा बनाया गया"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "November 2026: 24.72 billion transactions worth ₹31.13 lakh crore.",
+     "October 2026 stays the peak month: 25.47 billion and ₹31.53 lakh crore.",
+     "November's daily average, 824 million, is a record — fewer days, higher daily pace.",
+     "September 2026: 24.07 billion transactions, ₹29.37 lakh crore."
+    ],
+    "hg": [
+     "November 2026: 24.72 billion transaction, ₹31.13 lakh crore ke.",
+     "October 2026 sabse uncha mahina raha: 25.47 billion aur ₹31.53 lakh crore.",
+     "November ka roz ka ausat 824 million record hai — din kam, roz ki raftaar zyada.",
+     "September 2026: 24.07 billion transaction, ₹29.37 lakh crore."
+    ],
+    "hi": [
+     "नवंबर 2026: 24.72 अरब लेनदेन, ₹31.13 लाख करोड़ के।",
+     "अक्टूबर 2026 सबसे ऊँचा महीना रहा: 25.47 अरब और ₹31.53 लाख करोड़।",
+     "नवंबर का रोज़ का औसत 824 मिलियन रिकॉर्ड है — दिन कम, रोज़ की रफ़्तार ज़्यादा।",
+     "सितंबर 2026: 24.07 अरब लेनदेन, ₹29.37 लाख करोड़।"
+    ]
+   },
+   "title": {
+    "en": "UPI Monthly Volumes — November, October, September 2026",
+    "hg": "UPI Monthly Volumes — November, October, September 2026",
+    "hi": "UPI मासिक मात्रा — नवंबर, अक्टूबर, सितंबर 2026"
+   },
+   "trick": {
+    "en": "Sep 24.07 → Oct 25.47 (peak) → Nov 24.72; but daily average kept rising: 822 → 824 million.",
+    "hg": "Sep 24.07 → Oct 25.47 (unchai) → Nov 24.72; par roz ka ausat badhta raha: 822 → 824 million.",
+    "hi": "सितं. 24.07 → अक्टू. 25.47 (ऊँचाई) → नवं. 24.72; पर रोज़ का औसत बढ़ता रहा: 822 → 824 मिलियन।"
+   }
+  },
+  {
+   "category": {
+    "en": "Environment",
+    "hg": "Environment",
+    "hi": "पर्यावरण"
+   },
+   "date": "2027-01-01",
+   "id": "wayanad-first-e-waste-free-district",
+   "intro": {
+    "en": "Kerala's Wayanad collected over 100 tonnes of discarded electronics from every local body and was declared India's first completely e-waste-free district.",
+    "hg": "Kerala ke Wayanad ne har sthaniya nikay se 100 tonne se zyada purane electronic saaman ikatthe kiye aur use India ka pehla poori tarah e-waste-free jila ghoshit kiya gaya.",
+    "hi": "केरल के वायनाड ने हर स्थानीय निकाय से 100 टन से ज़्यादा पुराने इलेक्ट्रॉनिक सामान इकट्ठे किए और उसे भारत का पहला पूरी तरह ई-कचरा-मुक्त ज़िला घोषित किया गया।"
+   },
+   "mcq": {
+    "answer_index": 3,
+    "explanation": {
+     "en": [
+      "✓ Wayanad, Kerala: declared on 27 November 2026 at Kalpetta after collecting 102.85 tonnes of e-waste.",
+      "✗ Ernakulam: a Kerala district, but not the one declared e-waste-free.",
+      "✗ Kozhikode: also in Kerala, but the record belongs to Wayanad.",
+      "✗ Noolpuzha: that is a panchayat inside Wayanad — India's first e-waste-free panchayat, not a district.",
+      "★ Extra: the drive covered all 23 grama panchayats and 3 municipalities under the BHOOMI project."
+     ],
+     "hg": [
+      "✓ Wayanad, Kerala: 102.85 tonne e-waste ikatthe karne ke baad 27 November 2026 ko Kalpetta me ghoshna hui.",
+      "✗ Ernakulam: Kerala ka jila hai, par e-waste-free ghoshit ye nahi hua.",
+      "✗ Kozhikode: ye bhi Kerala me hai, par record Wayanad ka hai.",
+      "✗ Noolpuzha: ye Wayanad ke andar ki panchayat hai — India ki pehli e-waste-free panchayat, jila nahi.",
+      "★ Extra: abhiyaan me BHOOMI project ke tahat saari 23 grama panchayat aur 3 nagarpalika shaamil thi."
+     ],
+     "hi": [
+      "✓ वायनाड, केरल: 102.85 टन ई-कचरा इकट्ठा करने के बाद 27 नवंबर 2026 को कल्पेट्टा में घोषणा हुई।",
+      "✗ एर्नाकुलम: केरल का ज़िला है, पर ई-कचरा-मुक्त घोषित यह नहीं हुआ।",
+      "✗ कोझिकोड: यह भी केरल में है, पर रिकॉर्ड वायनाड का है।",
+      "✗ नूलपुझा: यह वायनाड के अंदर की पंचायत है — भारत की पहली ई-कचरा-मुक्त पंचायत, ज़िला नहीं।",
+      "★ अतिरिक्त: अभियान में भूमि परियोजना के तहत सारी 23 ग्राम पंचायतें और 3 नगरपालिकाएँ शामिल थीं।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Ernakulam, Kerala",
+      "hg": "Ernakulam, Kerala",
+      "hi": "एर्नाकुलम, केरल"
+     },
+     {
+      "en": "Kozhikode, Kerala",
+      "hg": "Kozhikode, Kerala",
+      "hi": "कोझिकोड, केरल"
+     },
+     {
+      "en": "Noolpuzha, Kerala",
+      "hg": "Noolpuzha, Kerala",
+      "hi": "नूलपुझा, केरल"
+     },
+     {
+      "en": "Wayanad, Kerala",
+      "hg": "Wayanad, Kerala",
+      "hi": "वायनाड, केरल"
+     }
+    ],
+    "question": {
+     "en": "Which district was declared India's first completely e-waste-free district in November 2026?",
+     "hg": "November 2026 me kis jile ko India ka pehla poori tarah e-waste-free jila ghoshit kiya gaya?",
+     "hi": "नवंबर 2026 में किस ज़िले को भारत का पहला पूरी तरह ई-कचरा-मुक्त ज़िला घोषित किया गया?"
+    }
+   },
+   "order": 13,
+   "sections": [
+    {
+     "label": {
+      "en": "The achievement",
+      "hg": "Uplabdhhi",
+      "hi": "उपलब्धि"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "District and state",
+        "hg": "Jila aur rajya",
+        "hi": "ज़िला और राज्य"
+       },
+       "value": {
+        "en": "Wayanad, Kerala",
+        "hg": "Wayanad, Kerala",
+        "hi": "वायनाड, केरल"
+       }
+      },
+      {
+       "name": {
+        "en": "Declared on",
+        "hg": "Ghoshna kab hui",
+        "hi": "घोषणा कब हुई"
+       },
+       "value": {
+        "en": "27 November 2026, at Kalpetta",
+        "hg": "27 November 2026, Kalpetta me",
+        "hi": "27 नवंबर 2026, कल्पेट्टा में"
+       }
+      },
+      {
+       "name": {
+        "en": "Declared by",
+        "hg": "Ghoshna kisne ki",
+        "hi": "घोषणा किसने की"
+       },
+       "value": {
+        "en": "Chief Minister V. D. Satheesan",
+        "hg": "Mukhya Mantri V. D. Satheesan",
+        "hi": "मुख्यमंत्री वी. डी. सतीशन"
+       }
+      },
+      {
+       "name": {
+        "en": "E-waste collected",
+        "hg": "Ikatthe kiya gaya e-waste",
+        "hi": "इकट्ठा किया गया ई-कचरा"
+       },
+       "value": {
+        "en": "102.85 tonnes",
+        "hg": "102.85 tonne",
+        "hi": "102.85 टन"
+       }
+      },
+      {
+       "name": {
+        "en": "Coverage",
+        "hg": "Daira",
+        "hi": "दायरा"
+       },
+       "value": {
+        "en": "All 23 grama panchayats and 3 municipalities",
+        "hg": "Saari 23 grama panchayat aur 3 nagarpalika",
+        "hi": "सारी 23 ग्राम पंचायतें और 3 नगरपालिकाएँ"
+       }
+      },
+      {
+       "name": {
+        "en": "Campaign period",
+        "hg": "Abhiyaan ka samay",
+        "hi": "अभियान का समय"
+       },
+       "value": {
+        "en": "About three months, September–November 2026",
+        "hg": "Lagbhag teen mahine, September–November 2026",
+        "hi": "लगभग तीन महीने, सितंबर–नवंबर 2026"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "How it was done",
+      "hg": "Kaise hua",
+      "hi": "कैसे हुआ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "District initiative",
+        "hg": "Jile ki pehal",
+        "hi": "ज़िले की पहल"
+       },
+       "value": {
+        "en": "BHOOMI project",
+        "hg": "BHOOMI project",
+        "hi": "भूमि (BHOOMI) परियोजना"
+       }
+      },
+      {
+       "name": {
+        "en": "State campaign",
+        "hg": "Rajya ka abhiyaan",
+        "hi": "राज्य का अभियान"
+       },
+       "value": {
+        "en": "Nirmalam — waste-free Kerala campaign",
+        "hg": "Nirmalam — kachra-mukt Kerala abhiyaan",
+        "hi": "निर्मलम — कचरा-मुक्त केरल अभियान"
+       }
+      },
+      {
+       "name": {
+        "en": "Key workers",
+        "hg": "Mukhya kaam karne wale",
+        "hi": "मुख्य काम करने वाले"
+       },
+       "value": {
+        "en": "Haritha Karma Sena, local self-government bodies, Suchitwa Mission",
+        "hg": "Haritha Karma Sena, sthaniya nikay, Suchitwa Mission",
+        "hi": "हरिता कर्म सेना, स्थानीय निकाय, सुचित्व मिशन"
+       }
+      },
+      {
+       "name": {
+        "en": "Disposal",
+        "hg": "Nipataara",
+        "hi": "निपटारा"
+       },
+       "value": {
+        "en": "Handed to Clean Kerala Company / authorised agencies for scientific recycling",
+        "hg": "Clean Kerala Company / adhikrit agencyon ko vaigyanik recycling ke liye diya gaya",
+        "hi": "क्लीन केरल कंपनी / अधिकृत एजेंसियों को वैज्ञानिक रीसाइक्लिंग के लिए दिया गया"
+       }
+      },
+      {
+       "name": {
+        "en": "First e-waste-free panchayat",
+        "hg": "Pehli e-waste-free panchayat",
+        "hi": "पहली ई-कचरा-मुक्त पंचायत"
+       },
+       "value": {
+        "en": "Noolpuzha (Wayanad) — 27 October 2026, about 5,423 kg collected",
+        "hg": "Noolpuzha (Wayanad) — 27 October 2026, lagbhag 5,423 kg ikatthe",
+        "hi": "नूलपुझा (वायनाड) — 27 अक्टूबर 2026, लगभग 5,423 kg इकट्ठा"
+       }
+      },
+      {
+       "name": {
+        "en": "Collected from",
+        "hg": "Kahan se ikatthe kiya",
+        "hi": "कहाँ से इकट्ठा किया"
+       },
+       "value": {
+        "en": "Homes, offices, schools, shops and resorts",
+        "hg": "Gharon, daftaron, schoolon, dukaanon aur resorton se",
+        "hi": "घरों, दफ़्तरों, स्कूलों, दुकानों और रिसॉर्टों से"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Wayanad (Kerala) = India's first completely e-waste-free district, declared 27 November 2026 at Kalpetta.",
+     "102.85 tonnes collected from 23 grama panchayats + 3 municipalities in about three months.",
+     "Run under the BHOOMI project, part of Kerala's Nirmalam waste-free campaign.",
+     "Noolpuzha in Wayanad was India's first e-waste-free panchayat (27 October 2026)."
+    ],
+    "hg": [
+     "Wayanad (Kerala) = India ka pehla poori tarah e-waste-free jila, ghoshna 27 November 2026 ko Kalpetta me.",
+     "23 grama panchayat + 3 nagarpalika se lagbhag teen mahine me 102.85 tonne ikatthe hue.",
+     "Ye BHOOMI project ke tahat hua, jo Kerala ke Nirmalam kachra-mukt abhiyaan ka hissa hai.",
+     "Wayanad ki Noolpuzha India ki pehli e-waste-free panchayat thi (27 October 2026)."
+    ],
+    "hi": [
+     "वायनाड (केरल) = भारत का पहला पूरी तरह ई-कचरा-मुक्त ज़िला, घोषणा 27 नवंबर 2026 को कल्पेट्टा में।",
+     "23 ग्राम पंचायतों + 3 नगरपालिकाओं से लगभग तीन महीने में 102.85 टन इकट्ठा हुए।",
+     "यह भूमि परियोजना के तहत हुआ, जो केरल के निर्मलम कचरा-मुक्त अभियान का हिस्सा है।",
+     "वायनाड की नूलपुझा भारत की पहली ई-कचरा-मुक्त पंचायत थी (27 अक्टूबर 2026)।"
+    ]
+   },
+   "title": {
+    "en": "Wayanad — India's First E-Waste-Free District",
+    "hg": "Wayanad — India ka Pehla E-Waste-Free Jila",
+    "hi": "वायनाड — भारत का पहला ई-कचरा-मुक्त ज़िला"
+   },
+   "trick": {
+    "en": "Panchayat first (Noolpuzha, 27 Oct), district next (Wayanad, 27 Nov) — both dates end in 27.",
+    "hg": "Pehle panchayat (Noolpuzha, 27 Oct), phir jila (Wayanad, 27 Nov) — dono taareekhen 27 par khatm hoti hain.",
+    "hi": "पहले पंचायत (नूलपुझा, 27 अक्टू.), फिर ज़िला (वायनाड, 27 नवं.) — दोनों तारीख़ें 27 पर खत्म होती हैं।"
+   }
+  },
+  {
+   "category": {
+    "en": "Water and International",
+    "hg": "Paani aur Antarrashtriya",
+    "hi": "पानी और अंतरराष्ट्रीय"
+   },
+   "date": "2027-01-01",
+   "id": "india-netherlands-kalpasar-mous",
+   "intro": {
+    "en": "Dutch water expertise will help design Gujarat's Kalpasar freshwater reservoir in the Gulf of Khambhat through two tripartite MoUs.",
+    "hg": "Do tripartite MoU ke through Dutch paani visheshagyata Gujarat ke Khambhat ki khaadi me bane Kalpasar meethe paani ke jalaashay ki design me madad karegi.",
+    "hi": "दो त्रिपक्षीय MoU के माध्यम से डच पानी विशेषज्ञता गुजरात की खंभात की खाड़ी में बने कल्पसर मीठे पानी के जलाशय की डिज़ाइन में मदद करेगी।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Deltares and TU Delft: the two Dutch institutions; each MoU joins them with CWC and Gujarat's Kalpasar Department.",
+      "✗ CWC and Deltares: CWC is on the Indian side, not Dutch.",
+      "✗ TU Delft and Kalpasar Department: the Kalpasar Department is Gujarat's, on the Indian side.",
+      "✗ Deltares and Narmada Authority: no such pairing; Narmada only supplies supplementary water.",
+      "★ Extra: a Letter of Intent preceded the MoUs on 16 May 2026 during the PM's Netherlands visit."
+     ],
+     "hg": [
+      "✓ Deltares aur TU Delft: ye do Dutch sansthaan hain; har MoU inhe CWC aur Gujarat ke Kalpasar Department se jodta hai.",
+      "✗ CWC aur Deltares: CWC Bharatiya paksh me hai, Dutch nahi.",
+      "✗ TU Delft aur Kalpasar Department: Kalpasar Department Gujarat ka hai, Bharatiya paksh me.",
+      "✗ Deltares aur Narmada Authority: aisi jodi nahi hai; Narmada sirf atirikt paani deti hai.",
+      "★ Extra: MoU se pehle 16 May 2026 ko PM ki Netherlands yatra me Letter of Intent hua tha."
+     ],
+     "hi": [
+      "✓ डेल्टारेस और TU डेल्फ़्ट: ये दो डच संस्थान हैं; हर MoU इन्हें CWC और गुजरात के कल्पसर विभाग से जोड़ता है।",
+      "✗ CWC और डेल्टारेस: CWC भारतीय पक्ष में है, डच नहीं।",
+      "✗ TU डेल्फ़्ट और कल्पसर विभाग: कल्पसर विभाग गुजरात का है, भारतीय पक्ष में।",
+      "✗ डेल्टारेस और नर्मदा प्राधिकरण: ऐसी जोड़ी नहीं है; नर्मदा सिर्फ़ अतिरिक्त पानी देती है।",
+      "★ अतिरिक्त: MoU से पहले 16 मई 2026 को प्रधानमंत्री की नीदरलैंड यात्रा में आशय पत्र हुआ था।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Central Water Commission and Deltares",
+      "hg": "Central Water Commission aur Deltares",
+      "hi": "केंद्रीय जल आयोग और डेल्टारेस"
+     },
+     {
+      "en": "Deltares and TU Delft",
+      "hg": "Deltares aur TU Delft",
+      "hi": "डेल्टारेस और TU डेल्फ़्ट"
+     },
+     {
+      "en": "TU Delft and Kalpasar Department",
+      "hg": "TU Delft aur Kalpasar Department",
+      "hi": "TU डेल्फ़्ट और कल्पसर विभाग"
+     },
+     {
+      "en": "Deltares and Narmada Authority",
+      "hg": "Deltares aur Narmada Authority",
+      "hi": "डेल्टारेस और नर्मदा प्राधिकरण"
+     }
+    ],
+    "question": {
+     "en": "The two Dutch knowledge institutions in the Kalpasar MoUs are:",
+     "hg": "Kalpasar MoU me do Dutch gyaan sansthaan kaun se hain?",
+     "hi": "कल्पसर MoU में दो डच ज्ञान संस्थान कौन-से हैं?"
+    }
+   },
+   "order": 14,
+   "sections": [
+    {
+     "label": {
+      "en": "The MoUs",
+      "hg": "MoU ki baat",
+      "hi": "MoU की बात"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Number and type",
+        "hg": "Sankhya aur prakar",
+        "hi": "संख्या और प्रकार"
+       },
+       "value": {
+        "en": "Two tripartite MoUs",
+        "hg": "Do tripartite (teen-pakshiya) MoU",
+        "hi": "दो त्रिपक्षीय MoU"
+       }
+      },
+      {
+       "name": {
+        "en": "Signed on / occasion",
+        "hg": "Hastakshar kab / avsar",
+        "hi": "हस्ताक्षर कब / अवसर"
+       },
+       "value": {
+        "en": "24 September 2026, during the 9th India International Water Week, New Delhi",
+        "hg": "24 September 2026, 9th India International Water Week, New Delhi ke dauraan",
+        "hi": "24 सितंबर 2026, 9वें भारत अंतरराष्ट्रीय जल सप्ताह, नई दिल्ली के दौरान"
+       }
+      },
+      {
+       "name": {
+        "en": "Indian parties",
+        "hg": "Bharatiya paksh",
+        "hi": "भारतीय पक्ष"
+       },
+       "value": {
+        "en": "Central Water Commission (CWC) and Kalpasar Department, Government of Gujarat",
+        "hg": "Central Water Commission (CWC) aur Kalpasar Department, Gujarat Sarkar",
+        "hi": "केंद्रीय जल आयोग (CWC) और कल्पसर विभाग, गुजरात सरकार"
+       }
+      },
+      {
+       "name": {
+        "en": "Dutch parties",
+        "hg": "Dutch paksh",
+        "hi": "डच पक्ष"
+       },
+       "value": {
+        "en": "Deltares and TU Delft (Delft University of Technology)",
+        "hg": "Deltares aur TU Delft (Delft University of Technology)",
+        "hi": "डेल्टारेस और TU डेल्फ़्ट (डेल्फ़्ट प्रौद्योगिकी विश्वविद्यालय)"
+       }
+      },
+      {
+       "name": {
+        "en": "Earlier step",
+        "hg": "Pehla kadam",
+        "hi": "पहला कदम"
+       },
+       "value": {
+        "en": "Letter of Intent for technical cooperation signed 16 May 2026 during PM's Netherlands visit",
+        "hg": "16 May 2026 ko PM ki Netherlands yatra me takneeki sahyog ka Letter of Intent",
+        "hi": "16 मई 2026 को प्रधानमंत्री की नीदरलैंड यात्रा में तकनीकी सहयोग का आशय पत्र"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Project and cooperation areas",
+      "hg": "Project aur sahyog ke kshetra",
+      "hi": "परियोजना और सहयोग के क्षेत्र"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Kalpasar Project",
+        "hg": "Kalpasar Project",
+        "hi": "कल्पसर परियोजना"
+       },
+       "value": {
+        "en": "Freshwater reservoir in the Gulf of Khambhat, Gujarat (also called Gulf of Khambhat Project)",
+        "hg": "Gujarat me Khambhat ki khaadi me meethe paani ka jalaashay (Gulf of Khambhat Project bhi kahlata hai)",
+        "hi": "गुजरात में खंभात की खाड़ी में मीठे पानी का जलाशय (खंभात की खाड़ी परियोजना भी कहलाती है)"
+       }
+      },
+      {
+       "name": {
+        "en": "Water sources",
+        "hg": "Paani ke srot",
+        "hi": "पानी के स्रोत"
+       },
+       "value": {
+        "en": "Runoff of Sabarmati, Mahi and Dhadhar rivers, supplemented by Narmada water",
+        "hg": "Sabarmati, Mahi aur Dhadhar nadiyon ka bahaav, saath me Narmada ka paani",
+        "hi": "साबरमती, माही और ढाढर नदियों का बहाव, साथ में नर्मदा का पानी"
+       }
+      },
+      {
+       "name": {
+        "en": "Deltares cooperation",
+        "hg": "Deltares sahyog",
+        "hi": "डेल्टारेस सहयोग"
+       },
+       "value": {
+        "en": "Technical review, hydraulic and hydrological modelling, coastal and structural engineering, climate resilience",
+        "hg": "Takneeki samiksha, hydraulic aur hydrological modelling, tatiya aur sanrachna engineering, jalvaayu lachilapan",
+        "hi": "तकनीकी समीक्षा, हाइड्रोलिक और हाइड्रोलॉजिकल मॉडलिंग, तटीय और संरचना इंजीनियरिंग, जलवायु लचीलापन"
+       }
+      },
+      {
+       "name": {
+        "en": "TU Delft cooperation",
+        "hg": "TU Delft sahyog",
+        "hi": "TU डेल्फ़्ट सहयोग"
+       },
+       "value": {
+        "en": "Knowledge development and capacity building",
+        "hg": "Gyaan vikaas aur kshamata nirmaan",
+        "hi": "ज्ञान विकास और क्षमता निर्माण"
+       }
+      },
+      {
+       "name": {
+        "en": "Other areas",
+        "hg": "Anya kshetra",
+        "hi": "अन्य क्षेत्र"
+       },
+       "value": {
+        "en": "Flood protection, sluice and pumping systems, dyke technologies, salinity management",
+        "hg": "Baadh suraksha, sluice aur pumping system, dyke takneek, khaarepan ka prabandhan",
+        "hi": "बाढ़ सुरक्षा, स्लुइस और पंपिंग सिस्टम, डाइक तकनीक, खारेपन का प्रबंधन"
+       }
+      },
+      {
+       "name": {
+        "en": "Purpose",
+        "hg": "Uddeshya",
+        "hi": "उद्देश्य"
+       },
+       "value": {
+        "en": "Strengthen planning, design and the Detailed Project Report of Kalpasar",
+        "hg": "Kalpasar ki yojana, design aur Detailed Project Report ko mazboot karna",
+        "hi": "कल्पसर की योजना, डिज़ाइन और विस्तृत परियोजना रिपोर्ट को मज़बूत करना"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Two tripartite MoUs signed on 24 September 2026 for Gujarat's Kalpasar Project.",
+     "Indian side: CWC + Gujarat's Kalpasar Department; Dutch side: Deltares + TU Delft.",
+     "Kalpasar will store Sabarmati, Mahi and Dhadhar runoff plus Narmada water in the Gulf of Khambhat.",
+     "Cooperation covers modelling, coastal engineering, climate resilience and capacity building."
+    ],
+    "hg": [
+     "24 September 2026 ko Gujarat ke Kalpasar Project ke liye do tripartite MoU hue.",
+     "Bharatiya paksh: CWC + Gujarat ka Kalpasar Department; Dutch paksh: Deltares + TU Delft.",
+     "Kalpasar Khambhat ki khaadi me Sabarmati, Mahi, Dhadhar ka bahaav aur Narmada ka paani rakhega.",
+     "Sahyog me modelling, tatiya engineering, jalvaayu lachilapan aur kshamata nirmaan shaamil hai."
+    ],
+    "hi": [
+     "24 सितंबर 2026 को गुजरात की कल्पसर परियोजना के लिए दो त्रिपक्षीय MoU हुए।",
+     "भारतीय पक्ष: CWC + गुजरात का कल्पसर विभाग; डच पक्ष: डेल्टारेस + TU डेल्फ़्ट।",
+     "कल्पसर खंभात की खाड़ी में साबरमती, माही, ढाढर का बहाव और नर्मदा का पानी रखेगा।",
+     "सहयोग में मॉडलिंग, तटीय इंजीनियरिंग, जलवायु लचीलापन और क्षमता निर्माण शामिल है।"
+    ]
+   },
+   "title": {
+    "en": "India–Netherlands MoUs for Gujarat's Kalpasar Project",
+    "hg": "Gujarat ke Kalpasar Project ke liye India–Netherlands MoU",
+    "hi": "गुजरात की कल्पसर परियोजना के लिए भारत–नीदरलैंड MoU"
+   },
+   "trick": {
+    "en": "Kalpasar = Khambhat; Dutch duo = Deltares + Delft — both start with D.",
+    "hg": "Kalpasar = Khambhat; Dutch jodi = Deltares + Delft — dono D se shuru.",
+    "hi": "कल्पसर = खंभात; डच जोड़ी = डेल्टारेस + डेल्फ़्ट — दोनों D से शुरू।"
+   }
+  },
+  {
+   "category": {
+    "en": "Economy",
+    "hg": "Economy",
+    "hi": "अर्थव्यवस्था"
+   },
+   "date": "2027-01-01",
+   "id": "record-fdi-fy26",
+   "intro": {
+    "en": "India received its highest-ever annual foreign direct investment in FY 2025-26, taking the 12-year cumulative total to US$843 billion.",
+    "hg": "FY 2025-26 me India ko ab tak ka sabse zyada saalana videshi seedha nivesh mila, jisse 12 saal ka kul US$843 billion ho gaya.",
+    "hi": "वित्त वर्ष 2025-26 में भारत को अब तक का सबसे ज़्यादा सालाना विदेशी प्रत्यक्ष निवेश मिला, जिससे 12 साल का कुल US$843 अरब हो गया।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ US$843 billion: cumulative FDI over the 12 years FY 2014-15 to FY 2025-26.",
+      "✗ US$94.53 billion: that is only FY 2025-26, the record single year.",
+      "✗ US$313 billion: that was the previous 12 years' total, before FY 2014-15.",
+      "✗ US$843 million: right digits, wrong unit — it is billion, not million.",
+      "★ Extra: the latest 12 years brought about 169% more FDI than the 12 years before them."
+     ],
+     "hg": [
+      "✓ US$843 billion: FY 2014-15 se FY 2025-26 ke 12 saal ki kul FDI.",
+      "✗ US$94.53 billion: ye sirf FY 2025-26 ka hai, record wala ek saal.",
+      "✗ US$313 billion: ye usse pehle ke 12 saal ka kul tha, FY 2014-15 se pehle.",
+      "✗ US$843 million: ank sahi, ikai galat — billion hai, million nahi.",
+      "★ Extra: haal ke 12 saal me usse pehle ke 12 saal se lagbhag 169% zyada FDI aayi."
+     ],
+     "hi": [
+      "✓ US$843 अरब: वित्त वर्ष 2014-15 से 2025-26 के 12 साल की कुल FDI।",
+      "✗ US$94.53 अरब: यह सिर्फ़ वित्त वर्ष 2025-26 का है, रिकॉर्ड वाला एक साल।",
+      "✗ US$313 अरब: यह उससे पहले के 12 साल का कुल था, वित्त वर्ष 2014-15 से पहले।",
+      "✗ US$843 मिलियन: अंक सही, इकाई गलत — अरब है, मिलियन नहीं।",
+      "★ अतिरिक्त: हाल के 12 साल में उससे पहले के 12 साल से लगभग 169% ज़्यादा FDI आई।"
+     ]
+    },
+    "options": [
+     {
+      "en": "US$94.53 billion",
+      "hg": "US$94.53 billion",
+      "hi": "US$94.53 अरब"
+     },
+     {
+      "en": "US$313 billion",
+      "hg": "US$313 billion",
+      "hi": "US$313 अरब"
+     },
+     {
+      "en": "US$843 billion",
+      "hg": "US$843 billion",
+      "hi": "US$843 अरब"
+     },
+     {
+      "en": "US$843 million",
+      "hg": "US$843 million",
+      "hi": "US$843 मिलियन"
+     }
+    ],
+    "question": {
+     "en": "India's cumulative FDI inflow from FY 2014-15 to FY 2025-26 reached which figure?",
+     "hg": "FY 2014-15 se FY 2025-26 tak India ki kul FDI aamad kis aankde tak pahunchi?",
+     "hi": "वित्त वर्ष 2014-15 से 2025-26 तक भारत की कुल FDI आमद किस आँकड़े तक पहुँची?"
+    }
+   },
+   "order": 15,
+   "sections": [
+    {
+     "label": {
+      "en": "FDI figures",
+      "hg": "FDI ke aankde",
+      "hi": "FDI के आँकड़े"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "FY 2025-26 FDI inflow",
+        "hg": "FY 2025-26 FDI aamad",
+        "hi": "वित्त वर्ष 2025-26 FDI आमद"
+       },
+       "value": {
+        "en": "US$94.53 billion — highest ever in a year",
+        "hg": "US$94.53 billion — ek saal me ab tak sabse zyada",
+        "hi": "US$94.53 अरब — एक साल में अब तक सबसे ज़्यादा"
+       }
+      },
+      {
+       "name": {
+        "en": "Cumulative FY 2014-15 to FY 2025-26",
+        "hg": "FY 2014-15 se FY 2025-26 kul",
+        "hi": "वित्त वर्ष 2014-15 से 2025-26 कुल"
+       },
+       "value": {
+        "en": "US$843 billion",
+        "hg": "US$843 billion",
+        "hi": "US$843 अरब"
+       }
+      },
+      {
+       "name": {
+        "en": "Previous 12 years",
+        "hg": "Usse pehle ke 12 saal",
+        "hi": "उससे पहले के 12 साल"
+       },
+       "value": {
+        "en": "US$313 billion — the latest 12 years are about 169% higher",
+        "hg": "US$313 billion — haal ke 12 saal lagbhag 169% zyada",
+        "hi": "US$313 अरब — हाल के 12 साल लगभग 169% ज़्यादा"
+       }
+      },
+      {
+       "name": {
+        "en": "Announced on",
+        "hg": "Ghoshna kab hui",
+        "hi": "घोषणा कब हुई"
+       },
+       "value": {
+        "en": "25 September 2026, marking 12 years of Make in India",
+        "hg": "25 September 2026, Make in India ke 12 saal poore hone par",
+        "hi": "25 सितंबर 2026, मेक इन इंडिया के 12 साल पूरे होने पर"
+       }
+      },
+      {
+       "name": {
+        "en": "Announced by",
+        "hg": "Ghoshna kisne ki",
+        "hi": "घोषणा किसने की"
+       },
+       "value": {
+        "en": "Commerce and Industry Minister Piyush Goyal",
+        "hg": "Vanijya aur Udyog Mantri Piyush Goyal",
+        "hi": "वाणिज्य और उद्योग मंत्री पीयूष गोयल"
+       }
+      },
+      {
+       "name": {
+        "en": "FDI full form",
+        "hg": "FDI ka poora naam",
+        "hi": "FDI का पूरा नाम"
+       },
+       "value": {
+        "en": "Foreign Direct Investment",
+        "hg": "Foreign Direct Investment (Videshi Seedha Nivesh)",
+        "hi": "विदेशी प्रत्यक्ष निवेश"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "PLI results shared alongside (as of 31 March 2026)",
+      "hg": "Saath bataye gaye PLI nateeje (31 March 2026 tak)",
+      "hi": "साथ बताए गए PLI नतीजे (31 मार्च 2026 तक)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Actual investment under PLI",
+        "hg": "PLI ke tahat asal nivesh",
+        "hi": "PLI के तहत असली निवेश"
+       },
+       "value": {
+        "en": "₹2.40 lakh crore",
+        "hg": "₹2.40 lakh crore",
+        "hi": "₹2.40 lakh crore"
+       }
+      },
+      {
+       "name": {
+        "en": "Production / sales",
+        "hg": "Utpaadan / bikri",
+        "hi": "उत्पादन / बिक्री"
+       },
+       "value": {
+        "en": "₹23.8 lakh crore",
+        "hg": "₹23.8 lakh crore",
+        "hi": "₹23.8 lakh crore"
+       }
+      },
+      {
+       "name": {
+        "en": "Exports",
+        "hg": "Niryaat",
+        "hi": "निर्यात"
+       },
+       "value": {
+        "en": "₹15.2 lakh crore",
+        "hg": "₹15.2 lakh crore",
+        "hi": "₹15.2 lakh crore"
+       }
+      },
+      {
+       "name": {
+        "en": "Jobs generated",
+        "hg": "Rozgaar bane",
+        "hi": "रोज़गार बने"
+       },
+       "value": {
+        "en": "Over 14.6 lakh direct and indirect jobs",
+        "hg": "14.6 lakh se zyada seedhe aur apratyaksh rozgaar",
+        "hi": "14.6 लाख से ज़्यादा सीधे और अप्रत्यक्ष रोज़गार"
+       }
+      },
+      {
+       "name": {
+        "en": "Sectors that benefited",
+        "hg": "Laabh paane wale kshetra",
+        "hi": "लाभ पाने वाले क्षेत्र"
+       },
+       "value": {
+        "en": "Electronics and telecom, pharmaceuticals, medical devices, automobiles, IT hardware, speciality steel",
+        "hg": "Electronics aur telecom, dawa, medical device, automobile, IT hardware, speciality steel",
+        "hi": "इलेक्ट्रॉनिक्स और टेलीकॉम, दवा, मेडिकल डिवाइस, ऑटोमोबाइल, IT हार्डवेयर, स्पेशियलिटी स्टील"
+       }
+      },
+      {
+       "name": {
+        "en": "PLI full form",
+        "hg": "PLI ka poora naam",
+        "hi": "PLI का पूरा नाम"
+       },
+       "value": {
+        "en": "Production Linked Incentive",
+        "hg": "Production Linked Incentive (Utpaadan se Juda Protsaahan)",
+        "hi": "उत्पादन से जुड़ा प्रोत्साहन"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "FY26 FDI: US$94.53 billion — India's highest-ever annual inflow.",
+     "Cumulative FY 2014-15 to FY 2025-26: US$843 billion, about 169% above the previous 12 years' US$313 billion.",
+     "Figures announced on 25 September 2026, the 12th anniversary of Make in India.",
+     "PLI by 31 March 2026: ₹2.40 lakh crore investment, ₹15.2 lakh crore exports, over 14.6 lakh jobs."
+    ],
+    "hg": [
+     "FY26 FDI: US$94.53 billion — India ki ab tak ki sabse zyada saalana aamad.",
+     "FY 2014-15 se FY 2025-26 kul: US$843 billion, pehle 12 saal ke US$313 billion se lagbhag 169% zyada.",
+     "Aankde 25 September 2026 ko bataye gaye, Make in India ki 12vi varshgaanth par.",
+     "31 March 2026 tak PLI: ₹2.40 lakh crore nivesh, ₹15.2 lakh crore niryaat, 14.6 lakh se zyada rozgaar."
+    ],
+    "hi": [
+     "वित्त वर्ष 26 FDI: US$94.53 अरब — भारत की अब तक की सबसे ज़्यादा सालाना आमद।",
+     "वित्त वर्ष 2014-15 से 2025-26 कुल: US$843 अरब, पहले 12 साल के US$313 अरब से लगभग 169% ज़्यादा।",
+     "आँकड़े 25 सितंबर 2026 को बताए गए, मेक इन इंडिया की 12वीं वर्षगाँठ पर।",
+     "31 मार्च 2026 तक PLI: ₹2.40 लाख करोड़ निवेश, ₹15.2 लाख करोड़ निर्यात, 14.6 लाख से ज़्यादा रोज़गार।"
+    ]
+   },
+   "title": {
+    "en": "Record FDI — US$94.53 Billion in FY26",
+    "hg": "Record FDI — FY26 me US$94.53 Billion",
+    "hi": "रिकॉर्ड FDI — वित्त वर्ष 26 में US$94.53 अरब"
+   },
+   "trick": {
+    "en": "94.53 in one year, 843 in twelve — FY26 record inside the 12-year total.",
+    "hg": "Ek saal me 94.53, baarah saal me 843 — FY26 ka record 12 saal ke kul ke andar.",
+    "hi": "एक साल में 94.53, बारह साल में 843 — वित्त वर्ष 26 का रिकॉर्ड 12 साल के कुल के अंदर।"
+   }
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "version": 1
 }
