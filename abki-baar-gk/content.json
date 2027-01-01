@@ -2418,6 +2418,268 @@
     "hg": "PMAY-G 1.20/1.30 lakh, pilot 177 Guntur: Andhra + CSIR-CBRI + 3DCP.",
     "hi": "PMAY-G 1.20/1.30 लाख, पायलट 177 गुंटूर: आंध्र + CSIR-CBRI + 3DCP।"
    }
+  },
+  {
+   "category": {
+    "en": "Govt Scheme",
+    "hg": "Sarkari Yojana",
+    "hi": "सरकारी योजना"
+   },
+   "date": "2027-01-01",
+   "id": "khelo-india-sports-goods-manufacturing-scheme",
+   "intro": {
+    "en": "On 28 October 2026 the Union Cabinet approved the Khelo India Sports Goods Manufacturing Scheme to make India a global hub for high-quality sports goods — manufacturing zones, investment support and international certification in one scheme.",
+    "hg": "28 October 2026 ko Kendriya Cabinet ne Khelo India Sports Goods Manufacturing Scheme ko manzoori di, Bharat ko uchch-gunvatta khel samaan ka global hub banane ke liye — manufacturing zone, nivesh sahayata aur antarrashtriya pramanikaran ek hi yojana me.",
+    "hi": "28 अक्टूबर 2026 को केंद्रीय मंत्रिमंडल ने खेलो इंडिया खेल सामान विनिर्माण योजना को मंज़ूरी दी, भारत को उच्च-गुणवत्ता खेल सामान का वैश्विक केंद्र बनाने के लिए — विनिर्माण क्षेत्र, निवेश सहायता और अंतर्राष्ट्रीय प्रमाणीकरण एक ही योजना में।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ ₹1,856.67 crore for FY 2026–27 to 2033–34.",
+      "✗ ₹1,130 crore is only the investment + turnover-linked support part.",
+      "✗ ₹105 crore is only the international certification support part.",
+      "✗ ₹7,395 crore belongs to a different cabinet decision of the same day.",
+      "★ Extra: the scheme was announced in the Union Budget 2026–27."
+     ],
+     "hg": [
+      "✓ ₹1,856.67 crore, FY 2026–27 se 2033–34 ke liye.",
+      "✗ ₹1,130 crore sirf nivesh + turnover-linked sahayata wala hissa hai.",
+      "✗ ₹105 crore sirf antarrashtriya pramanikaran sahayata wala hissa hai.",
+      "✗ ₹7,395 crore usi din ke ek alag cabinet faisle ka hai.",
+      "★ Extra: yojana Kendriya Budget 2026–27 me ghoshit hui thi."
+     ],
+     "hi": [
+      "✓ ₹1,856.67 करोड़, वित्त वर्ष 2026–27 से 2033–34 के लिए।",
+      "✗ ₹1,130 करोड़ केवल निवेश + टर्नओवर-लिंक्ड सहायता वाला हिस्सा है।",
+      "✗ ₹105 करोड़ केवल अंतर्राष्ट्रीय प्रमाणीकरण सहायता वाला हिस्सा है।",
+      "✗ ₹7,395 करोड़ उसी दिन के एक अलग मंत्रिमंडल निर्णय का है।",
+      "★ अतिरिक्त: योजना केंद्रीय बजट 2026–27 में घोषित हुई थी।"
+     ]
+    },
+    "options": [
+     {
+      "en": "₹1,856.67 crore",
+      "hg": "₹1,856.67 crore",
+      "hi": "₹1,856.67 करोड़"
+     },
+     {
+      "en": "₹1,130 crore",
+      "hg": "₹1,130 crore",
+      "hi": "₹1,130 करोड़"
+     },
+     {
+      "en": "₹105 crore",
+      "hg": "₹105 crore",
+      "hi": "₹105 करोड़"
+     },
+     {
+      "en": "₹7,395 crore",
+      "hg": "₹7,395 crore",
+      "hi": "₹7,395 करोड़"
+     }
+    ],
+    "question": {
+     "en": "The total outlay of the Khelo India Sports Goods Manufacturing Scheme is:",
+     "hg": "Khelo India Sports Goods Manufacturing Scheme ka kul parivyay hai:",
+     "hi": "खेलो इंडिया खेल सामान विनिर्माण योजना का कुल परिव्यय है:"
+    }
+   },
+   "order": 8,
+   "sections": [
+    {
+     "label": {
+      "en": "Scheme basics",
+      "hg": "Yojana ki buniyaad",
+      "hi": "योजना की बुनियाद"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Cabinet approval",
+        "hg": "Cabinet manzoori",
+        "hi": "मंत्रिमंडल मंज़ूरी"
+       },
+       "value": {
+        "en": "28 October 2026, Cabinet chaired by PM Narendra Modi.",
+        "hg": "28 October 2026, PM Narendra Modi ki adhyakshta wali Cabinet.",
+        "hi": "28 अक्टूबर 2026, प्रधानमंत्री नरेंद्र मोदी की अध्यक्षता वाली मंत्रिमंडल।"
+       }
+      },
+      {
+       "name": {
+        "en": "Total outlay",
+        "hg": "Kul parivyay",
+        "hi": "कुल परिव्यय"
+       },
+       "value": {
+        "en": "₹1,856.67 crore.",
+        "hg": "₹1,856.67 crore.",
+        "hi": "₹1,856.67 करोड़।"
+       }
+      },
+      {
+       "name": {
+        "en": "Duration",
+        "hg": "Avadhi",
+        "hi": "अवधि"
+       },
+       "value": {
+        "en": "Eight years — FY 2026–27 to FY 2033–34.",
+        "hg": "Aath saal — FY 2026–27 se FY 2033–34 tak.",
+        "hi": "आठ साल — वित्त वर्ष 2026–27 से 2033–34 तक।"
+       }
+      },
+      {
+       "name": {
+        "en": "Announced in",
+        "hg": "Ghoshna kahan hui",
+        "hi": "घोषणा कहाँ हुई"
+       },
+       "value": {
+        "en": "Union Budget 2026–27.",
+        "hg": "Kendriya Budget 2026–27.",
+        "hi": "केंद्रीय बजट 2026–27।"
+       }
+      },
+      {
+       "name": {
+        "en": "Aim",
+        "hg": "Lakshya",
+        "hi": "लक्ष्य"
+       },
+       "value": {
+        "en": "A globally competitive sports goods industry; stronger place in global supply chains.",
+        "hg": "Globally pratispardhi khel samaan udyog; global supply chain me mazboot sthan.",
+        "hi": "वैश्विक रूप से प्रतिस्पर्धी खेल सामान उद्योग; वैश्विक आपूर्ति श्रृंखला में मज़बूत स्थान।"
+       }
+      },
+      {
+       "name": {
+        "en": "Ministry",
+        "hg": "Mantralaya",
+        "hi": "मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Youth Affairs and Sports.",
+        "hg": "Yuva Mamle aur Khel Mantralaya.",
+        "hi": "युवा मामले और खेल मंत्रालय।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "What the money does",
+      "hg": "Paisa kya karega",
+      "hi": "पैसा क्या करेगा"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Sports Goods Manufacturing Zones (SGMZs)",
+        "hg": "Sports Goods Manufacturing Zones (SGMZs)",
+        "hi": "खेल सामान विनिर्माण क्षेत्र (SGMZ)"
+       },
+       "value": {
+        "en": "Dedicated clusters with manufacturers, suppliers, testing labs and design/prototyping centres together.",
+        "hg": "Samarpit cluster jahan nirmata, aapoortikarta, parikshan lab aur design/prototyping centre ek saath honge.",
+        "hi": "समर्पित क्लस्टर जहाँ निर्माता, आपूर्तिकर्ता, परीक्षण प्रयोगशाला और डिज़ाइन/प्रोटोटाइपिंग केंद्र एक साथ होंगे।"
+       }
+      },
+      {
+       "name": {
+        "en": "Investment & production support",
+        "hg": "Nivesh aur utpadan sahayata",
+        "hi": "निवेश और उत्पादन सहायता"
+       },
+       "value": {
+        "en": "₹1,130 crore combined for Anchor Investment Support and Turnover-Linked Support.",
+        "hg": "Anchor Investment Support aur Turnover-Linked Support ke liye kul ₹1,130 crore.",
+        "hi": "एंकर निवेश सहायता और टर्नओवर-लिंक्ड सहायता के लिए कुल ₹1,130 करोड़।"
+       }
+      },
+      {
+       "name": {
+        "en": "Certification support",
+        "hg": "Pramanikaran sahayata",
+        "hi": "प्रमाणीकरण सहायता"
+       },
+       "value": {
+        "en": "₹105 crore to help manufacturers get and renew International Sports Federation certifications.",
+        "hg": "Nirmataon ko Antarrashtriya Khel Mahasangh pramanpatra lene aur renew karne me madad ke liye ₹105 crore.",
+        "hi": "निर्माताओं को अंतर्राष्ट्रीय खेल महासंघ प्रमाणपत्र लेने और नवीनीकृत करने में मदद के लिए ₹105 करोड़।"
+       }
+      },
+      {
+       "name": {
+        "en": "Other focus areas",
+        "hg": "Anya dhyaan kshetra",
+        "hi": "अन्य ध्यान क्षेत्र"
+       },
+       "value": {
+        "en": "Research and innovation, skill development, quality certification, market development and MSME strengthening.",
+        "hg": "Shodh aur navachar, kaushal vikas, gunvatta pramanikaran, bazaar vikas aur MSME mazbooti.",
+        "hi": "शोध और नवाचार, कौशल विकास, गुणवत्ता प्रमाणीकरण, बाज़ार विकास और MSME मज़बूती।"
+       }
+      },
+      {
+       "name": {
+        "en": "Expected gains",
+        "hg": "Apekshit laabh",
+        "hi": "अपेक्षित लाभ"
+       },
+       "value": {
+        "en": "More domestic manufacturing, less import dependence, private investment, jobs and higher exports.",
+        "hg": "Zyada gharelu nirman, kam aayat nirbharta, niji nivesh, rozgaar aur zyada niryaat.",
+        "hi": "अधिक घरेलू निर्माण, कम आयात निर्भरता, निजी निवेश, रोज़गार और अधिक निर्यात।"
+       }
+      },
+      {
+       "name": {
+        "en": "Exam trap",
+        "hg": "Exam trap",
+        "hi": "परीक्षा ट्रैप"
+       },
+       "value": {
+        "en": "This is about making sports goods, not the athlete-training side of Khelo India.",
+        "hg": "Ye khel samaan banane ke baare me hai, Khelo India ke khiladi-prashikshan hisse ke baare me nahi.",
+        "hi": "यह खेल सामान बनाने के बारे में है, खेलो इंडिया के खिलाड़ी-प्रशिक्षण हिस्से के बारे में नहीं।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Cabinet approved 28 Oct 2026; outlay ₹1,856.67 crore till 2033–34.",
+     "Announced in Budget 2026–27; run by Youth Affairs & Sports Ministry.",
+     "₹1,130 crore investment/production support + ₹105 crore certification.",
+     "Sports Goods Manufacturing Zones for cluster-based production."
+    ],
+    "hg": [
+     "Cabinet manzoori 28 Oct 2026; parivyay ₹1,856.67 crore, 2033–34 tak.",
+     "Budget 2026–27 me ghoshit; Yuva Mamle aur Khel Mantralaya chalata hai.",
+     "₹1,130 crore nivesh/utpadan sahayata + ₹105 crore pramanikaran.",
+     "Cluster-based utpadan ke liye Sports Goods Manufacturing Zones."
+    ],
+    "hi": [
+     "मंत्रिमंडल मंज़ूरी 28 अक्टूबर 2026; परिव्यय ₹1,856.67 करोड़, 2033–34 तक।",
+     "बजट 2026–27 में घोषित; युवा मामले और खेल मंत्रालय चलाता है।",
+     "₹1,130 करोड़ निवेश/उत्पादन सहायता + ₹105 करोड़ प्रमाणीकरण।",
+     "क्लस्टर-आधारित उत्पादन के लिए खेल सामान विनिर्माण क्षेत्र।"
+    ]
+   },
+   "title": {
+    "en": "Khelo India Sports Goods Manufacturing Scheme — ₹1,856.67 Crore",
+    "hg": "Khelo India Sports Goods Manufacturing Scheme — ₹1,856.67 Crore",
+    "hi": "खेलो इंडिया खेल सामान विनिर्माण योजना — ₹1,856.67 करोड़"
+   },
+   "trick": {
+    "en": "Number trick: '1856 kul, 1130 nivesh, 105 certificate' — total, investment, certification.",
+    "hg": "Ank trick: '1856 kul, 1130 nivesh, 105 certificate' — kul, nivesh, pramanikaran.",
+    "hi": "अंक तरकीब: '1856 कुल, 1130 निवेश, 105 प्रमाणपत्र' — कुल, निवेश, प्रमाणीकरण।"
+   }
   }
  ],
  "static": [
@@ -18408,6 +18670,2222 @@
     "en": "16,844 me sirf 22 late, sevayein 206: PRAVAAH par online aavedan.",
     "hg": "16,844 me sirf 22 late, sevayein 206: PRAVAAH par online aavedan.",
     "hi": "16,844 में सिर्फ़ 22 देर से, सेवाएँ 206: PRAVAAH पर ऑनलाइन आवेदन।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Reports & Indices",
+    "hg": "Imp News — Reports & Indices",
+    "hi": "ख़ास ख़बर — रिपोर्ट व सूचकांक"
+   },
+   "date": "2027-01-01",
+   "id": "india-electric-mobility-index-2025",
+   "intro": {
+    "en": "NITI Aayog's second India Electric Mobility Index (IEMI) 2025, made with WRI India, scores all 36 States/UTs out of 100 on EV adoption, charging readiness and innovation. Delhi kept the top spot; only Maharashtra and Karnataka among large states are top performers.",
+    "hg": "NITI Aayog ka dusra India Electric Mobility Index (IEMI) 2025, WRI India ke saath bana, sabhi 36 Rajya/UT ko EV apnane, charging taiyaari aur innovation par 100 me se score deta hai. Delhi top par raha; bade rajyon me sirf Maharashtra aur Karnataka top performer hain.",
+    "hi": "नीति आयोग का दूसरा भारत इलेक्ट्रिक मोबिलिटी इंडेक्स (IEMI) 2025, WRI India के साथ बना, सभी 36 राज्य/केंद्रशासित प्रदेशों को EV अपनाने, चार्जिंग तैयारी और नवाचार पर 100 में से स्कोर देता है। दिल्ली शीर्ष पर रहा; बड़े राज्यों में केवल महाराष्ट्र और कर्नाटक शीर्ष प्रदर्शनकर्ता हैं।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ Delhi — 84, the highest score in India, up from 77 in the previous edition.",
+      "✗ Maharashtra — 78 is second, not first.",
+      "✗ Karnataka — 73 is third, though it leads charging readiness with 97.",
+      "✗ Chandigarh — 71 is fourth, down one place.",
+      "★ Extra: Goa (65) jumped ten places to complete the top five."
+     ],
+     "hg": [
+      "✓ Delhi — 84, Bharat ka sabse zyada score, pichhle edition ke 77 se upar.",
+      "✗ Maharashtra — 78 dusra hai, pehla nahi.",
+      "✗ Karnataka — 73 teesra hai, haalaanki charging readiness me 97 ke saath aage hai.",
+      "✗ Chandigarh — 71 chautha hai, ek sthan neeche.",
+      "★ Extra: Goa (65) das sthan chhalang lagakar top paanch me aaya."
+     ],
+     "hi": [
+      "✓ दिल्ली — 84, भारत का सबसे अधिक स्कोर, पिछले संस्करण के 77 से ऊपर।",
+      "✗ महाराष्ट्र — 78 दूसरा है, पहला नहीं।",
+      "✗ कर्नाटक — 73 तीसरा है, हालाँकि चार्जिंग तैयारी में 97 के साथ आगे है।",
+      "✗ चंडीगढ़ — 71 चौथा है, एक स्थान नीचे।",
+      "★ अतिरिक्त: गोवा (65) दस स्थान की छलांग लगाकर शीर्ष पाँच में आया।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Delhi — 84",
+      "hg": "Delhi — 84",
+      "hi": "दिल्ली — 84"
+     },
+     {
+      "en": "Maharashtra — 78",
+      "hg": "Maharashtra — 78",
+      "hi": "महाराष्ट्र — 78"
+     },
+     {
+      "en": "Karnataka — 73",
+      "hg": "Karnataka — 73",
+      "hi": "कर्नाटक — 73"
+     },
+     {
+      "en": "Chandigarh — 71",
+      "hg": "Chandigarh — 71",
+      "hi": "चंडीगढ़ — 71"
+     }
+    ],
+    "question": {
+     "en": "Which State/UT topped the India Electric Mobility Index 2025, and with what score?",
+     "hg": "India Electric Mobility Index 2025 me kaun sa Rajya/UT top par raha, aur kitne score ke saath?",
+     "hi": "भारत इलेक्ट्रिक मोबिलिटी इंडेक्स 2025 में कौन सा राज्य/केंद्रशासित प्रदेश शीर्ष पर रहा, और कितने स्कोर के साथ?"
+    }
+   },
+   "order": 43,
+   "sections": [
+    {
+     "label": {
+      "en": "Top performers (score / 100)",
+      "hg": "Top performer (score / 100)",
+      "hi": "शीर्ष प्रदर्शनकर्ता (स्कोर / 100)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "1. Delhi",
+        "hg": "1. Delhi",
+        "hi": "1. दिल्ली"
+       },
+       "value": {
+        "en": "84 — highest in India, up from 77 last edition.",
+        "hg": "84 — Bharat me sabse zyada, pichhle edition ke 77 se upar.",
+        "hi": "84 — भारत में सबसे अधिक, पिछले संस्करण के 77 से ऊपर।"
+       }
+      },
+      {
+       "name": {
+        "en": "2. Maharashtra",
+        "hg": "2. Maharashtra",
+        "hi": "2. महाराष्ट्र"
+       },
+       "value": {
+        "en": "78 — second again, up from 68.",
+        "hg": "78 — phir dusre sthan par, 68 se badha.",
+        "hi": "78 — फिर दूसरे स्थान पर, 68 से बढ़ा।"
+       }
+      },
+      {
+       "name": {
+        "en": "3. Karnataka",
+        "hg": "3. Karnataka",
+        "hi": "3. कर्नाटक"
+       },
+       "value": {
+        "en": "73 — moved up to third, overtaking Chandigarh.",
+        "hg": "73 — teesre sthan par aaya, Chandigarh ko peeche chhoda.",
+        "hi": "73 — तीसरे स्थान पर आया, चंडीगढ़ को पीछे छोड़ा।"
+       }
+      },
+      {
+       "name": {
+        "en": "4. Chandigarh",
+        "hg": "4. Chandigarh",
+        "hi": "4. चंडीगढ़"
+       },
+       "value": {
+        "en": "71 — slipped to fourth despite improving from 65.",
+        "hg": "71 — 65 se sudhar ke bawjud chauthe sthan par khisaka.",
+        "hi": "71 — 65 से सुधार के बावजूद चौथे स्थान पर खिसका।"
+       }
+      },
+      {
+       "name": {
+        "en": "5. Goa",
+        "hg": "5. Goa",
+        "hi": "5. गोवा"
+       },
+       "value": {
+        "en": "65 — jumped ten places into the top five.",
+        "hg": "65 — das sthan ki chhalang ke saath top paanch me.",
+        "hi": "65 — दस स्थान की छलांग के साथ शीर्ष पाँच में।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Frontrunners — large states",
+      "hg": "Frontrunner — bade rajya",
+      "hi": "अग्रणी — बड़े राज्य"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Tamil Nadu",
+        "hg": "Tamil Nadu",
+        "hi": "तमिलनाडु"
+       },
+       "value": {
+        "en": "61 — best among the frontrunner large states.",
+        "hg": "61 — frontrunner bade rajyon me sabse aage.",
+        "hi": "61 — अग्रणी बड़े राज्यों में सबसे आगे।"
+       }
+      },
+      {
+       "name": {
+        "en": "Madhya Pradesh",
+        "hg": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+       },
+       "value": {
+        "en": "59",
+        "hg": "59",
+        "hi": "59"
+       }
+      },
+      {
+       "name": {
+        "en": "Odisha",
+        "hg": "Odisha",
+        "hi": "ओडिशा"
+       },
+       "value": {
+        "en": "55",
+        "hg": "55",
+        "hi": "55"
+       }
+      },
+      {
+       "name": {
+        "en": "Andhra Pradesh",
+        "hg": "Andhra Pradesh",
+        "hi": "आंध्र प्रदेश"
+       },
+       "value": {
+        "en": "52",
+        "hg": "52",
+        "hi": "52"
+       }
+      },
+      {
+       "name": {
+        "en": "Telangana, Haryana, Rajasthan, Uttar Pradesh",
+        "hg": "Telangana, Haryana, Rajasthan, Uttar Pradesh",
+        "hi": "तेलंगाना, हरियाणा, राजस्थान, उत्तर प्रदेश"
+       },
+       "value": {
+        "en": "51 each — four states tied at the same score.",
+        "hg": "51 pratyek — chaar rajya ek hi score par barabar.",
+        "hi": "51 प्रत्येक — चार राज्य एक ही स्कोर पर बराबर।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "How the index works",
+      "hg": "Index kaise kaam karta hai",
+      "hi": "इंडेक्स कैसे काम करता है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Made by",
+        "hg": "Banaya kisne",
+        "hi": "बनाया किसने"
+       },
+       "value": {
+        "en": "NITI Aayog with WRI India; this is the second edition.",
+        "hg": "NITI Aayog ne WRI India ke saath; ye dusra edition hai.",
+        "hi": "नीति आयोग ने WRI India के साथ; यह दूसरा संस्करण है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Coverage",
+        "hg": "Coverage",
+        "hi": "कवरेज"
+       },
+       "value": {
+        "en": "All 36 States/UTs; scores ranged 10–84, median 40 (up from 36).",
+        "hg": "Sabhi 36 Rajya/UT; score 10–84 ke beech, median 40 (36 se badha).",
+        "hi": "सभी 36 राज्य/केंद्रशासित प्रदेश; स्कोर 10–84 के बीच, माध्यिका 40 (36 से बढ़ी)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Three pillars, 16 indicators",
+        "hg": "Teen stambh, 16 sanketak",
+        "hi": "तीन स्तंभ, 16 संकेतक"
+       },
+       "value": {
+        "en": "Transport Electrification 50%, Charging Infrastructure Readiness 30%, EV Research & Innovation 20%.",
+        "hg": "Transport Electrification 50%, Charging Infrastructure Readiness 30%, EV Research & Innovation 20%.",
+        "hi": "परिवहन विद्युतीकरण 50%, चार्जिंग अवसंरचना तैयारी 30%, EV अनुसंधान व नवाचार 20%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Charging champion",
+        "hg": "Charging champion",
+        "hi": "चार्जिंग चैंपियन"
+       },
+       "value": {
+        "en": "Karnataka scored 97 in Charging Infrastructure Readiness — highest in India, ahead of Goa (92) and Maharashtra (91).",
+        "hg": "Karnataka ne Charging Infrastructure Readiness me 97 score kiya — Bharat me sabse zyada, Goa (92) aur Maharashtra (91) se aage.",
+        "hi": "कर्नाटक ने चार्जिंग अवसंरचना तैयारी में 97 स्कोर किया — भारत में सबसे अधिक, गोवा (92) और महाराष्ट्र (91) से आगे।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Delhi 84, Maharashtra 78, Karnataka 73 — the top three to remember.",
+     "Chandigarh 71 and Goa 65 complete the top five.",
+     "Median score rose to 40; range across 36 States/UTs was 10–84.",
+     "Pillars: electrification 50%, charging 30%, innovation 20%."
+    ],
+    "hg": [
+     "Delhi 84, Maharashtra 78, Karnataka 73 — ye top teen yaad rakho.",
+     "Chandigarh 71 aur Goa 65 se top paanch pure hote hain.",
+     "Median score 40 ho gaya; 36 Rajya/UT me range 10–84 raha.",
+     "Stambh: electrification 50%, charging 30%, innovation 20%."
+    ],
+    "hi": [
+     "दिल्ली 84, महाराष्ट्र 78, कर्नाटक 73 — ये शीर्ष तीन याद रखो।",
+     "चंडीगढ़ 71 और गोवा 65 से शीर्ष पाँच पूरे होते हैं।",
+     "माध्यिका स्कोर 40 हो गया; 36 राज्य/केंद्रशासित प्रदेशों में रेंज 10–84 रही।",
+     "स्तंभ: विद्युतीकरण 50%, चार्जिंग 30%, नवाचार 20%।"
+    ]
+   },
+   "title": {
+    "en": "India Electric Mobility Index 2025 — Delhi Tops with 84",
+    "hg": "India Electric Mobility Index 2025 — Delhi 84 ke saath Top",
+    "hi": "भारत इलेक्ट्रिक मोबिलिटी इंडेक्स 2025 — दिल्ली 84 के साथ शीर्ष पर"
+   },
+   "trick": {
+    "en": "Top-5 trick: 'De-Ma-Ka-Cha-Go' — Delhi, Maharashtra, Karnataka, Chandigarh, Goa; scores 84-78-73-71-65.",
+    "hg": "Top-5 trick: 'De-Ma-Ka-Cha-Go' — Delhi, Maharashtra, Karnataka, Chandigarh, Goa; score 84-78-73-71-65.",
+    "hi": "शीर्ष-5 तरकीब: 'दे-म-क-च-गो' — दिल्ली, महाराष्ट्र, कर्नाटक, चंडीगढ़, गोवा; स्कोर 84-78-73-71-65।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Environment",
+    "hg": "Imp News — Environment",
+    "hi": "ख़ास ख़बर — पर्यावरण"
+   },
+   "date": "2027-01-01",
+   "id": "swachh-vayu-sarvekshan-2026",
+   "intro": {
+    "en": "Both lists below are from the SAME edition — the 5th Swachh Vayu Sarvekshan 2026 (awards 7 September 2026) under the National Clean Air Programme. Do not mix years: Category-I is cities above 10 lakh population, Category-II is 3–10 lakh. Scores are out of 200 and reward pollution-control efforts, not AQI alone.",
+    "hg": "Neeche ki dono list EK HI edition ki hain — 5th Swachh Vayu Sarvekshan 2026 (puraskar 7 September 2026), National Clean Air Programme ke tahat. Saal mat milao: Category-I 10 lakh se zyada aabadi wale sheher, Category-II 3–10 lakh wale. Score 200 me se hai aur ye pradushan-niyantran ke prayason ko inaam deta hai, sirf AQI ko nahi.",
+    "hi": "नीचे की दोनों सूचियाँ एक ही संस्करण की हैं — 5वाँ स्वच्छ वायु सर्वेक्षण 2026 (पुरस्कार 7 सितंबर 2026), राष्ट्रीय स्वच्छ वायु कार्यक्रम के तहत। वर्ष मत मिलाओ: श्रेणी-I 10 लाख से अधिक आबादी वाले शहर, श्रेणी-II 3–10 लाख वाले। स्कोर 200 में से है और यह प्रदूषण-नियंत्रण प्रयासों को पुरस्कृत करता है, केवल AQI को नहीं।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ Rourkela (Odisha) — 198.5/200, Category-II topper.",
+      "✗ Lucknow topped Category-I (above 10 lakh) with 198.",
+      "✗ Indore was second in Category-I with 197.",
+      "✗ Kalinga Nagar topped Category-III (below 3 lakh).",
+      "★ Extra: Firozabad and Guntur shared second place in Category-II at 195."
+     ],
+     "hg": [
+      "✓ Rourkela (Odisha) — 198.5/200, Category-II topper.",
+      "✗ Lucknow Category-I (10 lakh se zyada) me 198 ke saath top raha.",
+      "✗ Indore Category-I me 197 ke saath dusra raha.",
+      "✗ Kalinga Nagar Category-III (3 lakh se kam) me top raha.",
+      "★ Extra: Firozabad aur Guntur Category-II me 195 par dusra sthan baant-te hain."
+     ],
+     "hi": [
+      "✓ राउरकेला (ओडिशा) — 198.5/200, श्रेणी-II टॉपर।",
+      "✗ लखनऊ श्रेणी-I (10 लाख से अधिक) में 198 के साथ शीर्ष रहा।",
+      "✗ इंदौर श्रेणी-I में 197 के साथ दूसरा रहा।",
+      "✗ कलिंग नगर श्रेणी-III (3 लाख से कम) में शीर्ष रहा।",
+      "★ अतिरिक्त: फिरोज़ाबाद और गुंटूर श्रेणी-II में 195 पर दूसरा स्थान बाँटते हैं।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Lucknow",
+      "hg": "Lucknow",
+      "hi": "लखनऊ"
+     },
+     {
+      "en": "Rourkela",
+      "hg": "Rourkela",
+      "hi": "राउरकेला"
+     },
+     {
+      "en": "Indore",
+      "hg": "Indore",
+      "hi": "इंदौर"
+     },
+     {
+      "en": "Kalinga Nagar",
+      "hg": "Kalinga Nagar",
+      "hi": "कलिंग नगर"
+     }
+    ],
+    "question": {
+     "en": "In Swachh Vayu Sarvekshan 2026, which city topped Category-II (population 3–10 lakh)?",
+     "hg": "Swachh Vayu Sarvekshan 2026 me Category-II (aabadi 3–10 lakh) me kaun sa sheher top par raha?",
+     "hi": "स्वच्छ वायु सर्वेक्षण 2026 में श्रेणी-II (आबादी 3–10 लाख) में कौन सा शहर शीर्ष पर रहा?"
+    }
+   },
+   "order": 44,
+   "sections": [
+    {
+     "label": {
+      "en": "2026 Category-I — population above 10 lakh",
+      "hg": "2026 Category-I — aabadi 10 lakh se zyada",
+      "hi": "2026 श्रेणी-I — आबादी 10 लाख से अधिक"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Rank 1 — Lucknow (UP)",
+        "hg": "Rank 1 — Lucknow (UP)",
+        "hi": "रैंक 1 — लखनऊ (उ.प्र.)"
+       },
+       "value": {
+        "en": "198/200 — first time on top, ahead of Indore.",
+        "hg": "198/200 — pehli baar top par, Indore se aage.",
+        "hi": "198/200 — पहली बार शीर्ष पर, इंदौर से आगे।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 2 — Indore (MP)",
+        "hg": "Rank 2 — Indore (MP)",
+        "hi": "रैंक 2 — इंदौर (म.प्र.)"
+       },
+       "value": {
+        "en": "197/200 — just one point behind Lucknow.",
+        "hg": "197/200 — Lucknow se sirf ek ank peeche.",
+        "hi": "197/200 — लखनऊ से केवल एक अंक पीछे।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 3 — Jabalpur (MP)",
+        "hg": "Rank 3 — Jabalpur (MP)",
+        "hi": "रैंक 3 — जबलपुर (म.प्र.)"
+       },
+       "value": {
+        "en": "195/200",
+        "hg": "195/200",
+        "hi": "195/200"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 4 (tie) — Bhopal (MP) & Agra (UP)",
+        "hg": "Rank 4 (barabar) — Bhopal (MP) aur Agra (UP)",
+        "hi": "रैंक 4 (बराबर) — भोपाल (म.प्र.) और आगरा (उ.प्र.)"
+       },
+       "value": {
+        "en": "192/200 each — joint fourth.",
+        "hg": "192/200 pratyek — sanyukt chauthe.",
+        "hi": "192/200 प्रत्येक — संयुक्त चौथे।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 5–6 — Surat (Gujarat), Raipur (Chhattisgarh)",
+        "hg": "Rank 5–6 — Surat (Gujarat), Raipur (Chhattisgarh)",
+        "hi": "रैंक 5–6 — सूरत (गुजरात), रायपुर (छत्तीसगढ़)"
+       },
+       "value": {
+        "en": "Surat 191, Raipur 189.",
+        "hg": "Surat 191, Raipur 189.",
+        "hi": "सूरत 191, रायपुर 189।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 7 (tie) — Thane, Chandigarh, Rajkot",
+        "hg": "Rank 7 (barabar) — Thane, Chandigarh, Rajkot",
+        "hi": "रैंक 7 (बराबर) — ठाणे, चंडीगढ़, राजकोट"
+       },
+       "value": {
+        "en": "187/200 each — three cities share seventh place.",
+        "hg": "187/200 pratyek — teen sheher saatva sthan baant-te hain.",
+        "hi": "187/200 प्रत्येक — तीन शहर सातवाँ स्थान बाँटते हैं।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "2026 Category-II — population 3–10 lakh",
+      "hg": "2026 Category-II — aabadi 3–10 lakh",
+      "hi": "2026 श्रेणी-II — आबादी 3–10 लाख"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Rank 1 — Rourkela (Odisha)",
+        "hg": "Rank 1 — Rourkela (Odisha)",
+        "hi": "रैंक 1 — राउरकेला (ओडिशा)"
+       },
+       "value": {
+        "en": "198.5/200 — highest score in this category.",
+        "hg": "198.5/200 — is category ka sabse zyada score.",
+        "hi": "198.5/200 — इस श्रेणी का सबसे अधिक स्कोर।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 2 (tie) — Firozabad (UP) & Guntur (AP)",
+        "hg": "Rank 2 (barabar) — Firozabad (UP) aur Guntur (AP)",
+        "hi": "रैंक 2 (बराबर) — फिरोज़ाबाद (उ.प्र.) और गुंटूर (आं.प्र.)"
+       },
+       "value": {
+        "en": "195/200 each — joint second.",
+        "hg": "195/200 pratyek — sanyukt dusre.",
+        "hi": "195/200 प्रत्येक — संयुक्त दूसरे।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 3 — Amravati (Maharashtra)",
+        "hg": "Rank 3 — Amravati (Maharashtra)",
+        "hi": "रैंक 3 — अमरावती (महाराष्ट्र)"
+       },
+       "value": {
+        "en": "194/200",
+        "hg": "194/200",
+        "hi": "194/200"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 4 — Bhubaneswar (Odisha)",
+        "hg": "Rank 4 — Bhubaneswar (Odisha)",
+        "hi": "रैंक 4 — भुवनेश्वर (ओडिशा)"
+       },
+       "value": {
+        "en": "193.5/200",
+        "hg": "193.5/200",
+        "hi": "193.5/200"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 5–6 — Jhansi (UP), Alwar (Rajasthan)",
+        "hg": "Rank 5–6 — Jhansi (UP), Alwar (Rajasthan)",
+        "hi": "रैंक 5–6 — झाँसी (उ.प्र.), अलवर (राजस्थान)"
+       },
+       "value": {
+        "en": "Jhansi 192.5, Alwar 192.",
+        "hg": "Jhansi 192.5, Alwar 192.",
+        "hi": "झाँसी 192.5, अलवर 192।"
+       }
+      },
+      {
+       "name": {
+        "en": "Rank 7 — Latur (Maharashtra)",
+        "hg": "Rank 7 — Latur (Maharashtra)",
+        "hi": "रैंक 7 — लातूर (महाराष्ट्र)"
+       },
+       "value": {
+        "en": "188.5/200. Next: Moradabad, Noida, Udaipur tied at rank 8 (187.5).",
+        "hg": "188.5/200. Aage: Moradabad, Noida, Udaipur rank 8 par barabar (187.5).",
+        "hi": "188.5/200। आगे: मुरादाबाद, नोएडा, उदयपुर रैंक 8 पर बराबर (187.5)।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Survey basics",
+      "hg": "Sarvekshan ki buniyaad",
+      "hi": "सर्वेक्षण की बुनियाद"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Edition & programme",
+        "hg": "Edition aur programme",
+        "hi": "संस्करण और कार्यक्रम"
+       },
+       "value": {
+        "en": "5th edition, 2026; under NCAP of the Environment Ministry (MoEFCC), assessed with CPCB.",
+        "hg": "5th edition, 2026; Paryavaran Mantralaya (MoEFCC) ke NCAP ke tahat, CPCB ke saath mulyankan.",
+        "hi": "5वाँ संस्करण, 2026; पर्यावरण मंत्रालय (MoEFCC) के NCAP के तहत, CPCB के साथ मूल्यांकन।"
+       }
+      },
+      {
+       "name": {
+        "en": "Coverage",
+        "hg": "Coverage",
+        "hi": "कवरेज"
+       },
+       "value": {
+        "en": "130 NCAP cities ranked in three population categories.",
+        "hg": "130 NCAP sheher teen aabadi categories me ranked.",
+        "hi": "130 NCAP शहर तीन आबादी श्रेणियों में रैंक किए गए।"
+       }
+      },
+      {
+       "name": {
+        "en": "Category-III (below 3 lakh) topper",
+        "hg": "Category-III (3 lakh se kam) topper",
+        "hi": "श्रेणी-III (3 लाख से कम) टॉपर"
+       },
+       "value": {
+        "en": "Kalinga Nagar (Odisha), 198.5 — Odisha topped two of three categories.",
+        "hg": "Kalinga Nagar (Odisha), 198.5 — Odisha teen me se do categories me top raha.",
+        "hi": "कलिंग नगर (ओडिशा), 198.5 — ओडिशा तीन में से दो श्रेणियों में शीर्ष रहा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Exam trap",
+        "hg": "Exam trap",
+        "hi": "परीक्षा ट्रैप"
+       },
+       "value": {
+        "en": "Ranking rewards action taken (dust, vehicles, industry), so a top city may still miss the PM10 standard of 60 µg/m³.",
+        "hg": "Ranking kiye gaye kaam (dhool, vahan, udyog) ko inaam deti hai, isliye top sheher bhi PM10 ke 60 µg/m³ manak se peeche ho sakta hai.",
+        "hi": "रैंकिंग किए गए कार्य (धूल, वाहन, उद्योग) को पुरस्कृत करती है, इसलिए शीर्ष शहर भी PM10 के 60 µg/m³ मानक से पीछे हो सकता है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Category-I (above 10 lakh): Lucknow 198, Indore 197, Jabalpur 195.",
+     "Category-II (3–10 lakh): Rourkela 198.5; Firozabad & Guntur joint 2nd.",
+     "Both lists are 2026, 5th edition, under NCAP — year mix-up is the trap.",
+     "Scores /200 measure clean-air efforts, not cleanest air alone."
+    ],
+    "hg": [
+     "Category-I (10 lakh se zyada): Lucknow 198, Indore 197, Jabalpur 195.",
+     "Category-II (3–10 lakh): Rourkela 198.5; Firozabad aur Guntur sanyukt dusre.",
+     "Dono list 2026, 5th edition, NCAP ke tahat hain — saal milana hi trap hai.",
+     "Score /200 saaf-hawa ke prayas naapta hai, sirf sabse saaf hawa nahi."
+    ],
+    "hi": [
+     "श्रेणी-I (10 लाख से अधिक): लखनऊ 198, इंदौर 197, जबलपुर 195।",
+     "श्रेणी-II (3–10 लाख): राउरकेला 198.5; फिरोज़ाबाद और गुंटूर संयुक्त दूसरे।",
+     "दोनों सूचियाँ 2026, 5वाँ संस्करण, NCAP के तहत हैं — वर्ष मिलाना ही ट्रैप है।",
+     "स्कोर /200 स्वच्छ-वायु प्रयास मापता है, केवल सबसे स्वच्छ हवा नहीं।"
+    ]
+   },
+   "title": {
+    "en": "Swachh Vayu Sarvekshan 2026 — Lucknow & Rourkela Top Clean-Air Lists",
+    "hg": "Swachh Vayu Sarvekshan 2026 — Lucknow aur Rourkela Clean-Air List me Top",
+    "hi": "स्वच्छ वायु सर्वेक्षण 2026 — लखनऊ और राउरकेला स्वच्छ-वायु सूची में शीर्ष पर"
+   },
+   "trick": {
+    "en": "Toppers trick: 'Bade me Lucknow, beech me Rourkela, chhote me Kalinga' — big, medium, small category winners.",
+    "hg": "Topper trick: 'Bade me Lucknow, beech me Rourkela, chhote me Kalinga' — badi, beech wali, chhoti category ke vijeta.",
+    "hi": "टॉपर तरकीब: 'बड़े में लखनऊ, बीच में राउरकेला, छोटे में कलिंग' — बड़ी, बीच वाली, छोटी श्रेणी के विजेता।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Reports & Indices",
+    "hg": "Imp News — Reports & Indices",
+    "hi": "ख़ास ख़बर — रिपोर्ट व सूचकांक"
+   },
+   "date": "2027-01-01",
+   "id": "oxford-economics-global-cities-index-2026",
+   "intro": {
+    "en": "The Oxford Economics Global Cities Index ranks 1,000 cities across 163 countries. No Indian city is in the global top 100 — Delhi at 268 leads India, followed by Bengaluru and Mumbai. Learn the verified top ranks only.",
+    "hg": "Oxford Economics Global Cities Index 163 deshon ke 1,000 shehron ko rank karta hai. Koi Bharatiya sheher global top 100 me nahi hai — Delhi 268 par Bharat me aage hai, phir Bengaluru aur Mumbai. Sirf verify hue top rank yaad karo.",
+    "hi": "ऑक्सफोर्ड इकोनॉमिक्स ग्लोबल सिटीज़ इंडेक्स 163 देशों के 1,000 शहरों को रैंक करता है। कोई भारतीय शहर वैश्विक शीर्ष 100 में नहीं है — दिल्ली 268 पर भारत में आगे है, फिर बेंगलुरु और मुंबई। केवल सत्यापित शीर्ष रैंक याद करो।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ Delhi — 268, India's highest-ranked city in the index.",
+      "✗ Bengaluru — 311 is second in India.",
+      "✗ Mumbai — 330 is third in India.",
+      "✗ Chennai — 381 is fourth in India.",
+      "★ Extra: New York, London and Paris hold the global top three."
+     ],
+     "hg": [
+      "✓ Delhi — 268, index me Bharat ka sabse uncha ranked sheher.",
+      "✗ Bengaluru — 311 Bharat me dusra hai.",
+      "✗ Mumbai — 330 Bharat me teesra hai.",
+      "✗ Chennai — 381 Bharat me chautha hai.",
+      "★ Extra: New York, London aur Paris global top teen par hain."
+     ],
+     "hi": [
+      "✓ दिल्ली — 268, इंडेक्स में भारत का सबसे ऊँचा रैंक वाला शहर।",
+      "✗ बेंगलुरु — 311 भारत में दूसरा है।",
+      "✗ मुंबई — 330 भारत में तीसरा है।",
+      "✗ चेन्नई — 381 भारत में चौथा है।",
+      "★ अतिरिक्त: न्यूयॉर्क, लंदन और पेरिस वैश्विक शीर्ष तीन पर हैं।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Bengaluru — 311",
+      "hg": "Bengaluru — 311",
+      "hi": "बेंगलुरु — 311"
+     },
+     {
+      "en": "Mumbai — 330",
+      "hg": "Mumbai — 330",
+      "hi": "मुंबई — 330"
+     },
+     {
+      "en": "Delhi — 268",
+      "hg": "Delhi — 268",
+      "hi": "दिल्ली — 268"
+     },
+     {
+      "en": "Chennai — 381",
+      "hg": "Chennai — 381",
+      "hi": "चेन्नई — 381"
+     }
+    ],
+    "question": {
+     "en": "In the Oxford Economics Global Cities Index, India's highest-ranked city and its global rank are:",
+     "hg": "Oxford Economics Global Cities Index me Bharat ka sabse uncha ranked sheher aur uska global rank hai:",
+     "hi": "ऑक्सफोर्ड इकोनॉमिक्स ग्लोबल सिटीज़ इंडेक्स में भारत का सबसे ऊँचा रैंक वाला शहर और उसका वैश्विक रैंक है:"
+    }
+   },
+   "order": 45,
+   "sections": [
+    {
+     "label": {
+      "en": "India's top six — global rank",
+      "hg": "Bharat ke top chhah — global rank",
+      "hi": "भारत के शीर्ष छह — वैश्विक रैंक"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "1 in India — Delhi",
+        "hg": "Bharat me 1 — Delhi",
+        "hi": "भारत में 1 — दिल्ली"
+       },
+       "value": {
+        "en": "268 globally — India's highest-ranked city.",
+        "hg": "268 globally — Bharat ka sabse uncha ranked sheher.",
+        "hi": "268 वैश्विक — भारत का सबसे ऊँचा रैंक वाला शहर।"
+       }
+      },
+      {
+       "name": {
+        "en": "2 — Bengaluru",
+        "hg": "2 — Bengaluru",
+        "hi": "2 — बेंगलुरु"
+       },
+       "value": {
+        "en": "311 — climbed 20 places; named a 'City to Watch'.",
+        "hg": "311 — 20 sthan upar chadha; 'City to Watch' ghoshit.",
+        "hi": "311 — 20 स्थान ऊपर चढ़ा; 'City to Watch' घोषित।"
+       }
+      },
+      {
+       "name": {
+        "en": "3 — Mumbai",
+        "hg": "3 — Mumbai",
+        "hi": "3 — मुंबई"
+       },
+       "value": {
+        "en": "330 — India's strongest for corporate headquarters (23rd worldwide in that category).",
+        "hg": "330 — corporate headquarters me Bharat me sabse mazboot (us category me duniya me 23rd).",
+        "hi": "330 — कॉर्पोरेट मुख्यालयों में भारत में सबसे मज़बूत (उस श्रेणी में दुनिया में 23वाँ)।"
+       }
+      },
+      {
+       "name": {
+        "en": "4 — Chennai",
+        "hg": "4 — Chennai",
+        "hi": "4 — चेन्नई"
+       },
+       "value": {
+        "en": "381",
+        "hg": "381",
+        "hi": "381"
+       }
+      },
+      {
+       "name": {
+        "en": "5 — Hyderabad",
+        "hg": "5 — Hyderabad",
+        "hi": "5 — हैदराबाद"
+       },
+       "value": {
+        "en": "421",
+        "hg": "421",
+        "hi": "421"
+       }
+      },
+      {
+       "name": {
+        "en": "6 — Pune",
+        "hg": "6 — Pune",
+        "hi": "6 — पुणे"
+       },
+       "value": {
+        "en": "427 — sixth Indian city in the list.",
+        "hg": "427 — list me chhatha Bharatiya sheher.",
+        "hi": "427 — सूची में छठा भारतीय शहर।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Next Indian cities",
+      "hg": "Agle Bharatiya sheher",
+      "hi": "अगले भारतीय शहर"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "7 — Thrissur (Kerala)",
+        "hg": "7 — Thrissur (Kerala)",
+        "hi": "7 — त्रिशूर (केरल)"
+       },
+       "value": {
+        "en": "477 — Kerala's top city, ahead of Kochi.",
+        "hg": "477 — Kerala ka top sheher, Kochi se aage.",
+        "hi": "477 — केरल का शीर्ष शहर, कोच्चि से आगे।"
+       }
+      },
+      {
+       "name": {
+        "en": "8 — Kochi",
+        "hg": "8 — Kochi",
+        "hi": "8 — कोच्चि"
+       },
+       "value": {
+        "en": "489",
+        "hg": "489",
+        "hi": "489"
+       }
+      },
+      {
+       "name": {
+        "en": "9 — Kolkata",
+        "hg": "9 — Kolkata",
+        "hi": "9 — कोलकाता"
+       },
+       "value": {
+        "en": "496",
+        "hg": "496",
+        "hi": "496"
+       }
+      },
+      {
+       "name": {
+        "en": "10 — Kozhikode",
+        "hg": "10 — Kozhikode",
+        "hi": "10 — कोझिकोड"
+       },
+       "value": {
+        "en": "499 — India's tenth city, still inside global top 500.",
+        "hg": "499 — Bharat ka dasva sheher, global top 500 ke andar.",
+        "hi": "499 — भारत का दसवाँ शहर, वैश्विक शीर्ष 500 के अंदर।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Index basics",
+      "hg": "Index ki buniyaad",
+      "hi": "इंडेक्स की बुनियाद"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Scope",
+        "hg": "Scope",
+        "hi": "दायरा"
+       },
+       "value": {
+        "en": "1,000 cities, 163 countries; 90+ Indian cities included.",
+        "hg": "1,000 sheher, 163 desh; 90 se zyada Bharatiya sheher shamil.",
+        "hi": "1,000 शहर, 163 देश; 90 से अधिक भारतीय शहर शामिल।"
+       }
+      },
+      {
+       "name": {
+        "en": "Five pillars",
+        "hg": "Paanch stambh",
+        "hi": "पाँच स्तंभ"
+       },
+       "value": {
+        "en": "Economics, Human Capital, Quality of Life, Environment, Governance.",
+        "hg": "Economics, Human Capital, Quality of Life, Environment, Governance.",
+        "hi": "अर्थव्यवस्था, मानव पूंजी, जीवन गुणवत्ता, पर्यावरण, शासन।"
+       }
+      },
+      {
+       "name": {
+        "en": "Global top three",
+        "hg": "Global top teen",
+        "hi": "वैश्विक शीर्ष तीन"
+       },
+       "value": {
+        "en": "New York 1, London 2, Paris 3.",
+        "hg": "New York 1, London 2, Paris 3.",
+        "hi": "न्यूयॉर्क 1, लंदन 2, पेरिस 3।"
+       }
+      },
+      {
+       "name": {
+        "en": "India's weak spot",
+        "hg": "Bharat ki kamzor kadi",
+        "hi": "भारत की कमज़ोर कड़ी"
+       },
+       "value": {
+        "en": "Quality of Life is the weakest pillar — the median Indian city ranks about 850th there.",
+        "hg": "Quality of Life sabse kamzor stambh hai — beech wala Bharatiya sheher wahan lagbhag 850th hai.",
+        "hi": "जीवन गुणवत्ता सबसे कमज़ोर स्तंभ है — बीच वाला भारतीय शहर वहाँ लगभग 850वाँ है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Delhi 268, Bengaluru 311, Mumbai 330 — India's top three.",
+     "Chennai 381, Hyderabad 421, Pune 427 complete the top six.",
+     "Thrissur 477 is 7th in India and Kerala's best city.",
+     "1,000 cities, 5 pillars; no Indian city in the global top 100."
+    ],
+    "hg": [
+     "Delhi 268, Bengaluru 311, Mumbai 330 — Bharat ke top teen.",
+     "Chennai 381, Hyderabad 421, Pune 427 se top chhah pure.",
+     "Thrissur 477 Bharat me 7th aur Kerala ka sabse acha sheher hai.",
+     "1,000 sheher, 5 stambh; koi Bharatiya sheher global top 100 me nahi."
+    ],
+    "hi": [
+     "दिल्ली 268, बेंगलुरु 311, मुंबई 330 — भारत के शीर्ष तीन।",
+     "चेन्नई 381, हैदराबाद 421, पुणे 427 से शीर्ष छह पूरे।",
+     "त्रिशूर 477 भारत में 7वाँ और केरल का सबसे अच्छा शहर है।",
+     "1,000 शहर, 5 स्तंभ; कोई भारतीय शहर वैश्विक शीर्ष 100 में नहीं।"
+    ]
+   },
+   "title": {
+    "en": "Oxford Economics Global Cities Index — Delhi India's Best at 268",
+    "hg": "Oxford Economics Global Cities Index — Delhi 268 par Bharat me Sabse Aage",
+    "hi": "ऑक्सफोर्ड इकोनॉमिक्स ग्लोबल सिटीज़ इंडेक्स — दिल्ली 268 पर भारत में सबसे आगे"
+   },
+   "trick": {
+    "en": "Rank trick: '268-311-330' — Delhi, Bengaluru, Mumbai; then '381-421-427' Chennai, Hyderabad, Pune.",
+    "hg": "Rank trick: '268-311-330' — Delhi, Bengaluru, Mumbai; phir '381-421-427' Chennai, Hyderabad, Pune.",
+    "hi": "रैंक तरकीब: '268-311-330' — दिल्ली, बेंगलुरु, मुंबई; फिर '381-421-427' चेन्नई, हैदराबाद, पुणे।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Infrastructure",
+    "hg": "Imp News — Infrastructure",
+    "hi": "ख़ास ख़बर — अवसंरचना"
+   },
+   "date": "2027-01-01",
+   "id": "india-first-four-mega-ports",
+   "intro": {
+    "en": "On 25 September 2026 the government notified India's first four 'mega ports' under Section 73 of the Indian Ports Act, 2025. Three are government major ports; Mundra is the only private one. The tag is earned on cargo volume, not ownership.",
+    "hg": "25 September 2026 ko sarkar ne Indian Ports Act, 2025 ki Dhara 73 ke tahat Bharat ke pehle chaar 'mega port' ghoshit kiye. Teen sarkari major port hain; Mundra ekmatra private hai. Ye tag cargo matra par milta hai, maliki par nahi.",
+    "hi": "25 सितंबर 2026 को सरकार ने भारतीय पत्तन अधिनियम, 2025 की धारा 73 के तहत भारत के पहले चार 'मेगा पोर्ट' घोषित किए। तीन सरकारी प्रमुख बंदरगाह हैं; मुंद्रा एकमात्र निजी है। यह टैग कार्गो मात्रा पर मिलता है, स्वामित्व पर नहीं।"
+   },
+   "mcq": {
+    "answer_index": 3,
+    "explanation": {
+     "en": [
+      "✓ Mundra (Gujarat) — Adani Ports' private port, the only non-major port in the list.",
+      "✗ Deendayal (Kandla) is a government major port.",
+      "✗ Jawaharlal Nehru (Nhava Sheva) is a government major port.",
+      "✗ Paradip is a government major port — the east coast's only mega port.",
+      "★ Extra: the mega tag does not change major/non-major status."
+     ],
+     "hg": [
+      "✓ Mundra (Gujarat) — Adani Ports ka private port, list ka ekmatra non-major port.",
+      "✗ Deendayal (Kandla) sarkari major port hai.",
+      "✗ Jawaharlal Nehru (Nhava Sheva) sarkari major port hai.",
+      "✗ Paradip sarkari major port hai — purvi tat ka ekmatra mega port.",
+      "★ Extra: mega tag major/non-major darja nahi badalta."
+     ],
+     "hi": [
+      "✓ मुंद्रा (गुजरात) — अडानी पोर्ट्स का निजी बंदरगाह, सूची का एकमात्र गैर-प्रमुख बंदरगाह।",
+      "✗ दीनदयाल (कांडला) सरकारी प्रमुख बंदरगाह है।",
+      "✗ जवाहरलाल नेहरू (न्हावा शेवा) सरकारी प्रमुख बंदरगाह है।",
+      "✗ पारादीप सरकारी प्रमुख बंदरगाह है — पूर्वी तट का एकमात्र मेगा पोर्ट।",
+      "★ अतिरिक्त: मेगा टैग प्रमुख/गैर-प्रमुख दर्जा नहीं बदलता।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Deendayal (Kandla)",
+      "hg": "Deendayal (Kandla)",
+      "hi": "दीनदयाल (कांडला)"
+     },
+     {
+      "en": "Jawaharlal Nehru (Nhava Sheva)",
+      "hg": "Jawaharlal Nehru (Nhava Sheva)",
+      "hi": "जवाहरलाल नेहरू (न्हावा शेवा)"
+     },
+     {
+      "en": "Paradip",
+      "hg": "Paradip",
+      "hi": "पारादीप"
+     },
+     {
+      "en": "Mundra",
+      "hg": "Mundra",
+      "hi": "मुंद्रा"
+     }
+    ],
+    "question": {
+     "en": "Among India's first four mega ports, the only private (non-major) port is:",
+     "hg": "Bharat ke pehle chaar mega porton me ekmatra private (non-major) port hai:",
+     "hi": "भारत के पहले चार मेगा पोर्टों में एकमात्र निजी (गैर-प्रमुख) बंदरगाह है:"
+    }
+   },
+   "order": 46,
+   "sections": [
+    {
+     "label": {
+      "en": "The four mega ports",
+      "hg": "Chaar mega port",
+      "hi": "चार मेगा पोर्ट"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Deendayal Port (Kandla), Gujarat",
+        "hg": "Deendayal Port (Kandla), Gujarat",
+        "hi": "दीनदयाल पोर्ट (कांडला), गुजरात"
+       },
+       "value": {
+        "en": "Government major port; handled 160.11 million tonnes cargo last fiscal.",
+        "hg": "Sarkari major port; pichhle vitt varsh 160.11 million tonne cargo sambhala.",
+        "hi": "सरकारी प्रमुख बंदरगाह; पिछले वित्त वर्ष 160.11 मिलियन टन कार्गो संभाला।"
+       }
+      },
+      {
+       "name": {
+        "en": "Jawaharlal Nehru Port (Nhava Sheva), Maharashtra",
+        "hg": "Jawaharlal Nehru Port (Nhava Sheva), Maharashtra",
+        "hi": "जवाहरलाल नेहरू पोर्ट (न्हावा शेवा), महाराष्ट्र"
+       },
+       "value": {
+        "en": "Government major port near Mumbai; qualified as the container gateway (7.5 million TEU criterion).",
+        "hg": "Mumbai ke paas sarkari major port; container gateway ke roop me yogya (7.5 million TEU manak).",
+        "hi": "मुंबई के पास सरकारी प्रमुख बंदरगाह; कंटेनर गेटवे के रूप में योग्य (7.5 मिलियन TEU मानक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Paradip Port, Odisha",
+        "hg": "Paradip Port, Odisha",
+        "hi": "पारादीप पोर्ट, ओडिशा"
+       },
+       "value": {
+        "en": "Government major port; 156.45 million tonnes last fiscal — the only mega port on the east coast.",
+        "hg": "Sarkari major port; pichhle vitt varsh 156.45 million tonne — purvi tat ka ekmatra mega port.",
+        "hi": "सरकारी प्रमुख बंदरगाह; पिछले वित्त वर्ष 156.45 मिलियन टन — पूर्वी तट का एकमात्र मेगा पोर्ट।"
+       }
+      },
+      {
+       "name": {
+        "en": "Mundra Port, Gujarat",
+        "hg": "Mundra Port, Gujarat",
+        "hi": "मुंद्रा पोर्ट, गुजरात"
+       },
+       "value": {
+        "en": "Adani Ports' private port — the only private / non-major port in the list; India's largest by cargo volume.",
+        "hg": "Adani Ports ka private port — list ka ekmatra private / non-major port; cargo matra me Bharat ka sabse bada.",
+        "hi": "अडानी पोर्ट्स का निजी बंदरगाह — सूची का एकमात्र निजी / गैर-प्रमुख बंदरगाह; कार्गो मात्रा में भारत का सबसे बड़ा।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Criteria and rules",
+      "hg": "Manak aur niyam",
+      "hi": "मानक और नियम"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Bulk port criterion",
+        "hg": "Bulk port manak",
+        "hi": "बल्क पोर्ट मानक"
+       },
+       "value": {
+        "en": "At least 150 million metric tonnes cargo in the preceding financial year.",
+        "hg": "Pichhle vitt varsh me kam se kam 150 million metric tonne cargo.",
+        "hi": "पिछले वित्त वर्ष में कम से कम 150 मिलियन मीट्रिक टन कार्गो।"
+       }
+      },
+      {
+       "name": {
+        "en": "Container port criterion",
+        "hg": "Container port manak",
+        "hi": "कंटेनर पोर्ट मानक"
+       },
+       "value": {
+        "en": "At least 7.5 million TEUs in the preceding financial year.",
+        "hg": "Pichhle vitt varsh me kam se kam 7.5 million TEU.",
+        "hi": "पिछले वित्त वर्ष में कम से कम 7.5 मिलियन TEU।"
+       }
+      },
+      {
+       "name": {
+        "en": "Legal basis",
+        "hg": "Kanooni aadhar",
+        "hi": "कानूनी आधार"
+       },
+       "value": {
+        "en": "Section 73, Indian Ports Act, 2025 — which replaced the 1908 Act.",
+        "hg": "Dhara 73, Indian Ports Act, 2025 — jisne 1908 ke Act ki jagah li.",
+        "hi": "धारा 73, भारतीय पत्तन अधिनियम, 2025 — जिसने 1908 के अधिनियम की जगह ली।"
+       }
+      },
+      {
+       "name": {
+        "en": "Criteria notified",
+        "hg": "Manak kab ghoshit hue",
+        "hi": "मानक कब घोषित हुए"
+       },
+       "value": {
+        "en": "30 July 2026, after consultation with State governments.",
+        "hg": "30 July 2026, Rajya sarkaron se salah ke baad.",
+        "hi": "30 जुलाई 2026, राज्य सरकारों से परामर्श के बाद।"
+       }
+      },
+      {
+       "name": {
+        "en": "Notification",
+        "hg": "Ghoshna",
+        "hi": "घोषणा"
+       },
+       "value": {
+        "en": "Gazette notification S.O. 5303(E), 25 September 2026, by the Ministry of Ports, Shipping and Waterways.",
+        "hg": "Gazette ghoshna S.O. 5303(E), 25 September 2026, Ministry of Ports, Shipping and Waterways dwara.",
+        "hi": "राजपत्र घोषणा S.O. 5303(E), 25 सितंबर 2026, पत्तन, पोत परिवहन और जलमार्ग मंत्रालय द्वारा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Validity",
+        "hg": "Vaidhata",
+        "hi": "वैधता"
+       },
+       "value": {
+        "en": "Mega port status is valid for 5 years, then reviewed.",
+        "hg": "Mega port darja 5 saal ke liye vaidh hai, phir samiksha hoti hai.",
+        "hi": "मेगा पोर्ट दर्जा 5 साल के लिए वैध है, फिर समीक्षा होती है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Exam trap",
+        "hg": "Exam trap",
+        "hi": "परीक्षा ट्रैप"
+       },
+       "value": {
+        "en": "The tag does not change a port's existing major / non-major status — Mundra stays non-major.",
+        "hg": "Ye tag port ke maujooda major / non-major darje ko nahi badalta — Mundra non-major hi rehta hai.",
+        "hi": "यह टैग बंदरगाह के मौजूदा प्रमुख / गैर-प्रमुख दर्जे को नहीं बदलता — मुंद्रा गैर-प्रमुख ही रहता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Geography point",
+        "hg": "Bhugol point",
+        "hi": "भूगोल बिंदु"
+       },
+       "value": {
+        "en": "Gujarat has two mega ports (Deendayal + Mundra); three of four are on the west coast.",
+        "hg": "Gujarat me do mega port hain (Deendayal + Mundra); chaar me se teen pashchimi tat par hain.",
+        "hi": "गुजरात में दो मेगा पोर्ट हैं (दीनदयाल + मुंद्रा); चार में से तीन पश्चिमी तट पर हैं।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Four mega ports: Deendayal, JNPA, Paradip, Mundra — notified 25 Sep 2026.",
+     "Criteria: 150 MMT bulk cargo OR 7.5 million TEUs in the previous year.",
+     "Mundra is the only private/non-major port; Paradip the only east-coast one.",
+     "Status valid 5 years under Section 73, Indian Ports Act 2025."
+    ],
+    "hg": [
+     "Chaar mega port: Deendayal, JNPA, Paradip, Mundra — 25 Sep 2026 ko ghoshit.",
+     "Manak: 150 MMT bulk cargo YA pichhle saal 7.5 million TEU.",
+     "Mundra ekmatra private/non-major port hai; Paradip ekmatra purvi-tat wala.",
+     "Darja 5 saal vaidh, Dhara 73, Indian Ports Act 2025 ke tahat."
+    ],
+    "hi": [
+     "चार मेगा पोर्ट: दीनदयाल, JNPA, पारादीप, मुंद्रा — 25 सितंबर 2026 को घोषित।",
+     "मानक: 150 MMT बल्क कार्गो या पिछले साल 7.5 मिलियन TEU।",
+     "मुंद्रा एकमात्र निजी/गैर-प्रमुख बंदरगाह है; पारादीप एकमात्र पूर्वी-तट वाला।",
+     "दर्जा 5 साल वैध, धारा 73, भारतीय पत्तन अधिनियम 2025 के तहत।"
+    ]
+   },
+   "title": {
+    "en": "India's First Four Mega Ports — Deendayal, JNPA, Paradip, Mundra",
+    "hg": "Bharat ke Pehle Chaar Mega Port — Deendayal, JNPA, Paradip, Mundra",
+    "hi": "भारत के पहले चार मेगा पोर्ट — दीनदयाल, JNPA, पारादीप, मुंद्रा"
+   },
+   "trick": {
+    "en": "Name trick: 'De-Ja-Pa-Mu' — Deendayal, Jawaharlal Nehru, Paradip, Mundra. Numbers: 150 MMT / 7.5M TEU / 5 years.",
+    "hg": "Naam trick: 'De-Ja-Pa-Mu' — Deendayal, Jawaharlal Nehru, Paradip, Mundra. Ank: 150 MMT / 7.5M TEU / 5 saal.",
+    "hi": "नाम तरकीब: 'दी-ज-प-मु' — दीनदयाल, जवाहरलाल नेहरू, पारादीप, मुंद्रा। अंक: 150 MMT / 7.5M TEU / 5 साल।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Defence",
+    "hg": "Imp News — Defence",
+    "hi": "ख़ास ख़बर — रक्षा"
+   },
+   "date": "2027-01-01",
+   "id": "surya-fleet-support-ship",
+   "intro": {
+    "en": "On 6 October 2026, Defence Minister Rajnath Singh launched Surya (FSS-1), the Indian Navy's first indigenously designed and built Fleet Support Ship, at Hindustan Shipyard Limited (HSL), Visakhapatnam — and laid the keel of the fifth ship the same day.",
+    "hg": "6 October 2026 ko Raksha Mantri Rajnath Singh ne Hindustan Shipyard Limited (HSL), Visakhapatnam me Surya (FSS-1) launch kiya — Bharatiya Nausena ka pehla swadeshi design aur nirmit Fleet Support Ship — aur usi din paanchve jahaz ki keel bhi rakhi.",
+    "hi": "6 अक्टूबर 2026 को रक्षा मंत्री राजनाथ सिंह ने हिंदुस्तान शिपयार्ड लिमिटेड (HSL), विशाखापत्तनम में सूर्य (FSS-1) लॉन्च किया — भारतीय नौसेना का पहला स्वदेशी डिज़ाइन और निर्मित फ्लीट सपोर्ट शिप — और उसी दिन पाँचवें जहाज़ की कील भी रखी।"
+   },
+   "mcq": {
+    "answer_index": 0,
+    "explanation": {
+     "en": [
+      "✓ Hindustan Shipyard Limited (HSL), Visakhapatnam — launched 6 October 2026.",
+      "✗ Mazagon Dock, Mumbai did not build Surya.",
+      "✗ Cochin Shipyard, Kochi did not build Surya.",
+      "✗ Garden Reach, Kolkata did not build Surya.",
+      "★ Extra: L&T Kattupalli supports HSL in the five-ship programme."
+     ],
+     "hg": [
+      "✓ Hindustan Shipyard Limited (HSL), Visakhapatnam — 6 October 2026 ko launch.",
+      "✗ Mazagon Dock, Mumbai ne Surya nahi banaya.",
+      "✗ Cochin Shipyard, Kochi ne Surya nahi banaya.",
+      "✗ Garden Reach, Kolkata ne Surya nahi banaya.",
+      "★ Extra: L&T Kattupalli paanch-jahaz programme me HSL ka sahyog karta hai."
+     ],
+     "hi": [
+      "✓ हिंदुस्तान शिपयार्ड लिमिटेड (HSL), विशाखापत्तनम — 6 अक्टूबर 2026 को लॉन्च।",
+      "✗ मझगाँव डॉक, मुंबई ने सूर्य नहीं बनाया।",
+      "✗ कोचीन शिपयार्ड, कोच्चि ने सूर्य नहीं बनाया।",
+      "✗ गार्डन रीच, कोलकाता ने सूर्य नहीं बनाया।",
+      "★ अतिरिक्त: L&T कट्टुपल्ली पाँच-जहाज़ कार्यक्रम में HSL का सहयोग करता है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Hindustan Shipyard, Visakhapatnam",
+      "hg": "Hindustan Shipyard, Visakhapatnam",
+      "hi": "हिंदुस्तान शिपयार्ड, विशाखापत्तनम"
+     },
+     {
+      "en": "Mazagon Dock, Mumbai",
+      "hg": "Mazagon Dock, Mumbai",
+      "hi": "मझगाँव डॉक, मुंबई"
+     },
+     {
+      "en": "Cochin Shipyard, Kochi",
+      "hg": "Cochin Shipyard, Kochi",
+      "hi": "कोचीन शिपयार्ड, कोच्चि"
+     },
+     {
+      "en": "Garden Reach, Kolkata",
+      "hg": "Garden Reach, Kolkata",
+      "hi": "गार्डन रीच, कोलकाता"
+     }
+    ],
+    "question": {
+     "en": "India's first indigenous Fleet Support Ship 'Surya' was launched from which shipyard?",
+     "hg": "Bharat ka pehla swadeshi Fleet Support Ship 'Surya' kis shipyard se launch hua?",
+     "hi": "भारत का पहला स्वदेशी फ्लीट सपोर्ट शिप 'सूर्य' किस शिपयार्ड से लॉन्च हुआ?"
+    }
+   },
+   "order": 47,
+   "sections": [
+    {
+     "label": {
+      "en": "Launch facts",
+      "hg": "Launch ke tathya",
+      "hi": "लॉन्च के तथ्य"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Ship",
+        "hg": "Jahaz",
+        "hi": "जहाज़"
+       },
+       "value": {
+        "en": "Surya (FSS-1) — first of five Fleet Support Ships for the Indian Navy.",
+        "hg": "Surya (FSS-1) — Bharatiya Nausena ke paanch Fleet Support Ships me pehla.",
+        "hi": "सूर्य (FSS-1) — भारतीय नौसेना के पाँच फ्लीट सपोर्ट शिपों में पहला।"
+       }
+      },
+      {
+       "name": {
+        "en": "Launched",
+        "hg": "Launch",
+        "hi": "लॉन्च"
+       },
+       "value": {
+        "en": "6 October 2026 at HSL, Visakhapatnam, by Defence Minister Rajnath Singh.",
+        "hg": "6 October 2026 ko HSL, Visakhapatnam me, Raksha Mantri Rajnath Singh dwara.",
+        "hi": "6 अक्टूबर 2026 को HSL, विशाखापत्तनम में, रक्षा मंत्री राजनाथ सिंह द्वारा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Same-day second event",
+        "hg": "Usi din dusra karyakram",
+        "hi": "उसी दिन दूसरा कार्यक्रम"
+       },
+       "value": {
+        "en": "Keel laid for FSS-5, the fifth and final ship of the class.",
+        "hg": "FSS-5 ki keel rakhi gayi, class ka paanchva aur antim jahaz.",
+        "hi": "FSS-5 की कील रखी गई, वर्ग का पाँचवाँ और अंतिम जहाज़।"
+       }
+      },
+      {
+       "name": {
+        "en": "Keel of Surya",
+        "hg": "Surya ki keel",
+        "hi": "सूर्य की कील"
+       },
+       "value": {
+        "en": "Laid on 14 November 2024 at HSL.",
+        "hg": "14 November 2024 ko HSL me rakhi gayi thi.",
+        "hi": "14 नवंबर 2024 को HSL में रखी गई थी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Induction expected",
+        "hg": "Shamil hone ki ummeed",
+        "hi": "शामिल होने की उम्मीद"
+       },
+       "value": {
+        "en": "Mid-2027, after fitting out and trials — launch is not commissioning.",
+        "hg": "Mid-2027, fitting aur trials ke baad — launch matlab commissioning nahi.",
+        "hi": "मध्य-2027, फिटिंग और ट्रायल के बाद — लॉन्च मतलब कमीशनिंग नहीं।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Programme and ship",
+      "hg": "Programme aur jahaz",
+      "hi": "कार्यक्रम और जहाज़"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Contract",
+        "hg": "Anubandh",
+        "hi": "अनुबंध"
+       },
+       "value": {
+        "en": "About ₹19,000 crore, signed August 2023 between Ministry of Defence and HSL for five ships.",
+        "hg": "Lagbhag ₹19,000 crore, August 2023 me Raksha Mantralaya aur HSL ke beech paanch jahazon ke liye.",
+        "hi": "लगभग ₹19,000 करोड़, अगस्त 2023 में रक्षा मंत्रालय और HSL के बीच पाँच जहाज़ों के लिए।"
+       }
+      },
+      {
+       "name": {
+        "en": "Indigenous content",
+        "hg": "Swadeshi hissa",
+        "hi": "स्वदेशी हिस्सा"
+       },
+       "value": {
+        "en": "About 82% — designed in India by HSL.",
+        "hg": "Lagbhag 82% — HSL dwara Bharat me design kiya gaya.",
+        "hi": "लगभग 82% — HSL द्वारा भारत में डिज़ाइन किया गया।"
+       }
+      },
+      {
+       "name": {
+        "en": "Size",
+        "hg": "Aakar",
+        "hi": "आकार"
+       },
+       "value": {
+        "en": "About 44,000 tonnes and 223 metres long.",
+        "hg": "Lagbhag 44,000 tonne aur 223 metre lamba.",
+        "hi": "लगभग 44,000 टन और 223 मीटर लंबा।"
+       }
+      },
+      {
+       "name": {
+        "en": "Fuel storage",
+        "hg": "Indhan bhandaran",
+        "hi": "ईंधन भंडारण"
+       },
+       "value": {
+        "en": "Up to 20,000 tonnes of high-speed diesel plus 2,500 tonnes of aviation turbine fuel.",
+        "hg": "20,000 tonne tak high-speed diesel aur 2,500 tonne aviation turbine fuel.",
+        "hi": "20,000 टन तक हाई-स्पीड डीज़ल और 2,500 टन एविएशन टरबाइन फ्यूल।"
+       }
+      },
+      {
+       "name": {
+        "en": "Also carries",
+        "hg": "Saath me le jata hai",
+        "hi": "साथ में ले जाता है"
+       },
+       "value": {
+        "en": "Fresh water, ammunition, spares and stores for warships at sea.",
+        "hg": "Samudra me yuddhpoton ke liye taaza paani, gola-barood, spares aur samaan.",
+        "hi": "समुद्र में युद्धपोतों के लिए ताज़ा पानी, गोला-बारूद, स्पेयर और सामान।"
+       }
+      },
+      {
+       "name": {
+        "en": "Role",
+        "hg": "Bhoomika",
+        "hi": "भूमिका"
+       },
+       "value": {
+        "en": "A floating supply base so battle groups can stay deployed far from home ports for long, high-intensity operations.",
+        "hg": "Ek tairta supply adda, taaki battle group ghar ke bandargahon se door lambe, teevra abhiyanon me tainaat reh saken.",
+        "hi": "एक तैरता आपूर्ति अड्डा, ताकि बैटल ग्रुप घर के बंदरगाहों से दूर लंबे, तीव्र अभियानों में तैनात रह सकें।"
+       }
+      },
+      {
+       "name": {
+        "en": "Building partner",
+        "hg": "Nirman bhagidar",
+        "hi": "निर्माण भागीदार"
+       },
+       "value": {
+        "en": "L&T's Kattupalli shipyard supports HSL in the five-ship programme.",
+        "hg": "L&T ka Kattupalli shipyard paanch-jahaz programme me HSL ka sahyog karta hai.",
+        "hi": "L&T का कट्टुपल्ली शिपयार्ड पाँच-जहाज़ कार्यक्रम में HSL का सहयोग करता है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Surya (FSS-1) launched 6 Oct 2026 at HSL Visakhapatnam by Rajnath Singh.",
+     "First of 5 ships; ₹19,000 crore contract (Aug 2023); 82% indigenous.",
+     "Carries 20,000 t diesel + 2,500 t aviation fuel to resupply warships at sea.",
+     "Induction expected mid-2027 — launched, not yet commissioned."
+    ],
+    "hg": [
+     "Surya (FSS-1) 6 Oct 2026 ko HSL Visakhapatnam me Rajnath Singh dwara launch.",
+     "5 jahazon me pehla; ₹19,000 crore anubandh (Aug 2023); 82% swadeshi.",
+     "20,000 tonne diesel + 2,500 tonne aviation fuel le jaakar yuddhpoton ko samudra me supply deta hai.",
+     "Shamil hona mid-2027 me apekshit — launch hua hai, commission nahi."
+    ],
+    "hi": [
+     "सूर्य (FSS-1) 6 अक्टूबर 2026 को HSL विशाखापत्तनम में राजनाथ सिंह द्वारा लॉन्च।",
+     "5 जहाज़ों में पहला; ₹19,000 करोड़ अनुबंध (अगस्त 2023); 82% स्वदेशी।",
+     "20,000 टन डीज़ल + 2,500 टन एविएशन फ्यूल ले जाकर युद्धपोतों को समुद्र में आपूर्ति देता है।",
+     "शामिल होना मध्य-2027 में अपेक्षित — लॉन्च हुआ है, कमीशन नहीं।"
+    ]
+   },
+   "title": {
+    "en": "Surya — India's First Indigenous Fleet Support Ship Launched",
+    "hg": "Surya — Bharat ka Pehla Swadeshi Fleet Support Ship Launch",
+    "hi": "सूर्य — भारत का पहला स्वदेशी फ्लीट सपोर्ट शिप लॉन्च"
+   },
+   "trick": {
+    "en": "Number trick: '5 jahaz, 19 hazaar crore, 82% swadeshi' — and Surya = FSS-1, keel of FSS-5 same day.",
+    "hg": "Ank trick: '5 jahaz, 19 hazaar crore, 82% swadeshi' — aur Surya = FSS-1, FSS-5 ki keel usi din.",
+    "hi": "अंक तरकीब: '5 जहाज़, 19 हज़ार करोड़, 82% स्वदेशी' — और सूर्य = FSS-1, FSS-5 की कील उसी दिन।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Economy",
+    "hg": "Imp News — Economy",
+    "hi": "ख़ास ख़बर — अर्थव्यवस्था"
+   },
+   "date": "2027-01-01",
+   "id": "world-bank-india-poverty-2026",
+   "intro": {
+    "en": "The World Bank's Poverty & Equity Brief for India (October 2026) calls India's progress 'remarkable' — one of the fastest poverty declines in the world between 2011 and 2023, on both money and non-money measures.",
+    "hg": "World Bank ki Bharat ke liye Poverty & Equity Brief (October 2026) Bharat ki pragati ko 'remarkable' kehti hai — 2011 se 2023 ke beech duniya ki sabse tez garibi-girawaton me se ek, paisa aur gair-paisa dono maap par.",
+    "hi": "विश्व बैंक की भारत के लिए Poverty & Equity Brief (अक्टूबर 2026) भारत की प्रगति को 'remarkable' कहती है — 2011 से 2023 के बीच दुनिया की सबसे तेज़ गरीबी-गिरावटों में से एक, धन और गैर-धन दोनों माप पर।"
+   },
+   "mcq": {
+    "answer_index": 1,
+    "explanation": {
+     "en": [
+      "✓ 2.6% — down from 27.1% in 2011.",
+      "✗ 16.1% is poverty at the higher $4.20/day line in 2023.",
+      "✗ 27.1% was the extreme poverty rate in 2011.",
+      "✗ 57.7% was the $4.20-line rate in 2011.",
+      "★ Extra: about 49.6 crore people were lifted out of poverty at the $4.20 line."
+     ],
+     "hg": [
+      "✓ 2.6% — 2011 ke 27.1% se girkar.",
+      "✗ 16.1% unchi $4.20/pratidin rekha par 2023 ki garibi hai.",
+      "✗ 27.1% 2011 ki atyant garibi dar thi.",
+      "✗ 57.7% 2011 me $4.20-rekha ki dar thi.",
+      "★ Extra: $4.20 rekha par lagbhag 49.6 crore log garibi se bahar nikle."
+     ],
+     "hi": [
+      "✓ 2.6% — 2011 के 27.1% से गिरकर।",
+      "✗ 16.1% ऊँची $4.20/प्रतिदिन रेखा पर 2023 की गरीबी है।",
+      "✗ 27.1% 2011 की अत्यंत गरीबी दर थी।",
+      "✗ 57.7% 2011 में $4.20-रेखा की दर थी।",
+      "★ अतिरिक्त: $4.20 रेखा पर लगभग 49.6 करोड़ लोग गरीबी से बाहर निकले।"
+     ]
+    },
+    "options": [
+     {
+      "en": "16.1%",
+      "hg": "16.1%",
+      "hi": "16.1%"
+     },
+     {
+      "en": "2.6%",
+      "hg": "2.6%",
+      "hi": "2.6%"
+     },
+     {
+      "en": "27.1%",
+      "hg": "27.1%",
+      "hi": "27.1%"
+     },
+     {
+      "en": "57.7%",
+      "hg": "57.7%",
+      "hi": "57.7%"
+     }
+    ],
+    "question": {
+     "en": "As per the World Bank's October 2026 brief, India's extreme poverty rate ($3.00/day) in 2023 was:",
+     "hg": "World Bank ki October 2026 brief ke anusaar, 2023 me Bharat ki atyant garibi dar ($3.00/pratidin) thi:",
+     "hi": "विश्व बैंक की अक्टूबर 2026 ब्रीफ के अनुसार, 2023 में भारत की अत्यंत गरीबी दर ($3.00/प्रतिदिन) थी:"
+    }
+   },
+   "order": 48,
+   "sections": [
+    {
+     "label": {
+      "en": "Headline numbers (2011 → 2023)",
+      "hg": "Mukhya ank (2011 → 2023)",
+      "hi": "मुख्य अंक (2011 → 2023)"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Extreme poverty ($3.00/day)",
+        "hg": "Atyant garibi ($3.00/pratidin)",
+        "hi": "अत्यंत गरीबी ($3.00/प्रतिदिन)"
+       },
+       "value": {
+        "en": "Fell from 27.1% to 2.6% of the population.",
+        "hg": "Aabadi ke 27.1% se girkar 2.6% ho gayi.",
+        "hi": "आबादी के 27.1% से गिरकर 2.6% हो गई।"
+       }
+      },
+      {
+       "name": {
+        "en": "Poverty at $4.20/day line",
+        "hg": "$4.20/pratidin rekha par garibi",
+        "hi": "$4.20/प्रतिदिन रेखा पर गरीबी"
+       },
+       "value": {
+        "en": "Lower-middle-income line: fell from 57.7% to 16.1%.",
+        "hg": "Lower-middle-income rekha: 57.7% se girkar 16.1% ho gayi.",
+        "hi": "निम्न-मध्यम-आय रेखा: 57.7% से गिरकर 16.1% हो गई।"
+       }
+      },
+      {
+       "name": {
+        "en": "People lifted out of poverty",
+        "hg": "Garibi se bahar nikle log",
+        "hi": "गरीबी से बाहर निकले लोग"
+       },
+       "value": {
+        "en": "About 49.6 crore (496 million) at the $4.20 line.",
+        "hg": "$4.20 rekha par lagbhag 49.6 crore (496 million).",
+        "hi": "$4.20 रेखा पर लगभग 49.6 करोड़ (496 मिलियन)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Out of extreme poverty",
+        "hg": "Atyant garibi se bahar",
+        "hi": "अत्यंत गरीबी से बाहर"
+       },
+       "value": {
+        "en": "About 30.7 crore people.",
+        "hg": "Lagbhag 30.7 crore log.",
+        "hi": "लगभग 30.7 करोड़ लोग।"
+       }
+      },
+      {
+       "name": {
+        "en": "Projection",
+        "hg": "Anumaan",
+        "hi": "अनुमान"
+       },
+       "value": {
+        "en": "$4.20-line poverty expected to fall from 14.2% (2026) to 12.1% (2028), more gradually now.",
+        "hg": "$4.20-rekha garibi 14.2% (2026) se 12.1% (2028) tak girne ki ummeed, ab dheere-dheere.",
+        "hi": "$4.20-रेखा गरीबी 14.2% (2026) से 12.1% (2028) तक गिरने की उम्मीद, अब धीरे-धीरे।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Beyond income",
+      "hg": "Aay se aage",
+      "hi": "आय से आगे"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Multidimensional poverty (OPHI MPI)",
+        "hg": "Bahuaayami garibi (OPHI MPI)",
+        "hi": "बहुआयामी गरीबी (OPHI MPI)"
+       },
+       "value": {
+        "en": "Fell from 53.8% (2005–06) to 16.4% (2019–21).",
+        "hg": "53.8% (2005–06) se girkar 16.4% (2019–21) ho gayi.",
+        "hi": "53.8% (2005–06) से गिरकर 16.4% (2019–21) हो गई।"
+       }
+      },
+      {
+       "name": {
+        "en": "World Bank MPI measure",
+        "hg": "World Bank MPI maap",
+        "hi": "विश्व बैंक MPI माप"
+       },
+       "value": {
+        "en": "15.5% in 2022–23.",
+        "hg": "2022–23 me 15.5%.",
+        "hi": "2022–23 में 15.5%।"
+       }
+      },
+      {
+       "name": {
+        "en": "Employment",
+        "hg": "Rozgaar",
+        "hi": "रोज़गार"
+       },
+       "value": {
+        "en": "Employment rose by about 13.4 crore people between 2017 and 2023, much of it rural women entering paid work.",
+        "hg": "2017 se 2023 ke beech rozgaar lagbhag 13.4 crore badha, iska bada hissa grameen mahilaon ka paid kaam me aana tha.",
+        "hi": "2017 से 2023 के बीच रोज़गार लगभग 13.4 करोड़ बढ़ा, इसका बड़ा हिस्सा ग्रामीण महिलाओं का वेतन-कार्य में आना था।"
+       }
+      },
+      {
+       "name": {
+        "en": "Youth unemployment",
+        "hg": "Yuva berozgaari",
+        "hi": "युवा बेरोज़गारी"
+       },
+       "value": {
+        "en": "Rose from 14.6% to 15.9% — a warning sign in the report.",
+        "hg": "14.6% se badhkar 15.9% ho gayi — report me chetaavni ka sanket.",
+        "hi": "14.6% से बढ़कर 15.9% हो गई — रिपोर्ट में चेतावनी का संकेत।"
+       }
+      },
+      {
+       "name": {
+        "en": "Wage gap",
+        "hg": "Vetan antar",
+        "hi": "वेतन अंतर"
+       },
+       "value": {
+        "en": "In 2023, median earnings of the top 10% of workers were about 13 times the bottom 10%.",
+        "hg": "2023 me upar ke 10% kamgaron ki beech wali kamai neeche ke 10% ki lagbhag 13 guna thi.",
+        "hi": "2023 में ऊपर के 10% कामगारों की माध्यिका कमाई नीचे के 10% की लगभग 13 गुना थी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Where poverty concentrates",
+        "hg": "Garibi kahan kendrit hai",
+        "hi": "गरीबी कहाँ केंद्रित है"
+       },
+       "value": {
+        "en": "About 57% of India's poor live in the belt from Uttar Pradesh to West Bengal.",
+        "hg": "Bharat ke lagbhag 57% garib Uttar Pradesh se West Bengal tak ki patti me rehte hain.",
+        "hi": "भारत के लगभग 57% गरीब उत्तर प्रदेश से पश्चिम बंगाल तक की पट्टी में रहते हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Exam trap",
+        "hg": "Exam trap",
+        "hi": "परीक्षा ट्रैप"
+       },
+       "value": {
+        "en": "$3.00 and $4.20 lines use 2021 PPP — they are World Bank lines, not India's official poverty line.",
+        "hg": "$3.00 aur $4.20 rekhaen 2021 PPP par hain — ye World Bank ki rekhaen hain, Bharat ki aadhikarik garibi rekha nahi.",
+        "hi": "$3.00 और $4.20 रेखाएँ 2021 PPP पर हैं — ये विश्व बैंक की रेखाएँ हैं, भारत की आधिकारिक गरीबी रेखा नहीं।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Extreme poverty: 27.1% → 2.6% (2011–2023) at $3.00/day.",
+     "At $4.20/day: 57.7% → 16.1%; 49.6 crore people lifted out.",
+     "Source: World Bank Poverty & Equity Brief, October 2026.",
+     "Watch-outs: youth unemployment up to 15.9%, top-10% earn ~13x bottom-10%."
+    ],
+    "hg": [
+     "Atyant garibi: 27.1% → 2.6% (2011–2023), $3.00/pratidin par.",
+     "$4.20/pratidin par: 57.7% → 16.1%; 49.6 crore log bahar nikle.",
+     "Srot: World Bank Poverty & Equity Brief, October 2026.",
+     "Chetaavni: yuva berozgaari 15.9% tak, upar ke 10% neeche ke 10% se ~13 guna kamate hain."
+    ],
+    "hi": [
+     "अत्यंत गरीबी: 27.1% → 2.6% (2011–2023), $3.00/प्रतिदिन पर।",
+     "$4.20/प्रतिदिन पर: 57.7% → 16.1%; 49.6 करोड़ लोग बाहर निकले।",
+     "स्रोत: विश्व बैंक Poverty & Equity Brief, अक्टूबर 2026।",
+     "चेतावनी: युवा बेरोज़गारी 15.9% तक, ऊपर के 10% नीचे के 10% से ~13 गुना कमाते हैं।"
+    ]
+   },
+   "title": {
+    "en": "World Bank: India Lifted 49.6 Crore People Out of Poverty",
+    "hg": "World Bank: Bharat ne 49.6 Crore Logon ko Garibi se Bahar Nikala",
+    "hi": "विश्व बैंक: भारत ने 49.6 करोड़ लोगों को गरीबी से बाहर निकाला"
+   },
+   "trick": {
+    "en": "Pair trick: '$3 par 27 se 2.6, $4.2 par 58 se 16' — extreme line first, bigger line second.",
+    "hg": "Jodi trick: '$3 par 27 se 2.6, $4.2 par 58 se 16' — pehle atyant rekha, phir badi rekha.",
+    "hi": "जोड़ी तरकीब: '$3 पर 27 से 2.6, $4.2 पर 58 से 16' — पहले अत्यंत रेखा, फिर बड़ी रेखा।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Banking",
+    "hg": "Imp News — Banking",
+    "hi": "ख़ास ख़बर — बैंकिंग"
+   },
+   "date": "2027-01-01",
+   "id": "paytm-au-family-lounge-credit-card",
+   "intro": {
+    "en": "On 21 October 2026, AU Small Finance Bank and Paytm launched the Paytm AU SFB Credit Card, a lifetime-free RuPay card. The companies claim it is India's first credit card with family lounge access — remember it as their claim, with conditions attached.",
+    "hg": "21 October 2026 ko AU Small Finance Bank aur Paytm ne Paytm AU SFB Credit Card launch kiya, ek lifetime-free RuPay card. Companiyon ka daava hai ki ye family lounge access wala Bharat ka pehla credit card hai — ise unke daave ke roop me yaad rakho, sharton ke saath.",
+    "hi": "21 अक्टूबर 2026 को AU स्मॉल फाइनेंस बैंक और Paytm ने Paytm AU SFB क्रेडिट कार्ड लॉन्च किया, एक लाइफटाइम-फ्री RuPay कार्ड। कंपनियों का दावा है कि यह फैमिली लाउंज एक्सेस वाला भारत का पहला क्रेडिट कार्ड है — इसे उनके दावे के रूप में याद रखो, शर्तों के साथ।"
+   },
+   "mcq": {
+    "answer_index": 2,
+    "explanation": {
+     "en": [
+      "✓ 12 complimentary lounge visits a year, usable by up to 4 family members together.",
+      "✗ 4 is the number of family members who can enter together, not the yearly visits.",
+      "✗ 8 is not the stated limit.",
+      "✗ Unlimited is wrong — the benefit is capped and booking-linked.",
+      "★ Extra: visits apply only on eligible round-trip flights booked through Paytm."
+     ],
+     "hg": [
+      "✓ Saal me 12 muft lounge visit, 4 tak parivaar sadasya saath me istemal kar sakte hain.",
+      "✗ 4 saath me jaane wale parivaar sadasyon ki sankhya hai, saal bhar ki visit nahi.",
+      "✗ 8 batayi gayi seema nahi hai.",
+      "✗ Unlimited galat hai — laabh seemit aur booking se juda hai.",
+      "★ Extra: visit sirf Paytm se book yogya round-trip flights par milti hai."
+     ],
+     "hi": [
+      "✓ साल में 12 मुफ़्त लाउंज विज़िट, 4 तक परिवार सदस्य साथ में उपयोग कर सकते हैं।",
+      "✗ 4 साथ में जाने वाले परिवार सदस्यों की संख्या है, साल भर की विज़िट नहीं।",
+      "✗ 8 बताई गई सीमा नहीं है।",
+      "✗ असीमित गलत है — लाभ सीमित और बुकिंग से जुड़ा है।",
+      "★ अतिरिक्त: विज़िट केवल Paytm से बुक योग्य राउंड-ट्रिप फ्लाइटों पर मिलती है।"
+     ]
+    },
+    "options": [
+     {
+      "en": "4",
+      "hg": "4",
+      "hi": "4"
+     },
+     {
+      "en": "8",
+      "hg": "8",
+      "hi": "8"
+     },
+     {
+      "en": "12",
+      "hg": "12",
+      "hi": "12"
+     },
+     {
+      "en": "Unlimited",
+      "hg": "Unlimited",
+      "hi": "असीमित"
+     }
+    ],
+    "question": {
+     "en": "The Paytm AU SFB Credit Card offers up to how many complimentary family lounge visits in a year?",
+     "hg": "Paytm AU SFB Credit Card saal me kitni tak muft family lounge visit deta hai?",
+     "hi": "Paytm AU SFB क्रेडिट कार्ड साल में कितनी तक मुफ़्त फैमिली लाउंज विज़िट देता है?"
+    }
+   },
+   "order": 49,
+   "sections": [
+    {
+     "label": {
+      "en": "Card basics",
+      "hg": "Card ki buniyaad",
+      "hi": "कार्ड की बुनियाद"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Launched",
+        "hg": "Launch",
+        "hi": "लॉन्च"
+       },
+       "value": {
+        "en": "21 October 2026, by AU Small Finance Bank with Paytm (One 97 Communications).",
+        "hg": "21 October 2026, AU Small Finance Bank dwara Paytm (One 97 Communications) ke saath.",
+        "hi": "21 अक्टूबर 2026, AU स्मॉल फाइनेंस बैंक द्वारा Paytm (One 97 Communications) के साथ।"
+       }
+      },
+      {
+       "name": {
+        "en": "Network",
+        "hg": "Network",
+        "hi": "नेटवर्क"
+       },
+       "value": {
+        "en": "RuPay — can be linked to UPI for payments.",
+        "hg": "RuPay — bhugtan ke liye UPI se joda ja sakta hai.",
+        "hi": "RuPay — भुगतान के लिए UPI से जोड़ा जा सकता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Fees",
+        "hg": "Shulk",
+        "hi": "शुल्क"
+       },
+       "value": {
+        "en": "Lifetime free — no joining fee, no annual fee.",
+        "hg": "Lifetime free — na joining fee, na annual fee.",
+        "hi": "लाइफटाइम फ्री — न जॉइनिंग फीस, न वार्षिक फीस।"
+       }
+      },
+      {
+       "name": {
+        "en": "The 'first' claim",
+        "hg": "'Pehla' wala daava",
+        "hi": "'पहला' वाला दावा"
+       },
+       "value": {
+        "en": "Companies claim India's first Family Lounge Access RuPay credit card.",
+        "hg": "Companiyon ka daava: Bharat ka pehla Family Lounge Access RuPay credit card.",
+        "hi": "कंपनियों का दावा: भारत का पहला फैमिली लाउंज एक्सेस RuPay क्रेडिट कार्ड।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Family lounge benefit",
+      "hg": "Family lounge laabh",
+      "hi": "फैमिली लाउंज लाभ"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Free visits",
+        "hg": "Muft visit",
+        "hi": "मुफ़्त विज़िट"
+       },
+       "value": {
+        "en": "Up to 12 complimentary airport lounge visits a year.",
+        "hg": "Saal me 12 tak muft airport lounge visit.",
+        "hi": "साल में 12 तक मुफ़्त एयरपोर्ट लाउंज विज़िट।"
+       }
+      },
+      {
+       "name": {
+        "en": "Family together",
+        "hg": "Parivaar saath me",
+        "hi": "परिवार साथ में"
+       },
+       "value": {
+        "en": "Up to 4 family members can enter the lounge together.",
+        "hg": "4 tak parivaar ke sadasya saath me lounge me ja sakte hain.",
+        "hi": "4 तक परिवार के सदस्य साथ में लाउंज में जा सकते हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Condition",
+        "hg": "Shart",
+        "hi": "शर्त"
+       },
+       "value": {
+        "en": "Only on eligible round-trip flights booked through Paytm — not on every ticket.",
+        "hg": "Sirf Paytm se book ki gayi yogya round-trip flights par — har ticket par nahi.",
+        "hi": "केवल Paytm से बुक की गई योग्य राउंड-ट्रिप फ्लाइटों पर — हर टिकट पर नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Entry",
+        "hg": "Pravesh",
+        "hi": "प्रवेश"
+       },
+       "value": {
+        "en": "QR-based entry in the app; physical card not needed at the lounge.",
+        "hg": "App me QR-based pravesh; lounge par physical card zaroori nahi.",
+        "hi": "ऐप में QR-आधारित प्रवेश; लाउंज पर भौतिक कार्ड ज़रूरी नहीं।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Rewards and issuer",
+      "hg": "Rewards aur jaari-karta",
+      "hi": "रिवॉर्ड और जारीकर्ता"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "UPI rewards",
+        "hg": "UPI rewards",
+        "hi": "UPI रिवॉर्ड"
+       },
+       "value": {
+        "en": "Up to 2% rewards on eligible Paytm UPI spends.",
+        "hg": "Yogya Paytm UPI kharch par 2% tak rewards.",
+        "hi": "योग्य Paytm UPI खर्च पर 2% तक रिवॉर्ड।"
+       }
+      },
+      {
+       "name": {
+        "en": "Travel & Gold rewards",
+        "hg": "Travel aur Gold rewards",
+        "hi": "ट्रैवल और गोल्ड रिवॉर्ड"
+       },
+       "value": {
+        "en": "5% rewards on Paytm Travel bookings and Paytm Gold purchases.",
+        "hg": "Paytm Travel booking aur Paytm Gold khareed par 5% rewards.",
+        "hi": "Paytm ट्रैवल बुकिंग और Paytm गोल्ड खरीद पर 5% रिवॉर्ड।"
+       }
+      },
+      {
+       "name": {
+        "en": "How to apply",
+        "hg": "Apply kaise karein",
+        "hi": "आवेदन कैसे करें"
+       },
+       "value": {
+        "en": "Through the Paytm app's Credit Card section, with KYC and bank checks.",
+        "hg": "Paytm app ke Credit Card section se, KYC aur bank jaanch ke saath.",
+        "hi": "Paytm ऐप के क्रेडिट कार्ड सेक्शन से, KYC और बैंक जाँच के साथ।"
+       }
+      },
+      {
+       "name": {
+        "en": "About AU SFB",
+        "hg": "AU SFB ke baare me",
+        "hi": "AU SFB के बारे में"
+       },
+       "value": {
+        "en": "India's largest small finance bank; first in over a decade to get in-principle approval to become a universal bank.",
+        "hg": "Bharat ka sabse bada small finance bank; ek dashak se zyada me pehla jise universal bank banne ki saiddhantik manzoori mili.",
+        "hi": "भारत का सबसे बड़ा स्मॉल फाइनेंस बैंक; एक दशक से अधिक में पहला जिसे यूनिवर्सल बैंक बनने की सैद्धांतिक मंज़ूरी मिली।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Paytm + AU SFB, launched 21 Oct 2026; lifetime-free RuPay card.",
+     "Claim: India's first family lounge access credit card.",
+     "Up to 12 lounge visits/year, 4 family members together, QR entry.",
+     "Condition: eligible round-trip flights booked via Paytm only."
+    ],
+    "hg": [
+     "Paytm + AU SFB, 21 Oct 2026 ko launch; lifetime-free RuPay card.",
+     "Daava: Bharat ka pehla family lounge access credit card.",
+     "Saal me 12 tak lounge visit, 4 parivaar sadasya saath, QR pravesh.",
+     "Shart: sirf Paytm se book yogya round-trip flights par."
+    ],
+    "hi": [
+     "Paytm + AU SFB, 21 अक्टूबर 2026 को लॉन्च; लाइफटाइम-फ्री RuPay कार्ड।",
+     "दावा: भारत का पहला फैमिली लाउंज एक्सेस क्रेडिट कार्ड।",
+     "साल में 12 तक लाउंज विज़िट, 4 परिवार सदस्य साथ, QR प्रवेश।",
+     "शर्त: केवल Paytm से बुक योग्य राउंड-ट्रिप फ्लाइटों पर।"
+    ]
+   },
+   "title": {
+    "en": "Paytm–AU Credit Card — 'India's First' Family Lounge Access Card",
+    "hg": "Paytm–AU Credit Card — 'Bharat ka Pehla' Family Lounge Access Card",
+    "hi": "Paytm–AU क्रेडिट कार्ड — 'भारत का पहला' फैमिली लाउंज एक्सेस कार्ड"
+   },
+   "trick": {
+    "en": "Number trick: '12 visit, 4 parivaar, 2% UPI, 5% Travel' — lounge, family, rewards in one line.",
+    "hg": "Ank trick: '12 visit, 4 parivaar, 2% UPI, 5% Travel' — lounge, parivaar, rewards ek line me.",
+    "hi": "अंक तरकीब: '12 विज़िट, 4 परिवार, 2% UPI, 5% ट्रैवल' — लाउंज, परिवार, रिवॉर्ड एक लाइन में।"
+   }
+  },
+  {
+   "category": {
+    "en": "Imp News — Banking",
+    "hg": "Imp News — Banking",
+    "hi": "ख़ास ख़बर — बैंकिंग"
+   },
+   "date": "2027-01-01",
+   "id": "rbi-data-centre-bhubaneswar",
+   "intro": {
+    "en": "On 25 October 2026, Prime Minister Narendra Modi inaugurated the Reserve Bank of India's new Data Centre and Cybersecurity Training Institute near Bhubaneswar, Odisha — built to keep India's payment systems secure, scalable and resilient.",
+    "hg": "25 October 2026 ko Pradhan Mantri Narendra Modi ne Bhubaneswar, Odisha ke paas Reserve Bank of India ke naye Data Centre aur Cybersecurity Training Institute ka udghatan kiya — Bharat ke bhugtan tantra ko surakshit, vistar-yogya aur mazboot rakhne ke liye banaya gaya.",
+    "hi": "25 अक्टूबर 2026 को प्रधानमंत्री नरेंद्र मोदी ने भुवनेश्वर, ओडिशा के पास भारतीय रिज़र्व बैंक के नए डेटा सेंटर और साइबर सुरक्षा प्रशिक्षण संस्थान का उद्घाटन किया — भारत के भुगतान तंत्र को सुरक्षित, विस्तार-योग्य और मज़बूत रखने के लिए बनाया गया।"
+   },
+   "mcq": {
+    "answer_index": 3,
+    "explanation": {
+     "en": [
+      "✓ Jatni (Info Valley-II), near Bhubaneswar, Odisha — inaugurated 25 October 2026.",
+      "✗ Navi Mumbai is not the location of this new facility.",
+      "✗ Hyderabad is not the location.",
+      "✗ New Delhi is not the location.",
+      "★ Extra: the project cost about ₹169 crore over 18.55 acres."
+     ],
+     "hg": [
+      "✓ Jatni (Info Valley-II), Bhubaneswar, Odisha ke paas — 25 October 2026 ko udghatan.",
+      "✗ Navi Mumbai is nayi suvidha ka sthan nahi hai.",
+      "✗ Hyderabad sthan nahi hai.",
+      "✗ New Delhi sthan nahi hai.",
+      "★ Extra: project ki laagat lagbhag ₹169 crore, 18.55 acre par."
+     ],
+     "hi": [
+      "✓ जटनी (इन्फो वैली-II), भुवनेश्वर, ओडिशा के पास — 25 अक्टूबर 2026 को उद्घाटन।",
+      "✗ नवी मुंबई इस नई सुविधा का स्थान नहीं है।",
+      "✗ हैदराबाद स्थान नहीं है।",
+      "✗ नई दिल्ली स्थान नहीं है।",
+      "★ अतिरिक्त: परियोजना की लागत लगभग ₹169 करोड़, 18.55 एकड़ पर।"
+     ]
+    },
+    "options": [
+     {
+      "en": "Navi Mumbai, Maharashtra",
+      "hg": "Navi Mumbai, Maharashtra",
+      "hi": "नवी मुंबई, महाराष्ट्र"
+     },
+     {
+      "en": "Hyderabad, Telangana",
+      "hg": "Hyderabad, Telangana",
+      "hi": "हैदराबाद, तेलंगाना"
+     },
+     {
+      "en": "New Delhi",
+      "hg": "New Delhi",
+      "hi": "नई दिल्ली"
+     },
+     {
+      "en": "Jatni, near Bhubaneswar, Odisha",
+      "hg": "Jatni, Bhubaneswar, Odisha ke paas",
+      "hi": "जटनी, भुवनेश्वर, ओडिशा के पास"
+     }
+    ],
+    "question": {
+     "en": "The RBI's new Data Centre and Cybersecurity Training Institute inaugurated in October 2026 is located at:",
+     "hg": "October 2026 me udghatan hua RBI ka naya Data Centre aur Cybersecurity Training Institute sthit hai:",
+     "hi": "अक्टूबर 2026 में उद्घाटन हुआ RBI का नया डेटा सेंटर और साइबर सुरक्षा प्रशिक्षण संस्थान स्थित है:"
+    }
+   },
+   "order": 50,
+   "sections": [
+    {
+     "label": {
+      "en": "Inauguration facts",
+      "hg": "Udghatan ke tathya",
+      "hi": "उद्घाटन के तथ्य"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Date",
+        "hg": "Tareekh",
+        "hi": "तारीख़"
+       },
+       "value": {
+        "en": "25 October 2026.",
+        "hg": "25 October 2026.",
+        "hi": "25 अक्टूबर 2026।"
+       }
+      },
+      {
+       "name": {
+        "en": "Inaugurated by",
+        "hg": "Udghatan kisne kiya",
+        "hi": "उद्घाटन किसने किया"
+       },
+       "value": {
+        "en": "Prime Minister Narendra Modi.",
+        "hg": "Pradhan Mantri Narendra Modi.",
+        "hi": "प्रधानमंत्री नरेंद्र मोदी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Location",
+        "hg": "Sthan",
+        "hi": "स्थान"
+       },
+       "value": {
+        "en": "Info Valley-II, Jatni, near Bhubaneswar, Odisha.",
+        "hg": "Info Valley-II, Jatni, Bhubaneswar, Odisha ke paas.",
+        "hi": "इन्फो वैली-II, जटनी, भुवनेश्वर, ओडिशा के पास।"
+       }
+      },
+      {
+       "name": {
+        "en": "Cost",
+        "hg": "Laagat",
+        "hi": "लागत"
+       },
+       "value": {
+        "en": "About ₹169 crore.",
+        "hg": "Lagbhag ₹169 crore.",
+        "hi": "लगभग ₹169 करोड़।"
+       }
+      },
+      {
+       "name": {
+        "en": "Campus size",
+        "hg": "Campus aakar",
+        "hi": "कैंपस आकार"
+       },
+       "value": {
+        "en": "Spread over 18.55 acres.",
+        "hg": "18.55 acre me faila hai.",
+        "hi": "18.55 एकड़ में फैला है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Present at the event",
+        "hg": "Karyakram me upasthit",
+        "hi": "कार्यक्रम में उपस्थित"
+       },
+       "value": {
+        "en": "Finance Minister Nirmala Sitharaman, RBI Governor Sanjay Malhotra and Odisha CM Mohan Charan Majhi.",
+        "hg": "Vitt Mantri Nirmala Sitharaman, RBI Governor Sanjay Malhotra aur Odisha CM Mohan Charan Majhi.",
+        "hi": "वित्त मंत्री निर्मला सीतारमण, RBI गवर्नर संजय मल्होत्रा और ओडिशा मुख्यमंत्री मोहन चरण माझी।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "What each facility does",
+      "hg": "Har suvidha kya karti hai",
+      "hi": "हर सुविधा क्या करती है"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Data Centre — purpose",
+        "hg": "Data Centre — uddeshya",
+        "hi": "डेटा सेंटर — उद्देश्य"
+       },
+       "value": {
+        "en": "Meets RBI's growing computing needs with a secure, scalable and resilient digital ecosystem.",
+        "hg": "RBI ki badhti computing zarooraton ko surakshit, vistar-yogya aur mazboot digital tantra se pura karta hai.",
+        "hi": "RBI की बढ़ती कंप्यूटिंग ज़रूरतों को सुरक्षित, विस्तार-योग्य और मज़बूत डिजिटल तंत्र से पूरा करता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Data Centre — supports",
+        "hg": "Data Centre — sahayata",
+        "hi": "डेटा सेंटर — सहायता"
+       },
+       "value": {
+        "en": "Houses facilities supporting mission-critical payment and settlement systems.",
+        "hg": "Mission-critical bhugtan aur nipatan tantra ki sahayata karne wali suvidhaen rakhta hai.",
+        "hi": "मिशन-क्रिटिकल भुगतान और निपटान तंत्र की सहायता करने वाली सुविधाएँ रखता है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Cybersecurity Training Institute",
+        "hg": "Cybersecurity Training Institute",
+        "hi": "साइबर सुरक्षा प्रशिक्षण संस्थान"
+       },
+       "value": {
+        "en": "Dedicated platform for training, research and capability development in cybersecurity.",
+        "hg": "Cybersecurity me prashikshan, shodh aur kshamata vikas ke liye samarpit manch.",
+        "hi": "साइबर सुरक्षा में प्रशिक्षण, शोध और क्षमता विकास के लिए समर्पित मंच।"
+       }
+      },
+      {
+       "name": {
+        "en": "Also covers",
+        "hg": "Saath me shamil",
+        "hi": "साथ में शामिल"
+       },
+       "value": {
+        "en": "Enterprise technology training and expertise development.",
+        "hg": "Enterprise technology prashikshan aur visheshagyata vikas.",
+        "hi": "एंटरप्राइज़ टेक्नोलॉजी प्रशिक्षण और विशेषज्ञता विकास।"
+       }
+      },
+      {
+       "name": {
+        "en": "PM's line",
+        "hg": "PM ki baat",
+        "hi": "प्रधानमंत्री की बात"
+       },
+       "value": {
+        "en": "Odisha is moving 'from mines to microchips', with eastern India as a growth engine.",
+        "hg": "Odisha 'khadanon se microchip' ki ore badh raha hai, purvi Bharat vikas ka engine ban raha hai.",
+        "hi": "ओडिशा 'खदानों से माइक्रोचिप' की ओर बढ़ रहा है, पूर्वी भारत विकास का इंजन बन रहा है।"
+       }
+      }
+     ]
+    }
+   ],
+   "takeaways": {
+    "en": [
+     "Inaugurated 25 Oct 2026 by PM Modi at Jatni, near Bhubaneswar.",
+     "Cost about ₹169 crore; campus spread over 18.55 acres.",
+     "Data Centre backs RBI's payment & settlement systems.",
+     "Cybersecurity Institute = training + research + capability building."
+    ],
+    "hg": [
+     "25 Oct 2026 ko PM Modi dwara Jatni, Bhubaneswar ke paas udghatan.",
+     "Laagat lagbhag ₹169 crore; campus 18.55 acre me faila.",
+     "Data Centre RBI ke bhugtan aur nipatan tantra ko sahayata deta hai.",
+     "Cybersecurity Institute = prashikshan + shodh + kshamata vikas."
+    ],
+    "hi": [
+     "25 अक्टूबर 2026 को प्रधानमंत्री मोदी द्वारा जटनी, भुवनेश्वर के पास उद्घाटन।",
+     "लागत लगभग ₹169 करोड़; कैंपस 18.55 एकड़ में फैला।",
+     "डेटा सेंटर RBI के भुगतान और निपटान तंत्र को सहायता देता है।",
+     "साइबर सुरक्षा संस्थान = प्रशिक्षण + शोध + क्षमता विकास।"
+    ]
+   },
+   "title": {
+    "en": "RBI Data Centre & Cybersecurity Institute Inaugurated in Odisha",
+    "hg": "RBI Data Centre aur Cybersecurity Institute ka Odisha me Udghatan",
+    "hi": "RBI डेटा सेंटर और साइबर सुरक्षा संस्थान का ओडिशा में उद्घाटन"
+   },
+   "trick": {
+    "en": "Pair trick: '169 crore, 18.55 acre, Jatni' — cost, campus, place in one breath.",
+    "hg": "Jodi trick: '169 crore, 18.55 acre, Jatni' — laagat, campus, sthan ek saans me.",
+    "hi": "जोड़ी तरकीब: '169 करोड़, 18.55 एकड़, जटनी' — लागत, कैंपस, स्थान एक साँस में।"
    }
   }
  ],
