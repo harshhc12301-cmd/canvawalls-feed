@@ -623,6 +623,42 @@
         "hg": "Sab 36 rajya aur kendra shasit pradeshon me 81.35 crore NFSA labharthi.",
         "hi": "सब 36 राज्य और केंद्र शासित प्रदेशों में 81.35 करोड़ NFSA लाभार्थी।"
        }
+      },
+      {
+       "name": {
+        "en": "Nodal minister",
+        "hg": "Nodal mantri",
+        "hi": "नोडल मंत्री"
+       },
+       "value": {
+        "en": "Pralhad Joshi, Minister of Consumer Affairs, Food and Public Distribution (as of Jan 2027).",
+        "hg": "Pralhad Joshi, Upbhokta Mamle, Khadya aur Sarvajanik Vitaran Mantri (Jan 2027 tak).",
+        "hi": "प्रल्हाद जोशी, उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्री (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "SMART-PDS start",
+        "hg": "SMART-PDS ki shuruaat",
+        "hi": "SMART-PDS की शुरुआत"
+       },
+       "value": {
+        "en": "SMART-PDS has been in operation since 1 April 2023, before its merger into SARTHAK-PDS.",
+        "hg": "SMART-PDS 1 April 2023 se chal rahi thi, SARTHAK-PDS me milne se pehle.",
+        "hi": "SMART-PDS 1 अप्रैल 2023 से चल रही थी, SARTHAK-PDS में मिलने से पहले।"
+       }
+      },
+      {
+       "name": {
+        "en": "Foodgrain agency (FCI) head",
+        "hg": "Anaaj agency (FCI) ke head",
+        "hi": "अनाज एजेंसी (FCI) के प्रमुख"
+       },
+       "value": {
+        "en": "Food Corporation of India (FCI), under the same ministry, handles foodgrain procurement, storage and movement; its Chairman and Managing Director is Rabindra Kumar Agarwal (as of Jan 2027).",
+        "hg": "Food Corporation of India (FCI), isi mantralaya ke under, anaaj kharid, bhandaran aur dhulai dekhti hai; iske Chairman aur Managing Director Rabindra Kumar Agarwal hain (Jan 2027 tak).",
+        "hi": "भारतीय खाद्य निगम (FCI), इसी मंत्रालय के अधीन, अनाज खरीद, भंडारण और ढुलाई देखता है; इसके अध्यक्ष और प्रबंध निदेशक रबिंद्र कुमार अग्रवाल हैं (जनवरी 2027 तक)।"
+       }
       }
      ]
     },
@@ -881,6 +917,54 @@
         "en": "Owner-cultivators, tenant farmers, oral lessees and sharecroppers; SHGs/JLGs of such farmers; animal-husbandry farmers, fishers and fish farmers for allied working capital.",
         "hg": "Zameen malik kisan, bataidar, maukhik patte par kheti karne wale aur hissedar kisan; inke SHG/JLG samooh; sambaddh kaam ke liye pashupalak, machhuaare aur matsya kisan.",
         "hi": "ज़मीन मालिक किसान, बटाईदार, मौखिक पट्टे पर खेती करने वाले और हिस्सेदार किसान; इनके SHG/JLG समूह; संबद्ध काम के लिए पशुपालक, मछुआरे और मत्स्य किसान।"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry and minister",
+        "hg": "Nodal mantralaya aur mantri",
+        "hi": "नोडल मंत्रालय और मंत्री"
+       },
+       "value": {
+        "en": "Ministry of Agriculture and Farmers' Welfare; Minister Shivraj Singh Chouhan (as of Jan 2027).",
+        "hg": "Krishi aur Kisan Kalyan Mantralaya; Mantri Shivraj Singh Chouhan (Jan 2027 tak).",
+        "hi": "कृषि और किसान कल्याण मंत्रालय; मंत्री शिवराज सिंह चौहान (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "MISS full form and start",
+        "hg": "MISS ka full form aur shuruaat",
+        "hi": "MISS का पूरा नाम और शुरुआत"
+       },
+       "value": {
+        "en": "MISS = Modified Interest Subvention Scheme, a Central Sector Scheme launched in 2006-07.",
+        "hg": "MISS = Modified Interest Subvention Scheme, 2006-07 me shuru hui kendriya yojana.",
+        "hi": "MISS = संशोधित ब्याज अनुदान योजना (Modified Interest Subvention Scheme), 2006-07 में शुरू हुई केंद्रीय योजना।"
+       }
+      },
+      {
+       "name": {
+        "en": "KCC launch",
+        "hg": "KCC ki shuruaat",
+        "hi": "KCC की शुरुआत"
+       },
+       "value": {
+        "en": "Kisan Credit Card was introduced in August 1998 on the R. V. Gupta Committee's recommendation; NABARD prepared the model scheme.",
+        "hg": "Kisan Credit Card August 1998 me R. V. Gupta Samiti ki sifarish par shuru hua; NABARD ne model yojana banayi.",
+        "hi": "किसान क्रेडिट कार्ड अगस्त 1998 में आर. वी. गुप्ता समिति की सिफ़ारिश पर शुरू हुआ; NABARD ने मॉडल योजना बनाई।"
+       }
+      },
+      {
+       "name": {
+        "en": "Implementing agencies and NABARD head",
+        "hg": "Lagu karne wali agencies aur NABARD head",
+        "hi": "लागू करने वाली एजेंसियाँ और NABARD प्रमुख"
+       },
+       "value": {
+        "en": "Implemented and monitored jointly by RBI and NABARD through banks. NABARD = National Bank for Agriculture and Rural Development, HQ Mumbai; Chairman Shaji K V (as of Jan 2027).",
+        "hg": "RBI aur NABARD milkar bankon ke through lagu aur monitor karte hain. NABARD = National Bank for Agriculture and Rural Development, HQ Mumbai; Chairman Shaji K V (Jan 2027 tak).",
+        "hi": "RBI और NABARD मिलकर बैंकों के माध्यम से लागू और निगरानी करते हैं। NABARD = राष्ट्रीय कृषि और ग्रामीण विकास बैंक, मुख्यालय मुंबई; अध्यक्ष शाजी के वी (जनवरी 2027 तक)।"
        }
       }
      ]
@@ -1315,6 +1399,42 @@
         "hg": "Pawan Hans ke liye 2 HAL Dhruv helicopter, Alliance Air ke liye 2 HAL Dornier vimaan",
         "hi": "पवन हंस के लिए 2 HAL ध्रुव हेलीकॉप्टर, अलायंस एयर के लिए 2 HAL डॉर्नियर विमान"
        }
+      },
+      {
+       "name": {
+        "en": "Nodal minister",
+        "hg": "Nodal mantri",
+        "hi": "नोडल मंत्री"
+       },
+       "value": {
+        "en": "Kinjarapu Ram Mohan Naidu, Minister of Civil Aviation (as of Jan 2027).",
+        "hg": "Kinjarapu Ram Mohan Naidu, Nagar Vimanan Mantri (Jan 2027 tak).",
+        "hi": "किंजरापु राम मोहन नायडू, नागरिक उड्डयन मंत्री (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Implementing agency and head",
+        "hg": "Lagu karne wali agency aur head",
+        "hi": "लागू करने वाली एजेंसी और प्रमुख"
+       },
+       "value": {
+        "en": "Airports Authority of India (AAI) is UDAN's implementing agency; Chairman Puneet Kansal holds additional charge (as of Jan 2027).",
+        "hg": "Airports Authority of India (AAI) UDAN ko lagu karne wali agency hai; Chairman Puneet Kansal ke paas atirikt prabhar hai (Jan 2027 tak).",
+        "hi": "भारतीय विमानपत्तन प्राधिकरण (AAI) UDAN को लागू करने वाली एजेंसी है; अध्यक्ष पुनीत कंसल के पास अतिरिक्त प्रभार है (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "AAI origin",
+        "hg": "AAI ki sthapna",
+        "hi": "AAI की स्थापना"
+       },
+       "value": {
+        "en": "AAI was constituted on 1 April 1995 under the Airports Authority of India Act, 1994; HQ New Delhi.",
+        "hg": "AAI 1 April 1995 ko Airports Authority of India Act, 1994 ke tahat bani; HQ New Delhi.",
+        "hi": "AAI 1 अप्रैल 1995 को भारतीय विमानपत्तन प्राधिकरण अधिनियम, 1994 के तहत बनी; मुख्यालय नई दिल्ली।"
+       }
       }
      ]
     }
@@ -1495,6 +1615,42 @@
         "en": "Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu",
         "hg": "Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu",
         "hi": "असमिया, बांग्ला, गुजराती, कन्नड़, मलयालम, मराठी, ओड़िया, पंजाबी, तमिल, तेलुगु, उर्दू"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry and minister",
+        "hg": "Nodal mantralaya aur mantri",
+        "hi": "नोडल मंत्रालय और मंत्री"
+       },
+       "value": {
+        "en": "Ministry of Fisheries, Animal Husbandry and Dairying; Minister Rajiv Ranjan Singh alias Lalan Singh (as of Jan 2027).",
+        "hg": "Matsya Palan, Pashupalan aur Dairy Mantralaya; Mantri Rajiv Ranjan Singh urf Lalan Singh (Jan 2027 tak).",
+        "hi": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय; मंत्री राजीव रंजन सिंह उर्फ़ ललन सिंह (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "NLM start and realignment",
+        "hg": "NLM ki shuruaat aur badlav",
+        "hi": "NLM की शुरुआत और पुनर्गठन"
+       },
+       "value": {
+        "en": "National Livestock Mission has run since FY 2014-15 and was revised and realigned from FY 2021-22.",
+        "hg": "National Livestock Mission FY 2014-15 se chal raha hai aur FY 2021-22 se badla hua roop me lagu hai.",
+        "hi": "राष्ट्रीय पशुधन मिशन वित्त वर्ष 2014-15 से चल रहा है और वित्त वर्ष 2021-22 से संशोधित रूप में लागू है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Realigned NLM outlay",
+        "hg": "Badle hue NLM ka kharch",
+        "hi": "पुनर्गठित NLM का परिव्यय"
+       },
+       "value": {
+        "en": "The realigned National Livestock Mission was approved with an outlay of ₹2,300 crore.",
+        "hg": "Badle hue National Livestock Mission ko ₹2,300 crore ke kharch ke saath manjuri mili thi.",
+        "hi": "पुनर्गठित राष्ट्रीय पशुधन मिशन को ₹2,300 करोड़ के परिव्यय के साथ मंज़ूरी मिली थी।"
        }
       }
      ]
@@ -1779,6 +1935,42 @@
         "hg": "Court cases ka backlog kam karna aur sweccha se palan badhana",
         "hi": "कोर्ट केसों का बैकलॉग कम करना और स्वेच्छा से पालन बढ़ाना"
        }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry and minister",
+        "hg": "Nodal mantralaya aur mantri",
+        "hi": "नोडल मंत्रालय और मंत्री"
+       },
+       "value": {
+        "en": "Ministry of Labour and Employment; Minister Mansukh Mandaviya, who is also ESIC Chairperson (as of Jan 2027).",
+        "hg": "Shram aur Rozgar Mantralaya; Mantri Mansukh Mandaviya, jo ESIC ke Chairperson bhi hain (Jan 2027 tak).",
+        "hi": "श्रम और रोज़गार मंत्रालय; मंत्री मनसुख मांडविया, जो ESIC के अध्यक्ष भी हैं (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "ESIC head and HQ",
+        "hg": "ESIC head aur HQ",
+        "hi": "ESIC प्रमुख और मुख्यालय"
+       },
+       "value": {
+        "en": "ESIC Director General is Ashok Kumar Singh (as of Jan 2027); headquarters New Delhi.",
+        "hg": "ESIC ke Director General Ashok Kumar Singh hain (Jan 2027 tak); mukhyalaya New Delhi.",
+        "hi": "ESIC के महानिदेशक अशोक कुमार सिंह हैं (जनवरी 2027 तक); मुख्यालय नई दिल्ली।"
+       }
+      },
+      {
+       "name": {
+        "en": "Legal origin",
+        "hg": "Kanooni shuruaat",
+        "hi": "कानूनी शुरुआत"
+       },
+       "value": {
+        "en": "ESIC was set up under the Employees' State Insurance Act, 1948; it was reconstituted under Section 5 of the Code on Social Security, 2020 in December 2026.",
+        "hg": "ESIC Employees' State Insurance Act, 1948 ke tahat bani; December 2026 me ise Code on Social Security, 2020 ki Dhara 5 ke tahat dobara gathit kiya gaya.",
+        "hi": "ESIC कर्मचारी राज्य बीमा अधिनियम, 1948 के तहत बनी; दिसंबर 2026 में इसे सामाजिक सुरक्षा संहिता, 2020 की धारा 5 के तहत पुनर्गठित किया गया।"
+       }
       }
      ]
     },
@@ -2016,6 +2208,42 @@
         "en": "Non-commercial vehicle with valid, functional FASTag",
         "hg": "Gair-vanijyik vahan, valid chalte FASTag ke saath",
         "hi": "गैर-वाणिज्यिक वाहन, वैध चलते FASTag के साथ"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry and minister",
+        "hg": "Nodal mantralaya aur mantri",
+        "hi": "नोडल मंत्रालय और मंत्री"
+       },
+       "value": {
+        "en": "Ministry of Road Transport and Highways; Minister Nitin Gadkari (as of Jan 2027).",
+        "hg": "Sadak Parivahan aur Rajmarg Mantralaya; Mantri Nitin Gadkari (Jan 2027 tak).",
+        "hi": "सड़क परिवहन और राजमार्ग मंत्रालय; मंत्री नितिन गडकरी (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Highway agency and head",
+        "hg": "Rajmarg agency aur head",
+        "hi": "राजमार्ग एजेंसी और प्रमुख"
+       },
+       "value": {
+        "en": "National Highways Authority of India (NHAI), HQ New Delhi; Chairman Santosh Kumar Yadav (as of Jan 2027).",
+        "hg": "National Highways Authority of India (NHAI), HQ New Delhi; Chairman Santosh Kumar Yadav (Jan 2027 tak).",
+        "hi": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI), मुख्यालय नई दिल्ली; अध्यक्ष संतोष कुमार यादव (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "FASTag system operators",
+        "hg": "FASTag system chalane wale",
+        "hi": "FASTag प्रणाली संचालक"
+       },
+       "value": {
+        "en": "FASTag works on NPCI's National Electronic Toll Collection (NETC) programme; IHMCL (Indian Highways Management Company Ltd), an NHAI-promoted company, runs electronic toll collection.",
+        "hg": "FASTag NPCI ke National Electronic Toll Collection (NETC) programme par chalta hai; IHMCL (Indian Highways Management Company Ltd), NHAI dwara banayi company, electronic toll collection chalati hai.",
+        "hi": "FASTag NPCI के राष्ट्रीय इलेक्ट्रॉनिक टोल संग्रह (NETC) कार्यक्रम पर चलता है; IHMCL (इंडियन हाइवेज़ मैनेजमेंट कंपनी लिमिटेड), NHAI द्वारा प्रोत्साहित कंपनी, इलेक्ट्रॉनिक टोल संग्रह चलाती है।"
        }
       }
      ]
@@ -2386,6 +2614,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Nodal minister",
+        "hg": "Nodal mantri",
+        "hi": "नोडल मंत्री"
+       },
+       "value": {
+        "en": "Shivraj Singh Chouhan, Minister of Rural Development (as of Jan 2027).",
+        "hg": "Shivraj Singh Chouhan, Gramin Vikas Mantri (Jan 2027 tak).",
+        "hi": "शिवराज सिंह चौहान, ग्रामीण विकास मंत्री (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "CSIR-CBRI full form and head",
+        "hg": "CSIR-CBRI ka full form aur head",
+        "hi": "CSIR-CBRI का पूरा नाम और प्रमुख"
+       },
+       "value": {
+        "en": "CSIR-CBRI = Council of Scientific and Industrial Research – Central Building Research Institute, Roorkee; Director Prof. R. Pradeep Kumar (as of Jan 2027).",
+        "hg": "CSIR-CBRI = Council of Scientific and Industrial Research – Central Building Research Institute, Roorkee; Director Prof. R. Pradeep Kumar (Jan 2027 tak).",
+        "hi": "CSIR-CBRI = वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद – केंद्रीय भवन अनुसंधान संस्थान, रुड़की; निदेशक प्रो. आर. प्रदीप कुमार (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "CSIR head",
+        "hg": "CSIR ke head",
+        "hi": "CSIR के प्रमुख"
+       },
+       "value": {
+        "en": "CSIR Director General is Dr N. Kalaiselvi, who is also Secretary, Department of Scientific and Industrial Research (DSIR) (as of Jan 2027).",
+        "hg": "CSIR ke Director General Dr N. Kalaiselvi hain, jo Department of Scientific and Industrial Research (DSIR) ki Secretary bhi hain (Jan 2027 tak).",
+        "hi": "CSIR की महानिदेशक डॉ. एन. कलाईसेलवी हैं, जो वैज्ञानिक और औद्योगिक अनुसंधान विभाग (DSIR) की सचिव भी हैं (जनवरी 2027 तक)।"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -2564,6 +2837,42 @@
         "en": "Ministry of Youth Affairs and Sports.",
         "hg": "Yuva Mamle aur Khel Mantralaya.",
         "hi": "युवा मामले और खेल मंत्रालय।"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal minister",
+        "hg": "Nodal mantri",
+        "hi": "नोडल मंत्री"
+       },
+       "value": {
+        "en": "Mansukh Mandaviya, Minister of Youth Affairs and Sports (as of Jan 2027).",
+        "hg": "Mansukh Mandaviya, Yuva Mamle aur Khel Mantri (Jan 2027 tak).",
+        "hi": "मनसुख मांडविया, युवा मामले और खेल मंत्री (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Khelo India origin",
+        "hg": "Khelo India ki shuruaat",
+        "hi": "खेलो इंडिया की शुरुआत"
+       },
+       "value": {
+        "en": "The Khelo India programme was introduced in 2017-18; the first Khelo India School Games were held in New Delhi in 2018.",
+        "hg": "Khelo India programme 2017-18 me shuru hua; pehle Khelo India School Games 2018 me New Delhi me hue.",
+        "hi": "खेलो इंडिया कार्यक्रम 2017-18 में शुरू हुआ; पहले खेलो इंडिया स्कूल गेम्स 2018 में नई दिल्ली में हुए।"
+       }
+      },
+      {
+       "name": {
+        "en": "Sports authority and head",
+        "hg": "Khel pradhikaran aur head",
+        "hi": "खेल प्राधिकरण और प्रमुख"
+       },
+       "value": {
+        "en": "Sports Authority of India (SAI), HQ New Delhi, works with the ministry on Khelo India Games; Director General Hari Ranjan Rao (as of Jan 2027).",
+        "hg": "Sports Authority of India (SAI), HQ New Delhi, Khelo India Games me mantralaya ke saath kaam karta hai; Director General Hari Ranjan Rao (Jan 2027 tak).",
+        "hi": "भारतीय खेल प्राधिकरण (SAI), मुख्यालय नई दिल्ली, खेलो इंडिया गेम्स में मंत्रालय के साथ काम करता है; महानिदेशक हरि रंजन राव (जनवरी 2027 तक)।"
        }
       }
      ]
@@ -3783,6 +4092,39 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Sangeet Natak Akademi",
+        "hg": "Sangeet Natak Akademi",
+        "hi": "संगीत नाटक अकादमी"
+       },
+       "value": {
+        "en": "India's national academy of music, dance and drama; set up in 1953, headquarters Rabindra Bhavan, New Delhi",
+        "hg": "Bharat ki rashtriya sangeet, nritya aur natak academy; 1953 me bani, mukhyalaya Rabindra Bhavan, New Delhi",
+        "hi": "भारत की राष्ट्रीय संगीत, नृत्य और नाटक अकादमी; 1953 में बनी, मुख्यालय रवींद्र भवन, नई दिल्ली"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry",
+        "hg": "Nodal mantralaya",
+        "hi": "नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Culture — Minister: Gajendra Singh Shekhawat (as of Jan 2027)",
+        "hg": "Sanskriti Mantralaya — Mantri: Gajendra Singh Shekhawat (Jan 2027 tak)",
+        "hi": "संस्कृति मंत्रालय — मंत्री: गजेंद्र सिंह शेखावत (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -4571,6 +4913,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Corporate bond regulator in India",
+        "hg": "Bharat me corporate bond regulator",
+        "hi": "भारत में कॉर्पोरेट बॉन्ड नियामक"
+       },
+       "value": {
+        "en": "SEBI (Securities and Exchange Board of India); government securities are regulated by RBI",
+        "hg": "SEBI (Securities and Exchange Board of India); sarkari pratibhutiyan RBI regulate karta hai",
+        "hi": "SEBI (भारतीय प्रतिभूति और विनिमय बोर्ड); सरकारी प्रतिभूतियों को RBI नियंत्रित करता है"
+       }
+      },
+      {
+       "name": {
+        "en": "SEBI — HQ and status",
+        "hg": "SEBI — mukhyalaya aur sthiti",
+        "hi": "SEBI — मुख्यालय और स्थिति"
+       },
+       "value": {
+        "en": "Headquarters Mumbai; set up in 1988, statutory status in 1992 under the SEBI Act, 1992; Chairman: Tuhin Kanta Pandey (as of Jan 2027)",
+        "hg": "Mukhyalaya Mumbai; 1988 me bana, 1992 me SEBI Act, 1992 ke tahat vaidhik sthiti mili; Adhyaksh: Tuhin Kanta Pandey (Jan 2027 tak)",
+        "hi": "मुख्यालय मुंबई; 1988 में बना, 1992 में SEBI अधिनियम, 1992 के तहत वैधानिक स्थिति मिली; अध्यक्ष: तुहिन कांत पांडेय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry",
+        "hg": "Nodal mantralaya",
+        "hi": "नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Finance — Minister: Nirmala Sitharaman (as of Jan 2027)",
+        "hg": "Vitt Mantralaya — Mantri: Nirmala Sitharaman (Jan 2027 tak)",
+        "hi": "वित्त मंत्रालय — मंत्री: निर्मला सीतारमण (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -4749,6 +5136,63 @@
         "en": "The Central Government, on RBI Central Board's recommendation, can declare that a series of bank notes of any denomination shall cease to be legal tender. This is the section behind demonetisation-type announcements.",
         "hg": "Kendra Sarkar, RBI Central Board ki sifarish par, ghoshna kar sakti hai ki kisi mulya ke note ki shrinkhala legal tender nahi rahegi. Notebandi jaisi ghoshna ke peeche yahi dhara hai.",
         "hi": "केंद्र सरकार, RBI केंद्रीय बोर्ड की सिफ़ारिश पर, घोषणा कर सकती है कि किसी मूल्य के नोट की शृंखला लीगल टेंडर नहीं रहेगी। नोटबंदी जैसी घोषणा के पीछे यही धारा है।"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "RBI — establishment and HQ",
+        "hg": "RBI — sthapna aur mukhyalaya",
+        "hi": "RBI — स्थापना और मुख्यालय"
+       },
+       "value": {
+        "en": "Established on 1 April 1935 under the RBI Act, 1934; headquarters Mumbai (moved from Kolkata in 1937)",
+        "hg": "1 April 1935 ko RBI Act, 1934 ke tahat sthapit; mukhyalaya Mumbai (1937 me Kolkata se sthanantarit)",
+        "hi": "1 अप्रैल 1935 को RBI अधिनियम, 1934 के तहत स्थापित; मुख्यालय मुंबई (1937 में कोलकाता से स्थानांतरित)"
+       }
+      },
+      {
+       "name": {
+        "en": "Nationalisation",
+        "hg": "Rashtriyakaran",
+        "hi": "राष्ट्रीयकरण"
+       },
+       "value": {
+        "en": "Nationalised on 1 January 1949; since then fully owned by the Government of India",
+        "hg": "1 January 1949 ko rashtriyakaran hua; tab se poori tarah Bharat Sarkar ke swamitva me hai",
+        "hi": "1 जनवरी 1949 को राष्ट्रीयकरण हुआ; तब से पूरी तरह भारत सरकार के स्वामित्व में है"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI Governor",
+        "hg": "RBI Governor",
+        "hi": "RBI गवर्नर"
+       },
+       "value": {
+        "en": "Sanjay Malhotra (as of Jan 2027)",
+        "hg": "Sanjay Malhotra (Jan 2027 tak)",
+        "hi": "संजय मल्होत्रा (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry",
+        "hg": "Nodal mantralaya",
+        "hi": "नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Finance — Minister: Nirmala Sitharaman (as of Jan 2027)",
+        "hg": "Vitt Mantralaya — Mantri: Nirmala Sitharaman (Jan 2027 tak)",
+        "hi": "वित्त मंत्रालय — मंत्री: निर्मला सीतारमण (जनवरी 2027 तक)"
        }
       }
      ]
@@ -5161,6 +5605,39 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Nodal ministry",
+        "hg": "Nodal mantralaya",
+        "hi": "नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Law and Justice — Minister: Arjun Ram Meghwal (as of Jan 2027); he introduced the Bills on 30 November 2026",
+        "hg": "Vidhi aur Nyaya Mantralaya — Mantri: Arjun Ram Meghwal (Jan 2027 tak); unhone 30 November 2026 ko Bill pesh kiye the",
+        "hi": "विधि और न्याय मंत्रालय — मंत्री: अर्जुन राम मेघवाल (जनवरी 2027 तक); उन्होंने 30 नवंबर 2026 को विधेयक पेश किए थे"
+       }
+      },
+      {
+       "name": {
+        "en": "Chief Election Commissioner",
+        "hg": "Mukhya Chunav Aayukt",
+        "hi": "मुख्य चुनाव आयुक्त"
+       },
+       "value": {
+        "en": "Gyanesh Kumar (as of Jan 2027) — ex officio member of the Delimitation Commission",
+        "hg": "Gyanesh Kumar (Jan 2027 tak) — Parisiman Aayog ke padena sadasya",
+        "hi": "ज्ञानेश कुमार (जनवरी 2027 तक) — परिसीमन आयोग के पदेन सदस्य"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -5441,6 +5918,63 @@
         "en": "Names should be neutral to politics, religion, culture and gender, and are not repeated in this region",
         "hg": "Naam rajneeti, dharm, sanskriti aur ling ke prati tatasth hone chahiye, aur is kshetra me dohraaye nahi jate",
         "hi": "नाम राजनीति, धर्म, संस्कृति और लिंग के प्रति तटस्थ होने चाहिए, और इस क्षेत्र में दोहराए नहीं जाते"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "WMO — full form, HQ, head",
+        "hg": "WMO — pura naam, mukhyalaya, pramukh",
+        "hi": "WMO — पूरा नाम, मुख्यालय, प्रमुख"
+       },
+       "value": {
+        "en": "World Meteorological Organization; headquarters Geneva, Switzerland; Secretary-General: Celeste Saulo (as of Jan 2027)",
+        "hg": "World Meteorological Organization; mukhyalaya Geneva, Switzerland; Mahasachiv: Celeste Saulo (Jan 2027 tak)",
+        "hi": "विश्व मौसम विज्ञान संगठन; मुख्यालय जिनेवा, स्विट्ज़रलैंड; महासचिव: सेलेस्टे साउलो (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "WMO — established",
+        "hg": "WMO — sthapna",
+        "hi": "WMO — स्थापना"
+       },
+       "value": {
+        "en": "Convention came into force on 23 March 1950; UN specialised agency for weather, climate and water",
+        "hg": "Samjhauta 23 March 1950 ko lagu hua; mausam, jalvayu aur jal ke liye UN ki vishesh agency",
+        "hi": "समझौता 23 मार्च 1950 को लागू हुआ; मौसम, जलवायु और जल के लिए संयुक्त राष्ट्र की विशेष एजेंसी"
+       }
+      },
+      {
+       "name": {
+        "en": "ESCAP — full form, HQ, head",
+        "hg": "ESCAP — pura naam, mukhyalaya, pramukh",
+        "hi": "ESCAP — पूरा नाम, मुख्यालय, प्रमुख"
+       },
+       "value": {
+        "en": "Economic and Social Commission for Asia and the Pacific; headquarters Bangkok, Thailand; Executive Secretary: Armida Salsiah Alisjahbana (as of Jan 2027)",
+        "hg": "Economic and Social Commission for Asia and the Pacific; mukhyalaya Bangkok, Thailand; Karyakari Sachiv: Armida Salsiah Alisjahbana (Jan 2027 tak)",
+        "hi": "एशिया और प्रशांत के लिए आर्थिक और सामाजिक आयोग; मुख्यालय बैंकॉक, थाईलैंड; कार्यकारी सचिव: आर्मिडा सालसियाह अलिसजाहबाना (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "IMD — nodal ministry and head",
+        "hg": "IMD — nodal mantralaya aur pramukh",
+        "hi": "IMD — नोडल मंत्रालय और प्रमुख"
+       },
+       "value": {
+        "en": "India Meteorological Department works under the Ministry of Earth Sciences — Minister of State (Independent Charge): Jitendra Singh; Director General: Mrutyunjay Mohapatra (as of Jan 2027)",
+        "hg": "India Meteorological Department Prithvi Vigyan Mantralaya ke antargat hai — Rajya Mantri (Swatantra Prabhar): Jitendra Singh; Mahanideshak: Mrutyunjay Mohapatra (Jan 2027 tak)",
+        "hi": "भारत मौसम विज्ञान विभाग पृथ्वी विज्ञान मंत्रालय के अंतर्गत है — राज्य मंत्री (स्वतंत्र प्रभार): जितेंद्र सिंह; महानिदेशक: मृत्युंजय महापात्र (जनवरी 2027 तक)"
        }
       }
      ]
@@ -6177,6 +6711,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "UNESCO — full form, HQ, head",
+        "hg": "UNESCO — pura naam, mukhyalaya, pramukh",
+        "hi": "UNESCO — पूरा नाम, मुख्यालय, प्रमुख"
+       },
+       "value": {
+        "en": "United Nations Educational, Scientific and Cultural Organization; headquarters Paris, France; Director-General: Khaled El-Enany (as of Jan 2027)",
+        "hg": "United Nations Educational, Scientific and Cultural Organization; mukhyalaya Paris, France; Mahanideshak: Khaled El-Enany (Jan 2027 tak)",
+        "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन; मुख्यालय पेरिस, फ्रांस; महानिदेशक: खालिद एल-एनानी (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "UNESCO — founded",
+        "hg": "UNESCO — sthapna",
+        "hi": "UNESCO — स्थापना"
+       },
+       "value": {
+        "en": "Constitution signed on 16 November 1945; came into force on 4 November 1946",
+        "hg": "Samvidhan par 16 November 1945 ko hastakshar hue; 4 November 1946 ko lagu hua",
+        "hi": "संविधान पर 16 नवंबर 1945 को हस्ताक्षर हुए; 4 नवंबर 1946 को लागू हुआ"
+       }
+      },
+      {
+       "name": {
+        "en": "World Heritage Convention",
+        "hg": "Vishwa Dharohar Samjhauta",
+        "hi": "विश्व धरोहर समझौता"
+       },
+       "value": {
+        "en": "Adopted in 1972; India ratified it on 14 November 1977",
+        "hg": "1972 me apnaya gaya; Bharat ne 14 November 1977 ko iski pushti ki",
+        "hi": "1972 में अपनाया गया; भारत ने 14 नवंबर 1977 को इसकी पुष्टि की"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry in India",
+        "hg": "Bharat me nodal mantralaya",
+        "hi": "भारत में नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Culture — Minister: Gajendra Singh Shekhawat (as of Jan 2027)",
+        "hg": "Sanskriti Mantralaya — Mantri: Gajendra Singh Shekhawat (Jan 2027 tak)",
+        "hi": "संस्कृति मंत्रालय — मंत्री: गजेंद्र सिंह शेखावत (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -6427,6 +7018,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "CACP — full form and history",
+        "hg": "CACP — pura naam aur itihas",
+        "hi": "CACP — पूरा नाम और इतिहास"
+       },
+       "value": {
+        "en": "Commission for Agricultural Costs and Prices; set up in 1965 as the Agricultural Prices Commission, renamed CACP in 1985",
+        "hg": "Commission for Agricultural Costs and Prices; 1965 me Agricultural Prices Commission ke roop me bana, 1985 me naam CACP hua",
+        "hi": "कृषि लागत और मूल्य आयोग; 1965 में कृषि मूल्य आयोग के रूप में बना, 1985 में नाम CACP हुआ"
+       }
+      },
+      {
+       "name": {
+        "en": "Who finally approves MSP",
+        "hg": "MSP ko antim manjuri kaun deta hai",
+        "hi": "MSP को अंतिम मंज़ूरी कौन देता है"
+       },
+       "value": {
+        "en": "CACP only recommends; final approval is given by the Cabinet Committee on Economic Affairs (CCEA), chaired by the Prime Minister",
+        "hg": "CACP sirf sifarish karta hai; antim manjuri Cabinet Committee on Economic Affairs (CCEA) deti hai, jiski adhyakshta Pradhan Mantri karte hain",
+        "hi": "CACP सिर्फ़ सिफ़ारिश करता है; अंतिम मंज़ूरी आर्थिक मामलों की कैबिनेट समिति (CCEA) देती है, जिसकी अध्यक्षता प्रधानमंत्री करते हैं"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry",
+        "hg": "Nodal mantralaya",
+        "hi": "नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Agriculture and Farmers Welfare — Minister: Shivraj Singh Chouhan (as of Jan 2027)",
+        "hg": "Krishi aur Kisan Kalyan Mantralaya — Mantri: Shivraj Singh Chouhan (Jan 2027 tak)",
+        "hi": "कृषि और किसान कल्याण मंत्रालय — मंत्री: शिवराज सिंह चौहान (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -6674,6 +7310,30 @@
         "en": "Basel III leverage ratio framework",
         "hg": "Basel III leverage ratio framework",
         "hi": "बेसल III लेवरेज रेशियो ढाँचा"
+       }
+      },
+      {
+       "name": {
+        "en": "India's D-SIBs",
+        "hg": "Bharat ke D-SIB",
+        "hi": "भारत के D-SIB"
+       },
+       "value": {
+        "en": "SBI, HDFC Bank and ICICI Bank (RBI 2026 list, as of Jan 2027) — these three carry the 4% minimum",
+        "hg": "SBI, HDFC Bank aur ICICI Bank (RBI ki 2026 soochi, Jan 2027 tak) — inhi teen par 4% nyuntam lagu hai",
+        "hi": "SBI, HDFC Bank और ICICI Bank (RBI की 2026 सूची, जनवरी 2027 तक) — इन्हीं तीन पर 4% न्यूनतम लागू है"
+       }
+      },
+      {
+       "name": {
+        "en": "CRAR minimum in India",
+        "hg": "Bharat me CRAR nyuntam",
+        "hi": "भारत में CRAR न्यूनतम"
+       },
+       "value": {
+        "en": "9% of risk-weighted assets (global Basel III minimum is 8%); with the 2.5% capital conservation buffer it becomes 11.5%",
+        "hg": "Jokhim-bharit sampattiyon ka 9% (vaishvik Basel III nyuntam 8% hai); 2.5% capital conservation buffer jodne par 11.5% ho jata hai",
+        "hi": "जोखिम-भारित परिसंपत्तियों का 9% (वैश्विक बेसल III न्यूनतम 8% है); 2.5% पूंजी संरक्षण बफर जोड़ने पर 11.5% हो जाता है"
        }
       }
      ]
@@ -6936,6 +7596,51 @@
         "en": "Bi-monthly — 6 times a year; decides repo rate",
         "hg": "Do-mahine me ek baar — saal me 6 baar; repo rate tay karti hai",
         "hi": "दो-महीने में एक बार — साल में 6 बार; रेपो दर तय करती है"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "MPC — members",
+        "hg": "MPC — sadasya",
+        "hi": "MPC — सदस्य"
+       },
+       "value": {
+        "en": "6 members: 3 from RBI (Governor is chairperson) and 3 appointed by the Government of India",
+        "hg": "6 sadasya: 3 RBI se (Governor adhyaksh hote hain) aur 3 Bharat Sarkar dwara niyukt",
+        "hi": "6 सदस्य: 3 RBI से (गवर्नर अध्यक्ष होते हैं) और 3 भारत सरकार द्वारा नियुक्त"
+       }
+      },
+      {
+       "name": {
+        "en": "MPC — inflation target",
+        "hg": "MPC — mudrasfeeti lakshya",
+        "hi": "MPC — मुद्रास्फीति लक्ष्य"
+       },
+       "value": {
+        "en": "4% CPI inflation with a tolerance band of ±2% (2% to 6%)",
+        "hg": "4% CPI mudrasfeeti, ±2% ki sahansheelta seema ke saath (2% se 6%)",
+        "hi": "4% CPI मुद्रास्फीति, ±2% की सहनशीलता सीमा के साथ (2% से 6%)"
+       }
+      },
+      {
+       "name": {
+        "en": "MPC — legal basis",
+        "hg": "MPC — kanooni aadhar",
+        "hi": "MPC — कानूनी आधार"
+       },
+       "value": {
+        "en": "Set up in 2016 under the RBI Act, 1934 (Section 45ZB) through the Finance Act, 2016",
+        "hg": "2016 me Finance Act, 2016 ke dwara RBI Act, 1934 (Dhara 45ZB) ke tahat bani",
+        "hi": "2016 में वित्त अधिनियम, 2016 द्वारा RBI अधिनियम, 1934 (धारा 45ZB) के तहत बनी"
        }
       }
      ]
@@ -7231,6 +7936,78 @@
        "en": "BSBDA facilities apply, but every transaction stays within the Small Account limits.",
        "hg": "BSBDA wali suvidhayein milti hain, par har len-den Small Account ki seemaon ke andar hi rahega.",
        "hi": "BSBDA वाली सुविधाएँ मिलती हैं, पर हर लेन-देन स्मॉल अकाउंट की सीमाओं के अंदर ही रहेगा।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Full form and origin",
+      "hg": "Full form aur shuruaat",
+      "hi": "पूरा नाम और शुरुआत"
+     },
+     "values": [
+      {
+       "en": "No short form — a simplified-KYC account under RBI KYC norms for people without OVD documents.",
+       "hg": "Koi short form nahi — OVD document na hone par RBI KYC niyamon ke tahat simplified-KYC wala account.",
+       "hi": "कोई छोटा नाम नहीं — OVD दस्तावेज़ न होने पर RBI KYC नियमों के तहत सरल-KYC वाला खाता।"
+      },
+      {
+       "en": "BSBDA = Basic Savings Bank Deposit Account. RBI introduced it in August 2012, replacing the 'no-frills' accounts of 2005.",
+       "hg": "BSBDA = Basic Savings Bank Deposit Account. RBI ne ise August 2012 me shuru kiya, 2005 ke 'no-frills' account ki jagah.",
+       "hi": "BSBDA = Basic Savings Bank Deposit Account (बेसिक सेविंग्स बैंक डिपॉज़िट अकाउंट)। RBI ने इसे अगस्त 2012 में शुरू किया, 2005 के 'नो-फ़्रिल्स' खातों की जगह।"
+      },
+      {
+       "en": "Basic Savings Bank Deposit Account opened with simplified KYC — the 2012 BSBDA plus Small Account limits.",
+       "hg": "Simplified KYC par khula Basic Savings Bank Deposit Account — 2012 wala BSBDA, saath me Small Account ki seemayein.",
+       "hi": "सरल KYC पर खुला Basic Savings Bank Deposit Account — 2012 वाला BSBDA, साथ में स्मॉल अकाउंट की सीमाएँ।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "How many such accounts in one bank",
+      "hg": "Ek bank me kitne aise account",
+      "hi": "एक बैंक में कितने ऐसे खाते"
+     },
+     "values": [
+      {
+       "en": "The one-account rule is a BSBDA rule, not a Small Account limit — do not mix the two in the exam.",
+       "hg": "Ek-account wala niyam BSBDA ka hai, Small Account ki seema nahi — exam me dono ko mat milao.",
+       "hi": "एक-खाता वाला नियम BSBDA का है, स्मॉल अकाउंट की सीमा नहीं — परीक्षा में दोनों को मत मिलाओ।"
+      },
+      {
+       "en": "Only one BSBDA per individual in one bank, and no other savings account in that bank (an existing one must be closed within 30 days). FD/RD can still be held.",
+       "hg": "Ek vyakti ka ek bank me sirf ek BSBDA, aur us bank me koi dusra savings account nahi (purana ho toh 30 din me band karna hoga). FD/RD phir bhi rakh sakte hain.",
+       "hi": "एक व्यक्ति का एक बैंक में सिर्फ़ एक BSBDA, और उस बैंक में कोई दूसरा सेविंग्स खाता नहीं (पुराना हो तो 30 दिन में बंद करना होगा)। FD/RD फिर भी रख सकते हैं।"
+      },
+      {
+       "en": "Same one-BSBDA rule applies, because it is a BSBDA — only the KYC and limits are 'Small'.",
+       "hg": "Wahi ek-BSBDA wala niyam lagu hai, kyunki ye BSBDA hi hai — sirf KYC aur seema 'Small' hai.",
+       "hi": "वही एक-BSBDA वाला नियम लागू है, क्योंकि यह BSBDA ही है — सिर्फ़ KYC और सीमा 'स्मॉल' है।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Regulator and its head",
+      "hg": "Niyamak sanstha aur uske pramukh",
+      "hi": "नियामक संस्था और उसके प्रमुख"
+     },
+     "values": [
+      {
+       "en": "RBI (Reserve Bank of India), established 1 April 1935, headquarters Mumbai; Governor Sanjay Malhotra (as of Jan 2027).",
+       "hg": "RBI (Reserve Bank of India), sthapna 1 April 1935, mukhyalaya Mumbai; Governor Sanjay Malhotra (Jan 2027 tak).",
+       "hi": "RBI (Reserve Bank of India), स्थापना 1 अप्रैल 1935, मुख्यालय मुंबई; गवर्नर संजय मल्होत्रा (जनवरी 2027 तक)।"
+      },
+      {
+       "en": "RBI (Reserve Bank of India), established 1 April 1935, headquarters Mumbai; Governor Sanjay Malhotra (as of Jan 2027).",
+       "hg": "RBI (Reserve Bank of India), sthapna 1 April 1935, mukhyalaya Mumbai; Governor Sanjay Malhotra (Jan 2027 tak).",
+       "hi": "RBI (Reserve Bank of India), स्थापना 1 अप्रैल 1935, मुख्यालय मुंबई; गवर्नर संजय मल्होत्रा (जनवरी 2027 तक)।"
+      },
+      {
+       "en": "RBI (Reserve Bank of India), established 1 April 1935, headquarters Mumbai; Governor Sanjay Malhotra (as of Jan 2027).",
+       "hg": "RBI (Reserve Bank of India), sthapna 1 April 1935, mukhyalaya Mumbai; Governor Sanjay Malhotra (Jan 2027 tak).",
+       "hi": "RBI (Reserve Bank of India), स्थापना 1 अप्रैल 1935, मुख्यालय मुंबई; गवर्नर संजय मल्होत्रा (जनवरी 2027 तक)।"
       }
      ]
     }
@@ -7758,6 +8535,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Finance Minister",
+        "hg": "Vitt Mantri",
+        "hi": "वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman, Ministry of Finance (as of Jan 2027).",
+        "hg": "Nirmala Sitharaman, Vitt Mantralaya (Jan 2027 tak).",
+        "hi": "निर्मला सीतारमण, वित्त मंत्रालय (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Regulator — RBI and its Governor",
+        "hg": "Niyamak — RBI aur uske Governor",
+        "hi": "नियामक — RBI और उसके गवर्नर"
+       },
+       "value": {
+        "en": "Reserve Bank of India, established 1 April 1935, headquarters Mumbai; Governor Sanjay Malhotra (as of Jan 2027). PSL targets come from RBI Directions.",
+        "hg": "Reserve Bank of India, sthapna 1 April 1935, mukhyalaya Mumbai; Governor Sanjay Malhotra (Jan 2027 tak). PSL lakshya RBI Directions se aate hain.",
+        "hi": "Reserve Bank of India, स्थापना 1 अप्रैल 1935, मुख्यालय मुंबई; गवर्नर संजय मल्होत्रा (जनवरी 2027 तक)। PSL लक्ष्य RBI Directions से आते हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "RIDF full form and year",
+        "hg": "RIDF ka full form aur saal",
+        "hi": "RIDF का पूरा नाम और साल"
+       },
+       "value": {
+        "en": "RIDF = Rural Infrastructure Development Fund, set up in NABARD in 1995-96 — banks' PSL shortfall money goes into it.",
+        "hg": "RIDF = Rural Infrastructure Development Fund, 1995-96 me NABARD me banaya gaya — bankon ki PSL kami ki rakam isme jati hai.",
+        "hi": "RIDF = Rural Infrastructure Development Fund (ग्रामीण अवसंरचना विकास कोष), 1995-96 में NABARD में बनाया गया — बैंकों की PSL कमी की रकम इसमें जाती है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Shortfall-fund institutions — year and HQ",
+        "hg": "Kami-wale fund ki sansthayein — saal aur mukhyalaya",
+        "hi": "कमी वाले कोष की संस्थाएँ — साल और मुख्यालय"
+       },
+       "value": {
+        "en": "NABARD (National Bank for Agriculture and Rural Development) — 12 July 1982, Mumbai; SIDBI (Small Industries Development Bank of India) — 2 April 1990, Lucknow; NHB (National Housing Bank) — 9 July 1988, New Delhi.",
+        "hg": "NABARD (National Bank for Agriculture and Rural Development) — 12 July 1982, Mumbai; SIDBI (Small Industries Development Bank of India) — 2 April 1990, Lucknow; NHB (National Housing Bank) — 9 July 1988, New Delhi.",
+        "hi": "NABARD (National Bank for Agriculture and Rural Development) — 12 जुलाई 1982, मुंबई; SIDBI (Small Industries Development Bank of India) — 2 अप्रैल 1990, लखनऊ; NHB (National Housing Bank) — 9 जुलाई 1988, नई दिल्ली।"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -8000,6 +8834,102 @@
        "en": "Taxable. Bank deducts TDS at 30% plus surcharge and 4% cess (31.2% base).",
        "hg": "Tax lagta hai. Bank 30% TDS + adhishulk + 4% upkar kaat-ta hai (aadhar 31.2%).",
        "hi": "कर लगता है। बैंक 30% TDS + अधिशुल्क + 4% उपकर काटता है (आधार 31.2%)।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Who can open it",
+      "hg": "Kaun khol sakta hai",
+      "hi": "कौन खोल सकता है"
+     },
+     "values": [
+      {
+       "en": "NRIs and PIOs (Persons of Indian Origin).",
+       "hg": "NRI aur PIO (Person of Indian Origin) khol sakte hain.",
+       "hi": "NRI और PIO (Person of Indian Origin) खोल सकते हैं।"
+      },
+      {
+       "en": "NRIs and PIOs (Persons of Indian Origin).",
+       "hg": "NRI aur PIO (Person of Indian Origin) khol sakte hain.",
+       "hi": "NRI और PIO (Person of Indian Origin) खोल सकते हैं।"
+      },
+      {
+       "en": "Any person resident outside India — wider than NRE/FCNR(B), which are for NRIs/PIOs.",
+       "hg": "Bharat se bahar rehne wala koi bhi vyakti — NRE/FCNR(B) se zyada khula, wo sirf NRI/PIO ke liye hain.",
+       "hi": "भारत से बाहर रहने वाला कोई भी व्यक्ति — NRE/FCNR(B) से ज़्यादा खुला, वे सिर्फ़ NRI/PIO के लिए हैं।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Joint account",
+      "hg": "Sanyukt (joint) account",
+      "hi": "संयुक्त (जॉइंट) खाता"
+     },
+     "values": [
+      {
+       "en": "Can be held jointly with another NRI/PIO, or with a resident relative on a 'former or survivor' basis.",
+       "hg": "Dusre NRI/PIO ke saath, ya nivasi rishtedaar ke saath 'former or survivor' aadhar par joint rakha ja sakta hai.",
+       "hi": "दूसरे NRI/PIO के साथ, या निवासी रिश्तेदार के साथ 'former or survivor' आधार पर संयुक्त रखा जा सकता है।"
+      },
+      {
+       "en": "Can be held jointly with another NRI/PIO, or with a resident relative on a 'former or survivor' basis.",
+       "hg": "Dusre NRI/PIO ke saath, ya nivasi rishtedaar ke saath 'former or survivor' aadhar par joint rakha ja sakta hai.",
+       "hi": "दूसरे NRI/PIO के साथ, या निवासी रिश्तेदार के साथ 'former or survivor' आधार पर संयुक्त रखा जा सकता है।"
+      },
+      {
+       "en": "Can be held jointly with another non-resident, or with a resident on a 'former or survivor' basis.",
+       "hg": "Dusre anivasi ke saath, ya nivasi ke saath 'former or survivor' aadhar par joint rakha ja sakta hai.",
+       "hi": "दूसरे अनिवासी के साथ, या निवासी के साथ 'former or survivor' आधार पर संयुक्त रखा जा सकता है।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Loan against the deposit",
+      "hg": "Jama par karz (loan)",
+      "hi": "जमा पर कर्ज़ (लोन)"
+     },
+     "values": [
+      {
+       "en": "Loan can be taken in India or abroad against the deposit; it cannot be repatriated or used for agriculture, real estate or re-lending.",
+       "hg": "Jama ke badle Bharat me ya videsh me karz mil sakta hai; use videsh nahi bheja ja sakta aur kheti, real estate ya aage karz dene me nahi lagaya ja sakta.",
+       "hi": "जमा के बदले भारत में या विदेश में कर्ज़ मिल सकता है; उसे विदेश नहीं भेजा जा सकता और खेती, रियल एस्टेट या आगे कर्ज़ देने में नहीं लगाया जा सकता।"
+      },
+      {
+       "en": "Loan can be taken in India or abroad against the deposit; it cannot be repatriated or used for agriculture, real estate or re-lending.",
+       "hg": "Jama ke badle Bharat me ya videsh me karz mil sakta hai; use videsh nahi bheja ja sakta aur kheti, real estate ya aage karz dene me nahi lagaya ja sakta.",
+       "hi": "जमा के बदले भारत में या विदेश में कर्ज़ मिल सकता है; उसे विदेश नहीं भेजा जा सकता और खेती, रियल एस्टेट या आगे कर्ज़ देने में नहीं लगाया जा सकता।"
+      },
+      {
+       "en": "Loan against the deposit only in India; not for agriculture, real estate or re-lending.",
+       "hg": "Jama ke badle karz sirf Bharat me milta hai; kheti, real estate ya aage karz dene ke liye nahi.",
+       "hi": "जमा के बदले कर्ज़ सिर्फ़ भारत में मिलता है; खेती, रियल एस्टेट या आगे कर्ज़ देने के लिए नहीं।"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Governing law",
+      "hg": "Kaun sa kanoon lagta hai",
+      "hi": "कौन-सा कानून लागू है"
+     },
+     "values": [
+      {
+       "en": "FEMA = Foreign Exchange Management Act, 1999; account rules are made by RBI under it. Finance Minister: Nirmala Sitharaman (as of Jan 2027).",
+       "hg": "FEMA = Foreign Exchange Management Act, 1999; account ke niyam iske tahat RBI banata hai. Vitt Mantri: Nirmala Sitharaman (Jan 2027 tak).",
+       "hi": "FEMA = Foreign Exchange Management Act, 1999; खाते के नियम इसके तहत RBI बनाता है। वित्त मंत्री: निर्मला सीतारमण (जनवरी 2027 तक)।"
+      },
+      {
+       "en": "FEMA = Foreign Exchange Management Act, 1999; account rules are made by RBI under it. Finance Minister: Nirmala Sitharaman (as of Jan 2027).",
+       "hg": "FEMA = Foreign Exchange Management Act, 1999; account ke niyam iske tahat RBI banata hai. Vitt Mantri: Nirmala Sitharaman (Jan 2027 tak).",
+       "hi": "FEMA = Foreign Exchange Management Act, 1999; खाते के नियम इसके तहत RBI बनाता है। वित्त मंत्री: निर्मला सीतारमण (जनवरी 2027 तक)।"
+      },
+      {
+       "en": "FEMA = Foreign Exchange Management Act, 1999; account rules are made by RBI under it. Finance Minister: Nirmala Sitharaman (as of Jan 2027).",
+       "hg": "FEMA = Foreign Exchange Management Act, 1999; account ke niyam iske tahat RBI banata hai. Vitt Mantri: Nirmala Sitharaman (Jan 2027 tak).",
+       "hi": "FEMA = Foreign Exchange Management Act, 1999; खाते के नियम इसके तहत RBI बनाता है। वित्त मंत्री: निर्मला सीतारमण (जनवरी 2027 तक)।"
       }
      ]
     }
@@ -8320,6 +9250,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Who organises GFF",
+        "hg": "GFF kaun aayojit karta hai",
+        "hi": "GFF कौन आयोजित करता है"
+       },
+       "value": {
+        "en": "Payments Council of India (PCI), National Payments Corporation of India (NPCI) and Fintech Convergence Council (FCC). First edition was held virtually in July 2020.",
+        "hg": "Payments Council of India (PCI), National Payments Corporation of India (NPCI) aur Fintech Convergence Council (FCC). Pehla edition July 2020 me virtual hua tha.",
+        "hi": "Payments Council of India (PCI), National Payments Corporation of India (NPCI) और Fintech Convergence Council (FCC)। पहला संस्करण जुलाई 2020 में वर्चुअल हुआ था।"
+       }
+      },
+      {
+       "name": {
+        "en": "NPCI — year, HQ and head",
+        "hg": "NPCI — saal, mukhyalaya aur pramukh",
+        "hi": "NPCI — साल, मुख्यालय और प्रमुख"
+       },
+       "value": {
+        "en": "Incorporated in December 2008 as an RBI + Indian Banks' Association initiative, headquarters Mumbai; MD & CEO Dilip Asbe (as of Jan 2027).",
+        "hg": "December 2008 me RBI + Indian Banks' Association ki pehal se bana, mukhyalaya Mumbai; MD & CEO Dilip Asbe (Jan 2027 tak).",
+        "hi": "दिसंबर 2008 में RBI + Indian Banks' Association की पहल से बना, मुख्यालय मुंबई; MD & CEO दिलीप अस्बे (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "SEBI — year, HQ and head",
+        "hg": "SEBI — saal, mukhyalaya aur pramukh",
+        "hi": "SEBI — साल, मुख्यालय और प्रमुख"
+       },
+       "value": {
+        "en": "Securities and Exchange Board of India: set up 12 April 1988, statutory powers 30 January 1992, headquarters Mumbai; Chairperson Tuhin Kanta Pandey (as of Jan 2027).",
+        "hg": "Securities and Exchange Board of India: sthapna 12 April 1988, vaidhik shakti 30 January 1992, mukhyalaya Mumbai; Adhyaksh Tuhin Kanta Pandey (Jan 2027 tak).",
+        "hi": "Securities and Exchange Board of India: स्थापना 12 अप्रैल 1988, वैधानिक शक्ति 30 जनवरी 1992, मुख्यालय मुंबई; अध्यक्ष तुहिन कांत पांडेय (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Finance Minister",
+        "hg": "Vitt Mantri",
+        "hi": "वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman, Ministry of Finance (as of Jan 2027) — the fest's presenting side is the Finance Ministry's Department of Economic Affairs with RBI.",
+        "hg": "Nirmala Sitharaman, Vitt Mantralaya (Jan 2027 tak) — fest ke prastutkarta paksh me Vitt Mantralaya ka Department of Economic Affairs aur RBI hain.",
+        "hi": "निर्मला सीतारमण, वित्त मंत्रालय (जनवरी 2027 तक) — फेस्ट के प्रस्तुतकर्ता पक्ष में वित्त मंत्रालय का आर्थिक कार्य विभाग और RBI हैं।"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -8552,6 +9539,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Oldest Slam and founding years",
+        "hg": "Sabse purana Slam aur sthapna saal",
+        "hi": "सबसे पुराना स्लैम और स्थापना वर्ष"
+       },
+       "value": {
+        "en": "Wimbledon is the oldest, first held in 1877; then US Open 1881, French Open 1891 and Australian Open 1905.",
+        "hg": "Wimbledon sabse purana hai, pehli baar 1877 me hua; phir US Open 1881, French Open 1891 aur Australian Open 1905.",
+        "hi": "विंबलडन सबसे पुराना है, पहली बार 1877 में हुआ; फिर US Open 1881, फ्रेंच ओपन 1891 और ऑस्ट्रेलियन ओपन 1905।"
+       }
+      },
+      {
+       "name": {
+        "en": "Governing body of tennis",
+        "hg": "Tennis ki shasak sanstha",
+        "hi": "टेनिस की शासक संस्था"
+       },
+       "value": {
+        "en": "International Tennis Federation (ITF), founded 1 March 1913 in Paris, headquarters London; it took the trading name 'World Tennis' in 2026.",
+        "hg": "International Tennis Federation (ITF), sthapna 1 March 1913 Paris me, mukhyalaya London; 2026 me isne 'World Tennis' naam apnaya.",
+        "hi": "International Tennis Federation (ITF), स्थापना 1 मार्च 1913 पेरिस में, मुख्यालय लंदन; 2026 में इसने 'World Tennis' नाम अपनाया।"
+       }
+      },
+      {
+       "name": {
+        "en": "India's Sports Minister",
+        "hg": "Bharat ke Khel Mantri",
+        "hi": "भारत के खेल मंत्री"
+       },
+       "value": {
+        "en": "Mansukh Mandaviya, Minister of Youth Affairs and Sports (as of Jan 2027).",
+        "hg": "Mansukh Mandaviya, Yuva Mamle aur Khel Mantri (Jan 2027 tak).",
+        "hi": "मनसुख मांडविया, युवा मामले और खेल मंत्री (जनवरी 2027 तक)।"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -8718,6 +9750,42 @@
         "en": "Companies get developed infrastructure and common facilities ready, so units can be set up faster.",
         "hg": "Companyon ko vikasit buniyadi dhancha aur sajha suvidhayein taiyaar milti hain, isliye unit jaldi lag sakti hai.",
         "hi": "कंपनियों को विकसित बुनियादी ढाँचा और साझा सुविधाएँ तैयार मिलती हैं, इसलिए इकाई जल्दी लग सकती है।"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry for DoT",
+        "hg": "DoT ka nodal mantralaya",
+        "hi": "DoT का नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Department of Telecommunications (DoT) works under the Ministry of Communications, New Delhi; Telecom Secretary Amit Agrawal (as of Jan 2027).",
+        "hg": "Department of Telecommunications (DoT) Sanchar Mantralaya, New Delhi ke tahat kaam karta hai; Telecom Sachiv Amit Agrawal (Jan 2027 tak).",
+        "hi": "Department of Telecommunications (DoT) संचार मंत्रालय, नई दिल्ली के तहत काम करता है; दूरसंचार सचिव अमित अग्रवाल (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Madhya Pradesh Governor",
+        "hg": "Madhya Pradesh ke Rajyapal",
+        "hi": "मध्य प्रदेश के राज्यपाल"
+       },
+       "value": {
+        "en": "Mangubhai C. Patel (as of Jan 2027).",
+        "hg": "Mangubhai C. Patel (Jan 2027 tak).",
+        "hi": "मंगूभाई सी. पटेल (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Madhya Pradesh — capital and formation",
+        "hg": "Madhya Pradesh — rajdhani aur gathan",
+        "hi": "मध्य प्रदेश — राजधानी और गठन"
+       },
+       "value": {
+        "en": "Capital Bhopal; the state was formed on 1 November 1956 and is India's second-largest state by area.",
+        "hg": "Rajdhani Bhopal; rajya ka gathan 1 November 1956 ko hua aur ye kshetrafal me Bharat ka dusra sabse bada rajya hai.",
+        "hi": "राजधानी भोपाल; राज्य का गठन 1 नवंबर 1956 को हुआ और यह क्षेत्रफल में भारत का दूसरा सबसे बड़ा राज्य है।"
        }
       }
      ]
@@ -9208,6 +10276,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Full forms — MDR and UPI",
+        "hg": "Full form — MDR aur UPI",
+        "hi": "पूरा नाम — MDR और UPI"
+       },
+       "value": {
+        "en": "MDR = Merchant Discount Rate; UPI = Unified Payments Interface, launched by NPCI in April 2016.",
+        "hg": "MDR = Merchant Discount Rate; UPI = Unified Payments Interface, NPCI ne April 2016 me shuru kiya.",
+        "hi": "MDR = Merchant Discount Rate; UPI = Unified Payments Interface, NPCI ने अप्रैल 2016 में शुरू किया।"
+       }
+      },
+      {
+       "name": {
+        "en": "NPCI — year, HQ and head",
+        "hg": "NPCI — saal, mukhyalaya aur pramukh",
+        "hi": "NPCI — साल, मुख्यालय और प्रमुख"
+       },
+       "value": {
+        "en": "National Payments Corporation of India, incorporated December 2008, headquarters Mumbai; MD & CEO Dilip Asbe (as of Jan 2027).",
+        "hg": "National Payments Corporation of India, December 2008 me bana, mukhyalaya Mumbai; MD & CEO Dilip Asbe (Jan 2027 tak).",
+        "hi": "National Payments Corporation of India, दिसंबर 2008 में बना, मुख्यालय मुंबई; MD & CEO दिलीप अस्बे (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry and minister",
+        "hg": "Nodal mantralaya aur mantri",
+        "hi": "नोडल मंत्रालय और मंत्री"
+       },
+       "value": {
+        "en": "Ministry of Finance (Department of Financial Services); Finance Minister Nirmala Sitharaman (as of Jan 2027).",
+        "hg": "Vitt Mantralaya (Department of Financial Services); Vitt Mantri Nirmala Sitharaman (Jan 2027 tak).",
+        "hi": "वित्त मंत्रालय (वित्तीय सेवा विभाग); वित्त मंत्री निर्मला सीतारमण (जनवरी 2027 तक)।"
+       }
+      },
+      {
+       "name": {
+        "en": "Regulator — RBI and its Governor",
+        "hg": "Niyamak — RBI aur uske Governor",
+        "hi": "नियामक — RBI और उसके गवर्नर"
+       },
+       "value": {
+        "en": "Payment systems are regulated by RBI (Reserve Bank of India, established 1 April 1935, headquarters Mumbai); Governor Sanjay Malhotra (as of Jan 2027).",
+        "hg": "Bhugtan pranaliyon ka niyaman RBI karta hai (Reserve Bank of India, sthapna 1 April 1935, mukhyalaya Mumbai); Governor Sanjay Malhotra (Jan 2027 tak).",
+        "hi": "भुगतान प्रणालियों का नियमन RBI करता है (Reserve Bank of India, स्थापना 1 अप्रैल 1935, मुख्यालय मुंबई); गवर्नर संजय मल्होत्रा (जनवरी 2027 तक)।"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -9480,6 +10605,42 @@
         "hg": "Zyada naye order, zyada utpaadan, tez bharti",
         "hi": "ज़्यादा नए ऑर्डर, ज़्यादा उत्पादन, तेज़ भर्ती"
        }
+      },
+      {
+       "name": {
+        "en": "Survey began",
+        "hg": "Survey shuru hua",
+        "hi": "सर्वे शुरू हुआ"
+       },
+       "value": {
+        "en": "March 2005",
+        "hg": "March 2005",
+        "hi": "मार्च 2005"
+       }
+      },
+      {
+       "name": {
+        "en": "Release timing",
+        "hg": "Release ka samay",
+        "hi": "जारी होने का समय"
+       },
+       "value": {
+        "en": "First working day of the next month",
+        "hg": "Agale mahine ke pehle kaamkaji din",
+        "hi": "अगले महीने के पहले कार्यदिवस पर"
+       }
+      },
+      {
+       "name": {
+        "en": "Five components (weights)",
+        "hg": "Paanch hisse (bhaar)",
+        "hi": "पाँच घटक (भार)"
+       },
+       "value": {
+        "en": "New orders 30%, output 25%, employment 20%, suppliers' delivery times 15%, stocks of purchases 10%",
+        "hg": "Naye order 30%, utpaadan 25%, rozgaar 20%, supplier delivery samay 15%, khareed stock 10%",
+        "hi": "नए ऑर्डर 30%, उत्पादन 25%, रोज़गार 20%, आपूर्तिकर्ता डिलीवरी समय 15%, ख़रीद स्टॉक 10%"
+       }
       }
      ]
     }
@@ -9741,6 +10902,63 @@
         "en": "100 GW by 2047",
         "hg": "2047 tak 100 GW",
         "hi": "2047 तक 100 GW"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Minister for Atomic Energy",
+        "hg": "Parmaanu Urja Mantri",
+        "hi": "परमाणु ऊर्जा मंत्री"
+       },
+       "value": {
+        "en": "Dr Jitendra Singh, Minister of State for Atomic Energy (as of Jan 2027)",
+        "hg": "Dr Jitendra Singh, Parmaanu Urja Rajya Mantri (Jan 2027 tak)",
+        "hi": "डॉ. जितेंद्र सिंह, परमाणु ऊर्जा राज्य मंत्री (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "NTPC — founded and HQ",
+        "hg": "NTPC — sthaapna aur mukhyaalay",
+        "hi": "NTPC — स्थापना और मुख्यालय"
+       },
+       "value": {
+        "en": "Founded 7 November 1975; headquarters New Delhi",
+        "hg": "7 November 1975 ko sthaapit; mukhyaalay New Delhi",
+        "hi": "7 नवंबर 1975 को स्थापित; मुख्यालय नई दिल्ली"
+       }
+      },
+      {
+       "name": {
+        "en": "NTPC Chairman & MD",
+        "hg": "NTPC Chairman aur MD",
+        "hi": "NTPC अध्यक्ष और MD"
+       },
+       "value": {
+        "en": "Gurdeep Singh (as of Jan 2027)",
+        "hg": "Gurdeep Singh (Jan 2027 tak)",
+        "hi": "गुरदीप सिंह (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Madhya Pradesh — CM, Governor, capital",
+        "hg": "Madhya Pradesh — CM, Rajyapaal, rajdhani",
+        "hi": "मध्य प्रदेश — मुख्यमंत्री, राज्यपाल, राजधानी"
+       },
+       "value": {
+        "en": "CM Mohan Yadav; Governor Mangubhai C. Patel; capital Bhopal (as of Jan 2027)",
+        "hg": "CM Mohan Yadav; Rajyapaal Mangubhai C. Patel; rajdhani Bhopal (Jan 2027 tak)",
+        "hi": "मुख्यमंत्री मोहन यादव; राज्यपाल मंगुभाई सी. पटेल; राजधानी भोपाल (जनवरी 2027 तक)"
        }
       }
      ]
@@ -10006,6 +11224,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "IPO full form",
+        "hg": "IPO ka poora naam",
+        "hi": "IPO का पूरा नाम"
+       },
+       "value": {
+        "en": "Initial Public Offering",
+        "hg": "Initial Public Offering (Pehli Baar Janata ko Share Peshi)",
+        "hi": "Initial Public Offering (पहली बार जनता को शेयर पेशकश)"
+       }
+      },
+      {
+       "name": {
+        "en": "SEBI full form, HQ and status",
+        "hg": "SEBI ka poora naam, mukhyaalay aur darja",
+        "hi": "SEBI का पूरा नाम, मुख्यालय और दर्जा"
+       },
+       "value": {
+        "en": "Securities and Exchange Board of India; HQ Mumbai; set up 12 April 1988, statutory powers from 30 January 1992",
+        "hg": "Securities and Exchange Board of India; mukhyaalay Mumbai; 12 April 1988 ko bana, 30 January 1992 se vaidhaanik shaktiyaan",
+        "hi": "Securities and Exchange Board of India; मुख्यालय मुंबई; 12 अप्रैल 1988 को बना, 30 जनवरी 1992 से वैधानिक शक्तियाँ"
+       }
+      },
+      {
+       "name": {
+        "en": "SEBI Chairman",
+        "hg": "SEBI Chairman",
+        "hi": "SEBI अध्यक्ष"
+       },
+       "value": {
+        "en": "Tuhin Kanta Pandey (as of Jan 2027)",
+        "hg": "Tuhin Kanta Pandey (Jan 2027 tak)",
+        "hi": "तुहिन कांत पांडे (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Finance Minister",
+        "hg": "Vitt Mantri",
+        "hi": "वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman (as of Jan 2027)",
+        "hg": "Nirmala Sitharaman (Jan 2027 tak)",
+        "hi": "निर्मला सीतारमण (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -10241,6 +11516,42 @@
         "en": "Capital city of Andhra Pradesh",
         "hg": "Andhra Pradesh ki rajdhani",
         "hi": "आंध्र प्रदेश की राजधानी"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI Governor",
+        "hg": "RBI Governor",
+        "hi": "RBI गवर्नर"
+       },
+       "value": {
+        "en": "Sanjay Malhotra, 26th Governor (as of Jan 2027)",
+        "hg": "Sanjay Malhotra, 26ve Governor (Jan 2027 tak)",
+        "hi": "संजय मल्होत्रा, 26वें गवर्नर (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI — established and HQ",
+        "hg": "RBI — sthaapna aur mukhyaalay",
+        "hi": "RBI — स्थापना और मुख्यालय"
+       },
+       "value": {
+        "en": "Established 1 April 1935 under the RBI Act, 1934; Central Office Mumbai",
+        "hg": "RBI Act, 1934 ke tahat 1 April 1935 ko sthaapit; Central Office Mumbai",
+        "hi": "RBI अधिनियम, 1934 के तहत 1 अप्रैल 1935 को स्थापित; केंद्रीय कार्यालय मुंबई"
+       }
+      },
+      {
+       "name": {
+        "en": "Andhra Pradesh — CM and Governor",
+        "hg": "Andhra Pradesh — CM aur Rajyapaal",
+        "hi": "आंध्र प्रदेश — मुख्यमंत्री और राज्यपाल"
+       },
+       "value": {
+        "en": "CM N. Chandrababu Naidu; Governor S. Abdul Nazeer (as of Jan 2027)",
+        "hg": "CM N. Chandrababu Naidu; Rajyapaal S. Abdul Nazeer (Jan 2027 tak)",
+        "hi": "मुख्यमंत्री एन. चंद्रबाबू नायडू; राज्यपाल एस. अब्दुल नज़ीर (जनवरी 2027 तक)"
        }
       }
      ]
@@ -10518,6 +11829,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "UPI launched",
+        "hg": "UPI shuru hua",
+        "hi": "UPI शुरू हुआ"
+       },
+       "value": {
+        "en": "11 April 2016 (pilot, with 21 banks)",
+        "hg": "11 April 2016 (pilot, 21 bankon ke saath)",
+        "hi": "11 अप्रैल 2016 (पायलट, 21 बैंकों के साथ)"
+       }
+      },
+      {
+       "name": {
+        "en": "NPCI — founded and HQ",
+        "hg": "NPCI — sthaapna aur mukhyaalay",
+        "hi": "NPCI — स्थापना और मुख्यालय"
+       },
+       "value": {
+        "en": "Incorporated 19 December 2008; headquarters Mumbai",
+        "hg": "19 December 2008 ko nigamit; mukhyaalay Mumbai",
+        "hi": "19 दिसंबर 2008 को निगमित; मुख्यालय मुंबई"
+       }
+      },
+      {
+       "name": {
+        "en": "NPCI MD & CEO",
+        "hg": "NPCI MD aur CEO",
+        "hi": "NPCI MD और CEO"
+       },
+       "value": {
+        "en": "Dilip Asbe (as of Jan 2027)",
+        "hg": "Dilip Asbe (Jan 2027 tak)",
+        "hi": "दिलीप असबे (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -10780,6 +12136,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "E-waste meaning",
+        "hg": "E-waste ka matlab",
+        "hi": "E-waste का अर्थ"
+       },
+       "value": {
+        "en": "Electronic waste — discarded electrical and electronic equipment",
+        "hg": "Electronic waste — feka gaya bijli aur electronic saamaan",
+        "hi": "इलेक्ट्रॉनिक कचरा — फेंका गया बिजली और इलेक्ट्रॉनिक सामान"
+       }
+      },
+      {
+       "name": {
+        "en": "Kerala Governor",
+        "hg": "Kerala ke Rajyapaal",
+        "hi": "केरल के राज्यपाल"
+       },
+       "value": {
+        "en": "Om Prakash Mathur (as of Jan 2027)",
+        "hg": "Om Prakash Mathur (Jan 2027 tak)",
+        "hi": "ओम प्रकाश माथुर (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Kerala capital and Wayanad HQ",
+        "hg": "Kerala ki rajdhani aur Wayanad mukhyaalay",
+        "hi": "केरल की राजधानी और वायनाड मुख्यालय"
+       },
+       "value": {
+        "en": "Capital Thiruvananthapuram; Wayanad district headquarters Kalpetta",
+        "hg": "Rajdhani Thiruvananthapuram; Wayanad jila mukhyaalay Kalpetta",
+        "hi": "राजधानी तिरुवनंतपुरम; वायनाड ज़िला मुख्यालय कल्पेट्टा"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -11030,6 +12431,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Jal Shakti Minister",
+        "hg": "Jal Shakti Mantri",
+        "hi": "जल शक्ति मंत्री"
+       },
+       "value": {
+        "en": "C. R. Patil (as of Jan 2027)",
+        "hg": "C. R. Patil (Jan 2027 tak)",
+        "hi": "सी. आर. पाटिल (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "CWC — nodal ministry",
+        "hg": "CWC — nodal mantralaya",
+        "hi": "CWC — नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Jal Shakti (Department of Water Resources, River Development and Ganga Rejuvenation)",
+        "hg": "Jal Shakti Mantralaya (Jal Sansaadhan, Nadi Vikaas aur Ganga Punarudhaar Vibhaag)",
+        "hi": "जल शक्ति मंत्रालय (जल संसाधन, नदी विकास और गंगा संरक्षण विभाग)"
+       }
+      },
+      {
+       "name": {
+        "en": "CWC — founded, HQ and Chairman",
+        "hg": "CWC — sthaapna, mukhyaalay aur Chairman",
+        "hi": "CWC — स्थापना, मुख्यालय और अध्यक्ष"
+       },
+       "value": {
+        "en": "Founded 1945; HQ New Delhi; Chairman Anupam Prasad (as of Jan 2027)",
+        "hg": "1945 me sthaapit; mukhyaalay New Delhi; Chairman Anupam Prasad (Jan 2027 tak)",
+        "hi": "1945 में स्थापित; मुख्यालय नई दिल्ली; अध्यक्ष अनुपम प्रसाद (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Gujarat — CM, Governor, capital",
+        "hg": "Gujarat — CM, Rajyapaal, rajdhani",
+        "hi": "गुजरात — मुख्यमंत्री, राज्यपाल, राजधानी"
+       },
+       "value": {
+        "en": "CM Bhupendra Patel; Governor Acharya Devvrat; capital Gandhinagar (as of Jan 2027)",
+        "hg": "CM Bhupendra Patel; Rajyapaal Acharya Devvrat; rajdhani Gandhinagar (Jan 2027 tak)",
+        "hi": "मुख्यमंत्री भूपेंद्र पटेल; राज्यपाल आचार्य देवव्रत; राजधानी गांधीनगर (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -11208,6 +12666,42 @@
         "en": "Foreign Direct Investment",
         "hg": "Foreign Direct Investment (Videshi Seedha Nivesh)",
         "hi": "विदेशी प्रत्यक्ष निवेश"
+       }
+      },
+      {
+       "name": {
+        "en": "Previous annual record",
+        "hg": "Pichhla saalaana record",
+        "hi": "पिछला वार्षिक रिकॉर्ड"
+       },
+       "value": {
+        "en": "US$84.83 billion in FY 2021-22",
+        "hg": "FY 2021-22 me US$84.83 billion",
+        "hi": "वित्त वर्ष 2021-22 में US$84.83 बिलियन"
+       }
+      },
+      {
+       "name": {
+        "en": "DPIIT full form",
+        "hg": "DPIIT ka poora naam",
+        "hi": "DPIIT का पूरा नाम"
+       },
+       "value": {
+        "en": "Department for Promotion of Industry and Internal Trade (Ministry of Commerce and Industry)",
+        "hg": "Department for Promotion of Industry and Internal Trade (Vaaniijya aur Udyog Mantralaya)",
+        "hi": "Department for Promotion of Industry and Internal Trade (वाणिज्य और उद्योग मंत्रालय)"
+       }
+      },
+      {
+       "name": {
+        "en": "Make in India launched",
+        "hg": "Make in India shuru hua",
+        "hi": "Make in India शुरू हुआ"
+       },
+       "value": {
+        "en": "25 September 2014",
+        "hg": "25 September 2014",
+        "hi": "25 सितंबर 2014"
        }
       }
      ]
@@ -11563,6 +13057,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "SIPRI full form",
+        "hg": "SIPRI ka full form",
+        "hi": "SIPRI का पूरा नाम"
+       },
+       "value": {
+        "en": "Stockholm International Peace Research Institute",
+        "hg": "Stockholm International Peace Research Institute",
+        "hi": "स्टॉकहोम इंटरनेशनल पीस रिसर्च इंस्टीट्यूट"
+       }
+      },
+      {
+       "name": {
+        "en": "SIPRI founded / headquarters",
+        "hg": "SIPRI sthapna / mukhyalaya",
+        "hi": "SIPRI स्थापना / मुख्यालय"
+       },
+       "value": {
+        "en": "Founded 1 July 1966; headquarters at Solna, Stockholm, Sweden",
+        "hg": "1 July 1966 ko sthapit; mukhyalaya Solna, Stockholm, Sweden me hai",
+        "hi": "1 जुलाई 1966 को स्थापित; मुख्यालय सोलना, स्टॉकहोम, स्वीडन में है"
+       }
+      },
+      {
+       "name": {
+        "en": "SIPRI Director",
+        "hg": "SIPRI Director",
+        "hi": "SIPRI निदेशक"
+       },
+       "value": {
+        "en": "Karim Haggag (as of Jan 2027)",
+        "hg": "Karim Haggag (Jan 2027 tak)",
+        "hi": "करीम हग्गाग (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Union Defence Minister",
+        "hg": "Kendriya Raksha Mantri",
+        "hi": "केंद्रीय रक्षा मंत्री"
+       },
+       "value": {
+        "en": "Rajnath Singh, Ministry of Defence (as of Jan 2027)",
+        "hg": "Rajnath Singh, Raksha Mantralaya (Jan 2027 tak)",
+        "hi": "राजनाथ सिंह, रक्षा मंत्रालय (जनवरी 2027 तक)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -11729,6 +13280,54 @@
         "en": "Neelamani",
         "hg": "Neelamani",
         "hi": "नीलमणि"
+       }
+      },
+      {
+       "name": {
+        "en": "Union Sports Minister",
+        "hg": "Kendriya Khel Mantri",
+        "hi": "केंद्रीय खेल मंत्री"
+       },
+       "value": {
+        "en": "Mansukh Mandaviya, Ministry of Youth Affairs and Sports (as of Jan 2027)",
+        "hg": "Mansukh Mandaviya, Yuva Mamle aur Khel Mantralaya (Jan 2027 tak)",
+        "hi": "मनसुख मांडविया, युवा मामले और खेल मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Telangana Chief Minister",
+        "hg": "Telangana ke Mukhyamantri",
+        "hi": "तेलंगाना के मुख्यमंत्री"
+       },
+       "value": {
+        "en": "A. Revanth Reddy (as of Jan 2027)",
+        "hg": "A. Revanth Reddy (Jan 2027 tak)",
+        "hi": "ए. रेवंत रेड्डी (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Telangana Governor",
+        "hg": "Telangana ke Rajyapal",
+        "hi": "तेलंगाना के राज्यपाल"
+       },
+       "value": {
+        "en": "Shiv Pratap Shukla, in office since March 2026 (as of Jan 2027)",
+        "hg": "Shiv Pratap Shukla, March 2026 se pad par (Jan 2027 tak)",
+        "hi": "शिव प्रताप शुक्ला, मार्च 2026 से पद पर (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Previous edition",
+        "hg": "Pichla sanskaran",
+        "hi": "पिछला संस्करण"
+       },
+       "value": {
+        "en": "7th edition in Bihar, 4–15 May 2025",
+        "hg": "7va sanskaran Bihar me, 4–15 May 2025",
+        "hi": "7वाँ संस्करण बिहार में, 4–15 मई 2025"
        }
       }
      ]
@@ -12103,6 +13702,42 @@
         "hg": "Aadhikarik roop se Alfred Nobel ki smriti me Sveriges Riksbank Arthik Vigyan Puraskar; Nobel ke mool paanch puraskaron me se ek nahi",
         "hi": "आधिकारिक रूप से अल्फ्रेड नोबेल की स्मृति में स्वेरिगेस रिक्सबैंक आर्थिक विज्ञान पुरस्कार; नोबेल के मूल पाँच पुरस्कारों में से एक नहीं"
        }
+      },
+      {
+       "name": {
+        "en": "First Nobel Prizes",
+        "hg": "Pehle Nobel Puraskar",
+        "hi": "पहले नोबेल पुरस्कार"
+       },
+       "value": {
+        "en": "First awarded on 10 December 1901",
+        "hg": "Pehli baar 10 December 1901 ko diye gaye",
+        "hi": "पहली बार 10 दिसंबर 1901 को दिए गए"
+       }
+      },
+      {
+       "name": {
+        "en": "Award ceremony",
+        "hg": "Puraskar samaroh",
+        "hi": "पुरस्कार समारोह"
+       },
+       "value": {
+        "en": "Every year on 10 December; Stockholm, Sweden, except the Peace Prize in Oslo, Norway",
+        "hg": "Har saal 10 December ko; Stockholm, Sweden me, sirf Shanti Puraskar Oslo, Norway me",
+        "hi": "हर साल 10 दिसंबर को; स्टॉकहोम, स्वीडन में, सिर्फ शांति पुरस्कार ओस्लो, नॉर्वे में"
+       }
+      },
+      {
+       "name": {
+        "en": "Economics prize start",
+        "hg": "Arthashastra puraskar ki shuruaat",
+        "hi": "अर्थशास्त्र पुरस्कार की शुरुआत"
+       },
+       "value": {
+        "en": "Established in 1968 by Sveriges Riksbank (Sweden's central bank); first awarded in 1969",
+        "hg": "1968 me Sveriges Riksbank (Sweden ka kendriya bank) ne shuru kiya; pehli baar 1969 me diya gaya",
+        "hi": "1968 में स्वेरिगेस रिक्सबैंक (स्वीडन का केंद्रीय बैंक) ने शुरू किया; पहली बार 1969 में दिया गया"
+       }
       }
      ]
     }
@@ -12364,6 +13999,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Previous Person of the Year (2025)",
+        "hg": "Pichla Person of the Year (2025)",
+        "hi": "पिछला Person of the Year (2025)"
+       },
+       "value": {
+        "en": "The Architects of AI (a group of AI leaders)",
+        "hg": "The Architects of AI (AI netaon ka samooh)",
+        "hi": "The Architects of AI (AI नेताओं का समूह)"
+       }
+      },
+      {
+       "name": {
+        "en": "Anthropic headquarters",
+        "hg": "Anthropic ka mukhyalaya",
+        "hi": "Anthropic का मुख्यालय"
+       },
+       "value": {
+        "en": "San Francisco, California, USA",
+        "hg": "San Francisco, California, USA",
+        "hi": "सैन फ्रांसिस्को, कैलिफ़ोर्निया, अमेरिका"
+       }
+      },
+      {
+       "name": {
+        "en": "TIME founded",
+        "hg": "TIME ki sthapna",
+        "hi": "TIME की स्थापना"
+       },
+       "value": {
+        "en": "Founded in 1923 by Henry Luce and Briton Hadden",
+        "hg": "1923 me Henry Luce aur Briton Hadden ne sthapit kiya",
+        "hi": "1923 में हेनरी लूस और ब्रिटन हैडन ने स्थापित किया"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -12575,6 +14255,54 @@
         "en": "12 enrolments per minute in 2026, double the 6 per minute in 2025",
         "hg": "2026 me 12 dakhile prati minute, 2025 ke 6 prati minute ka doguna",
         "hi": "2026 में 12 दाखिले प्रति मिनट, 2025 के 6 प्रति मिनट का दोगुना"
+       }
+      },
+      {
+       "name": {
+        "en": "Report publisher",
+        "hg": "Report prakashak",
+        "hi": "रिपोर्ट प्रकाशक"
+       },
+       "value": {
+        "en": "Coursera — Global Skills Report 2026",
+        "hg": "Coursera — Global Skills Report 2026",
+        "hi": "Coursera — Global Skills Report 2026"
+       }
+      },
+      {
+       "name": {
+        "en": "Government readiness source (40%)",
+        "hg": "Sarkari taiyaari ka source (40%)",
+        "hi": "सरकारी तैयारी का स्रोत (40%)"
+       },
+       "value": {
+        "en": "Oxford Insights Government AI Readiness Index 2025",
+        "hg": "Oxford Insights Government AI Readiness Index 2025",
+        "hi": "Oxford Insights Government AI Readiness Index 2025"
+       }
+      },
+      {
+       "name": {
+        "en": "Coursera founded / headquarters",
+        "hg": "Coursera sthapna / mukhyalaya",
+        "hi": "Coursera स्थापना / मुख्यालय"
+       },
+       "value": {
+        "en": "Founded in 2012 by Andrew Ng and Daphne Koller; headquarters in Mountain View, California, USA",
+        "hg": "2012 me Andrew Ng aur Daphne Koller ne sthapit kiya; mukhyalaya Mountain View, California, USA me hai",
+        "hi": "2012 में एंड्रयू एनजी और डैफ्ने कोलर ने स्थापित किया; मुख्यालय माउंटेन व्यू, कैलिफ़ोर्निया, अमेरिका में है"
+       }
+      },
+      {
+       "name": {
+        "en": "Coursera CEO",
+        "hg": "Coursera CEO",
+        "hi": "Coursera CEO"
+       },
+       "value": {
+        "en": "Greg Hart (as of Jan 2027)",
+        "hg": "Greg Hart (Jan 2027 tak)",
+        "hi": "ग्रेग हार्ट (जनवरी 2027 तक)"
        }
       }
      ]
@@ -12861,6 +14589,54 @@
         "en": "Real GDP growth 7.9%, against 7.5% in the same period last year",
         "hg": "Vaastavik GDP vriddhi 7.9%, pichhle saal isi avadhi ke 7.5% ke mukable",
         "hi": "वास्तविक GDP वृद्धि 7.9%, पिछले साल इसी अवधि के 7.5% के मुकाबले"
+       }
+      },
+      {
+       "name": {
+        "en": "Released by",
+        "hg": "Jaari karne wali sanstha",
+        "hi": "जारी करने वाली संस्था"
+       },
+       "value": {
+        "en": "National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI)",
+        "hg": "National Statistics Office (NSO), Sankhyiki aur Karyakram Karyanvayan Mantralaya (MoSPI)",
+        "hi": "राष्ट्रीय सांख्यिकी कार्यालय (NSO), सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI)"
+       }
+      },
+      {
+       "name": {
+        "en": "MoSPI Minister",
+        "hg": "MoSPI Mantri",
+        "hi": "MoSPI मंत्री"
+       },
+       "value": {
+        "en": "Rao Inderjit Singh, Minister of State (Independent Charge) (as of Jan 2027)",
+        "hg": "Rao Inderjit Singh, Rajya Mantri (Swatantra Prabhar) (Jan 2027 tak)",
+        "hi": "राव इंद्रजीत सिंह, राज्य मंत्री (स्वतंत्र प्रभार) (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Finance Minister",
+        "hg": "Vitt Mantri",
+        "hi": "वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman (as of Jan 2027)",
+        "hg": "Nirmala Sitharaman (Jan 2027 tak)",
+        "hi": "निर्मला सीतारमण (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Next releases",
+        "hg": "Agli jaari taarikhen",
+        "hi": "अगली जारी तारीखें"
+       },
+       "value": {
+        "en": "First Advance Estimates for FY 2026–27 on 7 January 2027; Q3 estimates on 26 February 2027",
+        "hg": "FY 2026–27 ke First Advance Estimates 7 January 2027 ko; Q3 estimates 26 February 2027 ko",
+        "hi": "वित्त वर्ष 2026–27 के First Advance Estimates 7 जनवरी 2027 को; Q3 अनुमान 26 फरवरी 2027 को"
        }
       }
      ]
@@ -13214,6 +14990,54 @@
         "hg": "Yaatri anubhav ke saath hawai adde ka sanchalan pradarshan",
         "hi": "यात्री अनुभव के साथ हवाई अड्डे का संचालन प्रदर्शन"
        }
+      },
+      {
+       "name": {
+        "en": "Ranking by",
+        "hg": "Ranking kisne banayi",
+        "hi": "रैंकिंग किसने बनाई"
+       },
+       "value": {
+        "en": "TIME magazine with Statista",
+        "hg": "TIME magazine aur Statista ne milkar",
+        "hi": "TIME पत्रिका और Statista ने मिलकर"
+       }
+      },
+      {
+       "name": {
+        "en": "Statista founded / headquarters",
+        "hg": "Statista sthapna / mukhyalaya",
+        "hi": "Statista स्थापना / मुख्यालय"
+       },
+       "value": {
+        "en": "Founded in 2007; headquarters in Hamburg, Germany",
+        "hg": "2007 me sthapit; mukhyalaya Hamburg, Germany me hai",
+        "hi": "2007 में स्थापित; मुख्यालय हैम्बर्ग, जर्मनी में है"
+       }
+      },
+      {
+       "name": {
+        "en": "Changi operator / airport code",
+        "hg": "Changi sanchalak / airport code",
+        "hi": "चांगी संचालक / एयरपोर्ट कोड"
+       },
+       "value": {
+        "en": "Operated by Changi Airport Group; IATA code SIN",
+        "hg": "Changi Airport Group chalata hai; IATA code SIN hai",
+        "hi": "Changi Airport Group चलाता है; IATA कोड SIN है"
+       }
+      },
+      {
+       "name": {
+        "en": "Changi opened",
+        "hg": "Changi kab khula",
+        "hi": "चांगी कब खुला"
+       },
+       "value": {
+        "en": "Operations began 1 July 1981; officially opened 29 December 1981",
+        "hg": "Kaam 1 July 1981 se shuru; aadhikarik udghatan 29 December 1981 ko hua",
+        "hi": "काम 1 जुलाई 1981 से शुरू; आधिकारिक उद्घाटन 29 दिसंबर 1981 को हुआ"
+       }
       }
      ]
     },
@@ -13496,6 +15320,54 @@
         "en": "Goa Chief Minister Dr. Pramod Sawant and jury chairperson Aanand L. Rai jointly",
         "hg": "Goa ke Mukhyamantri Dr. Pramod Sawant aur jury adhyaksh Aanand L. Rai ne sanyukt roop se",
         "hi": "गोवा के मुख्यमंत्री डॉ. प्रमोद सावंत और जूरी अध्यक्ष Aanand L. Rai ने संयुक्त रूप से"
+       }
+      },
+      {
+       "name": {
+        "en": "Organisers",
+        "hg": "Aayojak",
+        "hi": "आयोजक"
+       },
+       "value": {
+        "en": "National Film Development Corporation (NFDC), under the Ministry of Information and Broadcasting, with the Government of Goa",
+        "hg": "National Film Development Corporation (NFDC), Soochna aur Prasaran Mantralaya ke under, Goa Sarkar ke saath",
+        "hi": "राष्ट्रीय फिल्म विकास निगम (NFDC), सूचना और प्रसारण मंत्रालय के अधीन, गोवा सरकार के साथ"
+       }
+      },
+      {
+       "name": {
+        "en": "Information and Broadcasting Minister",
+        "hg": "Soochna aur Prasaran Mantri",
+        "hi": "सूचना और प्रसारण मंत्री"
+       },
+       "value": {
+        "en": "Ashwini Vaishnaw (as of Jan 2027)",
+        "hg": "Ashwini Vaishnaw (Jan 2027 tak)",
+        "hi": "अश्विनी वैष्णव (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "First IFFI / permanent venue",
+        "hg": "Pehla IFFI / sthai sthan",
+        "hi": "पहला IFFI / स्थायी स्थान"
+       },
+       "value": {
+        "en": "First held in Mumbai, 24 January–1 February 1952; permanent venue Goa since 2004",
+        "hg": "Pehla Mumbai me, 24 January–1 February 1952; 2004 se sthai sthan Goa hai",
+        "hi": "पहला मुंबई में, 24 जनवरी–1 फरवरी 1952; 2004 से स्थायी स्थान गोवा है"
+       }
+      },
+      {
+       "name": {
+        "en": "Goa capital / Governor",
+        "hg": "Goa rajdhani / Rajyapal",
+        "hi": "गोवा राजधानी / राज्यपाल"
+       },
+       "value": {
+        "en": "Capital Panaji; Governor Pusapati Ashok Gajapathi Raju (as of Jan 2027)",
+        "hg": "Rajdhani Panaji; Rajyapal Pusapati Ashok Gajapathi Raju (Jan 2027 tak)",
+        "hi": "राजधानी पणजी; राज्यपाल पुसापति अशोक गजपति राजू (जनवरी 2027 तक)"
        }
       }
      ]
@@ -13839,6 +15711,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Civil Aviation Minister",
+        "hg": "Civil Aviation Mantri",
+        "hi": "नागर विमानन मंत्री"
+       },
+       "value": {
+        "en": "Kinjarapu Ram Mohan Naidu (as of Jan 2027)",
+        "hg": "Kinjarapu Ram Mohan Naidu (Jan 2027 tak)",
+        "hi": "किंजरापु राम मोहन नायडू (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "KM Malta Airlines — background",
+        "hg": "KM Malta Airlines — background",
+        "hi": "KM Malta Airlines — पृष्ठभूमि"
+       },
+       "value": {
+        "en": "Founded 2 October 2023; operations began 31 March 2024; headquarters Luqa, Malta; successor to Air Malta",
+        "hg": "2 October 2023 ko bani; operations 31 March 2024 se shuru; mukhyalaya Luqa, Malta; Air Malta ki uttaradhikari",
+        "hi": "2 अक्टूबर 2023 को बनी; संचालन 31 मार्च 2024 से शुरू; मुख्यालय लूका, माल्टा; Air Malta की उत्तराधिकारी"
+       }
+      },
+      {
+       "name": {
+        "en": "Malta",
+        "hg": "Malta",
+        "hi": "माल्टा"
+       },
+       "value": {
+        "en": "Capital: Valletta; currency: Euro (€)",
+        "hg": "Rajdhani: Valletta; mudra: Euro (€)",
+        "hi": "राजधानी: वैलेटा; मुद्रा: यूरो (€)"
+       }
+      },
+      {
+       "name": {
+        "en": "Air India headquarters / owner",
+        "hg": "Air India mukhyalaya / malik",
+        "hi": "Air India मुख्यालय / मालिक"
+       },
+       "value": {
+        "en": "Headquarters Gurugram, Haryana; majority owner Tata Group",
+        "hg": "Mukhyalaya Gurugram, Haryana; bahumat malik Tata Group",
+        "hi": "मुख्यालय गुरुग्राम, हरियाणा; बहुमत मालिक Tata Group"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -14098,6 +16027,63 @@
         "en": "Holographic courtroom of the Kesavananda Bharati case",
         "hg": "Kesavananda Bharati case ka holographic courtroom",
         "hi": "केशवानंद भारती मामले का होलोग्राफिक न्यायालय कक्ष"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Current Chief Justice of India",
+        "hg": "Vartaman Bharat ke Mukhya Nyayadhish",
+        "hi": "वर्तमान भारत के मुख्य न्यायाधीश"
+       },
+       "value": {
+        "en": "Justice Surya Kant, 53rd CJI, sworn in 24 November 2025, due to retire 9 February 2027 (as of Jan 2027)",
+        "hg": "Justice Surya Kant, 53ve CJI, 24 November 2025 ko shapath, 9 February 2027 ko retire honge (Jan 2027 tak)",
+        "hi": "न्यायमूर्ति सूर्यकांत, 53वें CJI, 24 नवंबर 2025 को शपथ, 9 फ़रवरी 2027 को सेवानिवृत्त होंगे (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Law and Justice Minister",
+        "hg": "Kanoon aur Nyay Mantri",
+        "hi": "कानून और न्याय मंत्री"
+       },
+       "value": {
+        "en": "Arjun Ram Meghwal, Minister of State (Independent Charge) (as of Jan 2027)",
+        "hg": "Arjun Ram Meghwal, Rajya Mantri (Swatantra Prabhar) (Jan 2027 tak)",
+        "hi": "अर्जुन राम मेघवाल, राज्य मंत्री (स्वतंत्र प्रभार) (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "JGU",
+        "hg": "JGU",
+        "hi": "JGU"
+       },
+       "value": {
+        "en": "Established 2009; Chancellor Naveen Jindal; Vice-Chancellor Prof. C. Raj Kumar (as of Jan 2027)",
+        "hg": "2009 me sthapit; Chancellor Naveen Jindal; Vice-Chancellor Prof. C. Raj Kumar (Jan 2027 tak)",
+        "hi": "2009 में स्थापित; चांसलर नवीन जिंदल; वाइस-चांसलर प्रो. सी. राज कुमार (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Haryana",
+        "hg": "Haryana",
+        "hi": "हरियाणा"
+       },
+       "value": {
+        "en": "Capital Chandigarh; Chief Minister Nayab Singh Saini (as of Jan 2027)",
+        "hg": "Rajdhani Chandigarh; Mukhyamantri Nayab Singh Saini (Jan 2027 tak)",
+        "hi": "राजधानी चंडीगढ़; मुख्यमंत्री नायब सिंह सैनी (जनवरी 2027 तक)"
        }
       }
      ]
@@ -14381,6 +16367,63 @@
         "en": "FIA's flagship talent development programme for young female drivers; Rising Stars launched in June 2020",
         "hg": "Yuwa mahila drivers ke liye FIA ka pramukh pratibha vikas programme; Rising Stars June 2020 me shuru hua",
         "hi": "युवा महिला ड्राइवरों के लिए FIA का प्रमुख प्रतिभा विकास कार्यक्रम; Rising Stars जून 2020 में शुरू हुआ"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "FIA full form",
+        "hg": "FIA ka pura naam",
+        "hi": "FIA का पूरा नाम"
+       },
+       "value": {
+        "en": "Fédération Internationale de l'Automobile (International Automobile Federation); founded 1904; headquarters Paris, France",
+        "hg": "Fédération Internationale de l'Automobile (International Automobile Federation); 1904 me bani; mukhyalaya Paris, France",
+        "hi": "Fédération Internationale de l'Automobile (इंटरनेशनल ऑटोमोबाइल फेडरेशन); 1904 में बनी; मुख्यालय पेरिस, फ्रांस"
+       }
+      },
+      {
+       "name": {
+        "en": "FIA President",
+        "hg": "FIA Adhyaksh",
+        "hi": "FIA अध्यक्ष"
+       },
+       "value": {
+        "en": "Mohammed Ben Sulayem (as of Jan 2027)",
+        "hg": "Mohammed Ben Sulayem (Jan 2027 tak)",
+        "hi": "मोहम्मद बेन सुलायेम (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Youth Affairs and Sports Minister",
+        "hg": "Yuva Mamle aur Khel Mantri",
+        "hi": "युवा मामले और खेल मंत्री"
+       },
+       "value": {
+        "en": "Mansukh Mandaviya (as of Jan 2027)",
+        "hg": "Mansukh Mandaviya (Jan 2027 tak)",
+        "hi": "मनसुख मांडविया (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Jammu and Kashmir",
+        "hg": "Jammu aur Kashmir",
+        "hi": "जम्मू और कश्मीर"
+       },
+       "value": {
+        "en": "Chief Minister Omar Abdullah; Lieutenant Governor Manoj Sinha (as of Jan 2027)",
+        "hg": "Mukhyamantri Omar Abdullah; Uprajyapal Manoj Sinha (Jan 2027 tak)",
+        "hi": "मुख्यमंत्री उमर अब्दुल्ला; उपराज्यपाल मनोज सिन्हा (जनवरी 2027 तक)"
        }
       }
      ]
@@ -14676,6 +16719,51 @@
         "en": "Long-term affordable financing to governments and defence companies, especially SMEs; strengthen defence manufacturing and supply chains",
         "hg": "Sarkaron aur raksha companyon, khaas taur par SMEs, ko deerghkaalik sasta vitt; raksha nirman aur supply chains majboot karna",
         "hi": "सरकारों और रक्षा कंपनियों, खास तौर पर SMEs, को दीर्घकालिक सस्ता वित्त; रक्षा निर्माण और आपूर्ति श्रृंखलाएँ मज़बूत करना"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Canada",
+        "hg": "Canada",
+        "hi": "कनाडा"
+       },
+       "value": {
+        "en": "Capital Ottawa; currency Canadian dollar (CAD); Prime Minister Mark Carney (as of Jan 2027)",
+        "hg": "Rajdhani Ottawa; mudra Canadian dollar (CAD); Pradhan Mantri Mark Carney (Jan 2027 tak)",
+        "hi": "राजधानी ओटावा; मुद्रा कनाडाई डॉलर (CAD); प्रधानमंत्री मार्क कार्नी (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "NATO",
+        "hg": "NATO",
+        "hi": "NATO"
+       },
+       "value": {
+        "en": "North Atlantic Treaty Organization; founded 4 April 1949; headquarters Brussels, Belgium; 32 member countries; Secretary General Mark Rutte (as of Jan 2027)",
+        "hg": "North Atlantic Treaty Organization; 4 April 1949 ko bana; mukhyalaya Brussels, Belgium; 32 sadasya desh; Mahasachiv Mark Rutte (Jan 2027 tak)",
+        "hi": "नॉर्थ अटलांटिक ट्रीटी ऑर्गनाइज़ेशन; 4 अप्रैल 1949 को बना; मुख्यालय ब्रसेल्स, बेल्जियम; 32 सदस्य देश; महासचिव मार्क रूटे (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Luxembourg",
+        "hg": "Luxembourg",
+        "hi": "लक्ज़मबर्ग"
+       },
+       "value": {
+        "en": "Capital Luxembourg City; currency Euro (€); Prime Minister Luc Frieden (as of Jan 2027)",
+        "hg": "Rajdhani Luxembourg City; mudra Euro (€); Pradhan Mantri Luc Frieden (Jan 2027 tak)",
+        "hi": "राजधानी लक्ज़मबर्ग सिटी; मुद्रा यूरो (€); प्रधानमंत्री लुक फ्रीडेन (जनवरी 2027 तक)"
        }
       }
      ]
@@ -14986,6 +17074,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "RBI Governor",
+        "hg": "RBI Governor",
+        "hi": "RBI गवर्नर"
+       },
+       "value": {
+        "en": "Sanjay Malhotra, 26th Governor since 11 December 2024 (as of Jan 2027)",
+        "hg": "Sanjay Malhotra, 11 December 2024 se 26ve Governor (Jan 2027 tak)",
+        "hi": "संजय मल्होत्रा, 11 दिसंबर 2024 से 26वें गवर्नर (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI",
+        "hg": "RBI",
+        "hi": "RBI"
+       },
+       "value": {
+        "en": "Reserve Bank of India; established 1 April 1935 under the RBI Act, 1934; headquarters Mumbai",
+        "hg": "Reserve Bank of India; RBI Act, 1934 ke tahat 1 April 1935 ko sthapit; mukhyalaya Mumbai",
+        "hi": "रिज़र्व बैंक ऑफ़ इंडिया; RBI अधिनियम, 1934 के तहत 1 अप्रैल 1935 को स्थापित; मुख्यालय मुंबई"
+       }
+      },
+      {
+       "name": {
+        "en": "Finance Minister",
+        "hg": "Vitt Mantri",
+        "hi": "वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman (as of Jan 2027)",
+        "hg": "Nirmala Sitharaman (Jan 2027 tak)",
+        "hi": "निर्मला सीतारमण (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "MSME Minister / MSMED full form",
+        "hg": "MSME Mantri / MSMED ka pura naam",
+        "hi": "MSME मंत्री / MSMED का पूरा नाम"
+       },
+       "value": {
+        "en": "Jitan Ram Manjhi (as of Jan 2027); MSMED = Micro, Small and Medium Enterprises Development Act, 2006",
+        "hg": "Jitan Ram Manjhi (Jan 2027 tak); MSMED = Micro, Small and Medium Enterprises Development Act, 2006",
+        "hi": "जीतन राम मांझी (जनवरी 2027 तक); MSMED = सूक्ष्म, लघु और मध्यम उद्यम विकास अधिनियम, 2006"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -15269,6 +17414,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "MoSPI Minister",
+        "hg": "MoSPI Mantri",
+        "hi": "MoSPI मंत्री"
+       },
+       "value": {
+        "en": "Rao Inderjit Singh, Minister of State (Independent Charge) for Statistics and Programme Implementation (as of Jan 2027)",
+        "hg": "Rao Inderjit Singh, Sankhyiki aur Karyakram Karyanvayan ke Rajya Mantri (Swatantra Prabhar) (Jan 2027 tak)",
+        "hi": "राव इंद्रजीत सिंह, सांख्यिकी और कार्यक्रम कार्यान्वयन राज्य मंत्री (स्वतंत्र प्रभार) (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "GVA full form",
+        "hg": "GVA ka pura naam",
+        "hi": "GVA का पूरा नाम"
+       },
+       "value": {
+        "en": "Gross Value Added",
+        "hg": "Gross Value Added (Sakal Mulya Vardhan)",
+        "hi": "सकल मूल्य वर्धन (Gross Value Added)"
+       }
+      },
+      {
+       "name": {
+        "en": "MoSPI other major indices",
+        "hg": "MoSPI ke anya pramukh suchkank",
+        "hi": "MoSPI के अन्य प्रमुख सूचकांक"
+       },
+       "value": {
+        "en": "MoSPI also releases the Index of Industrial Production (IIP) and Consumer Price Index (CPI)",
+        "hg": "MoSPI Index of Industrial Production (IIP) aur Consumer Price Index (CPI) bhi jaari karta hai",
+        "hi": "MoSPI औद्योगिक उत्पादन सूचकांक (IIP) और उपभोक्ता मूल्य सूचकांक (CPI) भी जारी करता है"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -15537,6 +17727,63 @@
         "en": "CRR: cash banks keep with RBI; SLR: liquid assets banks hold themselves",
         "hg": "CRR: bank RBI ke paas cash rakhte hain; SLR: bank khud taral sampatti rakhte hain",
         "hi": "CRR: बैंक RBI के पास नकद रखते हैं; SLR: बैंक खुद तरल संपत्ति रखते हैं"
+       }
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "RBI Governor",
+        "hg": "RBI Governor",
+        "hi": "RBI गवर्नर"
+       },
+       "value": {
+        "en": "Sanjay Malhotra, 26th Governor since 11 December 2024 (as of Jan 2027)",
+        "hg": "Sanjay Malhotra, 11 December 2024 se 26ve Governor (Jan 2027 tak)",
+        "hi": "संजय मल्होत्रा, 11 दिसंबर 2024 से 26वें गवर्नर (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Finance Minister",
+        "hg": "Vitt Mantri",
+        "hi": "वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman (as of Jan 2027)",
+        "hg": "Nirmala Sitharaman (Jan 2027 tak)",
+        "hi": "निर्मला सीतारमण (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "CRR and SLR rates",
+        "hg": "CRR aur SLR dar",
+        "hi": "CRR और SLR दर"
+       },
+       "value": {
+        "en": "CRR 3.00% and SLR 18.00%, unchanged in December 2026 (as of Jan 2027)",
+        "hg": "CRR 3.00% aur SLR 18.00%, December 2026 me badlav nahi (Jan 2027 tak)",
+        "hi": "CRR 3.00% और SLR 18.00%, दिसंबर 2026 में बदलाव नहीं (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Next MPC meeting",
+        "hg": "Agli MPC baithak",
+        "hi": "अगली MPC बैठक"
+       },
+       "value": {
+        "en": "3–5 February 2027; MPC = Monetary Policy Committee, 6 members chaired by the RBI Governor",
+        "hg": "3–5 February 2027; MPC = Monetary Policy Committee, RBI Governor ki adhyakshta me 6 sadasya",
+        "hi": "3–5 फ़रवरी 2027; MPC = मौद्रिक नीति समिति, RBI गवर्नर की अध्यक्षता में 6 सदस्य"
        }
       }
      ]
@@ -15835,6 +18082,51 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "Delhi Lieutenant Governor",
+        "hg": "Delhi ke Uprajyapal",
+        "hi": "दिल्ली के उपराज्यपाल"
+       },
+       "value": {
+        "en": "Taranjit Singh Sandhu (as of Jan 2027)",
+        "hg": "Taranjit Singh Sandhu (Jan 2027 tak)",
+        "hi": "तरनजीत सिंह संधू (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Union Culture and Tourism Minister",
+        "hg": "Kendriya Sanskriti aur Paryatan Mantri",
+        "hi": "केंद्रीय संस्कृति और पर्यटन मंत्री"
+       },
+       "value": {
+        "en": "Gajendra Singh Shekhawat (as of Jan 2027)",
+        "hg": "Gajendra Singh Shekhawat (Jan 2027 tak)",
+        "hi": "गजेंद्र सिंह शेखावत (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "PPP full form",
+        "hg": "PPP ka pura naam",
+        "hi": "PPP का पूरा नाम"
+       },
+       "value": {
+        "en": "Public-Private Partnership",
+        "hg": "Public-Private Partnership (Sarvajanik-Niji Saajhedari)",
+        "hi": "सार्वजनिक-निजी साझेदारी (Public-Private Partnership)"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -16095,6 +18387,42 @@
         "hg": "ByteDance listed nahi hai, isliye ye anuman hai; doosri ranking alag ho sakti hai",
         "hi": "बाइटडांस सूचीबद्ध नहीं है, इसलिए यह अनुमान है; दूसरी रैंकिंग अलग हो सकती है"
        }
+      },
+      {
+       "name": {
+        "en": "ByteDance CEO now",
+        "hg": "ByteDance ke ab ke CEO",
+        "hi": "बाइटडांस के वर्तमान CEO"
+       },
+       "value": {
+        "en": "Liang Rubo, co-founder (as of Jan 2027)",
+        "hg": "Liang Rubo, sah-sansthapak (Jan 2027 tak)",
+        "hi": "लियांग रुबो, सह-संस्थापक (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "ByteDance headquarters",
+        "hg": "ByteDance ka mukhyalaya",
+        "hi": "बाइटडांस का मुख्यालय"
+       },
+       "value": {
+        "en": "Haidian, Beijing, China",
+        "hg": "Haidian, Beijing, China",
+        "hi": "हैदियन, बीजिंग, चीन"
+       }
+      },
+      {
+       "name": {
+        "en": "TikTok CEO",
+        "hg": "TikTok ke CEO",
+        "hi": "टिकटॉक के CEO"
+       },
+       "value": {
+        "en": "Shou Zi Chew (as of Jan 2027)",
+        "hg": "Shou Zi Chew (Jan 2027 tak)",
+        "hi": "शौ ज़ी च्यू (जनवरी 2027 तक)"
+       }
       }
      ]
     }
@@ -16263,6 +18591,54 @@
         "en": "May 2024; second dengue vaccine prequalified by WHO",
         "hg": "May 2024; WHO dwara prequalify ki gayi doosri dengue vaccine",
         "hi": "मई 2024; WHO द्वारा प्रीक्वालिफाई की गई दूसरी डेंगू वैक्सीन"
+       }
+      },
+      {
+       "name": {
+        "en": "Union Health Minister",
+        "hg": "Kendriya Swasthya Mantri",
+        "hi": "केंद्रीय स्वास्थ्य मंत्री"
+       },
+       "value": {
+        "en": "J. P. Nadda — Ministry of Health and Family Welfare (as of Jan 2027)",
+        "hg": "J. P. Nadda — Swasthya aur Parivar Kalyan Mantralaya (Jan 2027 tak)",
+        "hi": "जे. पी. नड्डा — स्वास्थ्य और परिवार कल्याण मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "CDSCO head (DCGI)",
+        "hg": "CDSCO pramukh (DCGI)",
+        "hi": "CDSCO प्रमुख (DCGI)"
+       },
+       "value": {
+        "en": "Dr Rajeev Singh Raghuvanshi, Drugs Controller General of India (as of Jan 2027)",
+        "hg": "Dr Rajeev Singh Raghuvanshi, Bharat ke Drugs Controller General (Jan 2027 tak)",
+        "hi": "डॉ. राजीव सिंह रघुवंशी, भारत के औषधि महानियंत्रक (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "CDSCO headquarters",
+        "hg": "CDSCO ka mukhyalaya",
+        "hi": "CDSCO का मुख्यालय"
+       },
+       "value": {
+        "en": "New Delhi",
+        "hg": "New Delhi",
+        "hi": "नई दिल्ली"
+       }
+      },
+      {
+       "name": {
+        "en": "First WHO-prequalified dengue vaccine",
+        "hg": "WHO se pehle prequalify hui dengue vaccine",
+        "hi": "WHO से पहले प्रीक्वालिफ़ाई हुई डेंगू वैक्सीन"
+       },
+       "value": {
+        "en": "Dengvaxia by Sanofi Pasteur; QDENGA was the second",
+        "hg": "Sanofi Pasteur ki Dengvaxia; QDENGA dusri thi",
+        "hi": "सनोफ़ी पाश्चर की डेंगवैक्सिया; QDENGA दूसरी थी"
        }
       }
      ]
@@ -16546,6 +18922,42 @@
         "en": "Department of Official Language, Ministry of Home Affairs",
         "hg": "Rajbhasha Vibhag, Grih Mantralaya",
         "hi": "राजभाषा विभाग, गृह मंत्रालय"
+       }
+      },
+      {
+       "name": {
+        "en": "Union Finance Minister",
+        "hg": "Kendriya Vitt Mantri",
+        "hi": "केंद्रीय वित्त मंत्री"
+       },
+       "value": {
+        "en": "Nirmala Sitharaman — Ministry of Finance (as of Jan 2027)",
+        "hg": "Nirmala Sitharaman — Vitt Mantralaya (Jan 2027 tak)",
+        "hi": "निर्मला सीतारमण — वित्त मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "DFS Secretary",
+        "hg": "DFS Sachiv",
+        "hi": "DFS सचिव"
+       },
+       "value": {
+        "en": "Sanjay Lohiya (as of Jan 2027)",
+        "hg": "Sanjay Lohiya (Jan 2027 tak)",
+        "hi": "संजय लोहिया (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Why Hindi Diwas on 14 September",
+        "hg": "14 September ko Hindi Diwas kyun",
+        "hi": "14 सितंबर को हिंदी दिवस क्यों"
+       },
+       "value": {
+        "en": "On 14 September 1949 the Constituent Assembly adopted Hindi in Devanagari script as the Union's official language (Article 343)",
+        "hg": "14 September 1949 ko Samvidhan Sabha ne Devanagari lipi me Hindi ko Sangh ki rajbhasha apnaya (Anuchhed 343)",
+        "hi": "14 सितंबर 1949 को संविधान सभा ने देवनागरी लिपि में हिंदी को संघ की राजभाषा अपनाया (अनुच्छेद 343)"
        }
       }
      ]
@@ -16866,6 +19278,54 @@
         "hg": "Saal mein lagbhag 1.2 crore yatri; charanon mein badhne ki yojana",
         "hi": "साल में लगभग 1.2 करोड़ यात्री; चरणों में बढ़ने की योजना"
        }
+      },
+      {
+       "name": {
+        "en": "Union Civil Aviation Minister",
+        "hg": "Kendriya Nagar Viman Mantri",
+        "hi": "केंद्रीय नागरिक उड्डयन मंत्री"
+       },
+       "value": {
+        "en": "Kinjarapu Ram Mohan Naidu — Ministry of Civil Aviation (as of Jan 2027)",
+        "hg": "Kinjarapu Ram Mohan Naidu — Nagar Viman Mantralaya (Jan 2027 tak)",
+        "hi": "किंजरापु राम मोहन नायडू — नागरिक उड्डयन मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttar Pradesh Governor",
+        "hg": "Uttar Pradesh ke Rajyapal",
+        "hi": "उत्तर प्रदेश के राज्यपाल"
+       },
+       "value": {
+        "en": "Anandiben Patel (as of Jan 2027)",
+        "hg": "Anandiben Patel (Jan 2027 tak)",
+        "hi": "आनंदीबेन पटेल (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Airport IATA code",
+        "hg": "Airport ka IATA code",
+        "hi": "हवाई अड्डे का IATA कोड"
+       },
+       "value": {
+        "en": "DXN",
+        "hg": "DXN",
+        "hi": "DXN"
+       }
+      },
+      {
+       "name": {
+        "en": "Uttar Pradesh capital",
+        "hg": "Uttar Pradesh ki rajdhani",
+        "hi": "उत्तर प्रदेश की राजधानी"
+       },
+       "value": {
+        "en": "Lucknow",
+        "hg": "Lucknow",
+        "hi": "लखनऊ"
+       }
       }
      ]
     }
@@ -17058,6 +19518,54 @@
         "en": "First Mizo woman/person to receive this recognition",
         "hg": "Ye samman paane wali pehli Mizo mahila/vyakti",
         "hi": "यह सम्मान पाने वाली पहली मिज़ो महिला/व्यक्ति"
+       }
+      },
+      {
+       "name": {
+        "en": "FAO full form and founding",
+        "hg": "FAO ka pura naam aur sthapna",
+        "hi": "FAO का पूरा नाम और स्थापना"
+       },
+       "value": {
+        "en": "Food and Agriculture Organization of the United Nations; founded 16 October 1945",
+        "hg": "Food and Agriculture Organization of the United Nations; sthapna 16 October 1945",
+        "hi": "संयुक्त राष्ट्र खाद्य और कृषि संगठन; स्थापना 16 अक्टूबर 1945"
+       }
+      },
+      {
+       "name": {
+        "en": "FAO Director-General",
+        "hg": "FAO ke Mahanideshak",
+        "hi": "FAO के महानिदेशक"
+       },
+       "value": {
+        "en": "Qu Dongyu (as of Jan 2027)",
+        "hg": "Qu Dongyu (Jan 2027 tak)",
+        "hi": "च्यू डोंग्यू (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Mizoram Chief Minister and capital",
+        "hg": "Mizoram ke Mukhyamantri aur rajdhani",
+        "hi": "मिज़ोरम के मुख्यमंत्री और राजधानी"
+       },
+       "value": {
+        "en": "Lalduhoma (as of Jan 2027); capital Aizawl",
+        "hg": "Lalduhoma (Jan 2027 tak); rajdhani Aizawl",
+        "hi": "लालदुहोमा (जनवरी 2027 तक); राजधानी आइज़ोल"
+       }
+      },
+      {
+       "name": {
+        "en": "Mizoram Governor",
+        "hg": "Mizoram ke Rajyapal",
+        "hi": "मिज़ोरम के राज्यपाल"
+       },
+       "value": {
+        "en": "General (Dr) Vijay Kumar Singh (Retd) (as of Jan 2027)",
+        "hg": "General (Dr) Vijay Kumar Singh (Sevanivritt) (Jan 2027 tak)",
+        "hi": "जनरल (डॉ.) विजय कुमार सिंह (सेवानिवृत्त) (जनवरी 2027 तक)"
        }
       }
      ]
@@ -17402,6 +19910,42 @@
         "hg": "5% ke upar ya neeche jaane par 3 karya diwas ke andar RBI aur bank ko suchna deni hogi",
         "hi": "5% के ऊपर या नीचे जाने पर 3 कार्य दिवस के अंदर RBI और बैंक को सूचना देनी होगी"
        }
+      },
+      {
+       "name": {
+        "en": "RBI Governor",
+        "hg": "RBI Governor",
+        "hi": "RBI गवर्नर"
+       },
+       "value": {
+        "en": "Sanjay Malhotra (as of Jan 2027)",
+        "hg": "Sanjay Malhotra (Jan 2027 tak)",
+        "hi": "संजय मल्होत्रा (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI headquarters and establishment",
+        "hg": "RBI ka mukhyalaya aur sthapna",
+        "hi": "RBI का मुख्यालय और स्थापना"
+       },
+       "value": {
+        "en": "Mumbai; established 1 April 1935",
+        "hg": "Mumbai; sthapna 1 April 1935",
+        "hi": "मुंबई; स्थापना 1 अप्रैल 1935"
+       }
+      },
+      {
+       "name": {
+        "en": "PRAVAAH full form",
+        "hg": "PRAVAAH ka pura naam",
+        "hi": "PRAVAAH का पूरा नाम"
+       },
+       "value": {
+        "en": "Platform for Regulatory Application, Validation and Authorisation",
+        "hg": "Platform for Regulatory Application, Validation and Authorisation",
+        "hi": "प्लेटफ़ॉर्म फ़ॉर रेगुलेटरी एप्लिकेशन, वैलिडेशन एंड ऑथराइज़ेशन"
+       }
       }
      ]
     },
@@ -17687,6 +20231,63 @@
        }
       }
      ]
+    },
+    {
+     "label": {
+      "en": "Extra exam info",
+      "hg": "Extra exam jaankari",
+      "hi": "अतिरिक्त परीक्षा जानकारी"
+     },
+     "rows": [
+      {
+       "name": {
+        "en": "G-Mark award started",
+        "hg": "G-Mark puraskar ki shuruaat",
+        "hi": "G-Mark पुरस्कार की शुरुआत"
+       },
+       "value": {
+        "en": "1957, as Japan's Good Design Product Selection System (G Mark System)",
+        "hg": "1957, Japan ke Good Design Product Selection System (G Mark System) ke roop me",
+        "hi": "1957, जापान के गुड डिज़ाइन प्रोडक्ट सिलेक्शन सिस्टम (G Mark सिस्टम) के रूप में"
+       }
+      },
+      {
+       "name": {
+        "en": "Maharashtra Chief Minister",
+        "hg": "Maharashtra ke Mukhyamantri",
+        "hi": "महाराष्ट्र के मुख्यमंत्री"
+       },
+       "value": {
+        "en": "Devendra Fadnavis (as of Jan 2027)",
+        "hg": "Devendra Fadnavis (Jan 2027 tak)",
+        "hi": "देवेंद्र फडणवीस (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Maharashtra Governor",
+        "hg": "Maharashtra ke Rajyapal",
+        "hi": "महाराष्ट्र के राज्यपाल"
+       },
+       "value": {
+        "en": "Jishnu Dev Varma (as of Jan 2027)",
+        "hg": "Jishnu Dev Varma (Jan 2027 tak)",
+        "hi": "जिष्णु देव वर्मा (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Maharashtra capital",
+        "hg": "Maharashtra ki rajdhani",
+        "hi": "महाराष्ट्र की राजधानी"
+       },
+       "value": {
+        "en": "Mumbai",
+        "hg": "Mumbai",
+        "hi": "मुंबई"
+       }
+      }
+     ]
     }
    ],
    "takeaways": {
@@ -17729,9 +20330,9 @@
    "date": "2027-01-01",
    "id": "asian-para-games-2026-india-114-medals",
    "intro": {
-    "en": "India finished fourth at the 5th Asian Para Games in Aichi-Nagoya, Japan (18–24 October 2026) with a record 114 medals — 30 gold, 35 silver and 49 bronze — its highest-ever tally at the Games, beating the 108 medals of Hangzhou 2022.",
-    "hg": "Bharat Aichi-Nagoya, Japan me hue 5th Asian Para Games (18–24 October 2026) me record 114 padakon — 30 sone, 35 chandi aur 49 kansya — ke saath chauthe sthan par raha. Ye in khelo me Bharat ka sabse bada tally hai, Hangzhou 2022 ke 108 padakon se aage.",
-    "hi": "भारत आइची-नागोया, जापान में हुए 5वें एशियाई पैरा खेलों (18–24 अक्टूबर 2026) में रिकॉर्ड 114 पदकों — 30 सोने, 35 चाँदी और 49 काँस्य — के साथ चौथे स्थान पर रहा। यह इन खेलों में भारत का सबसे बड़ा टैली है, हांगझोऊ 2022 के 108 पदकों से आगे।"
+    "en": "India finished fourth at the 5th Asian Para Games in Aichi-Nagoya, Japan (18–24 October 2026) with a record 114 medals — 30 gold, 35 silver and 49 bronze — its highest-ever tally at the Games, beating the 111 medals of Hangzhou 2022.",
+    "hg": "Bharat Aichi-Nagoya, Japan me hue 5th Asian Para Games (18–24 October 2026) me record 114 padakon — 30 sone, 35 chandi aur 49 kansya — ke saath chauthe sthan par raha. Ye in khelo me Bharat ka sabse bada tally hai, Hangzhou 2022 ke 111 padakon se aage.",
+    "hi": "भारत आइची-नागोया, जापान में हुए 5वें एशियाई पैरा खेलों (18–24 अक्टूबर 2026) में रिकॉर्ड 114 पदकों — 30 सोने, 35 चाँदी और 49 काँस्य — के साथ चौथे स्थान पर रहा। यह इन खेलों में भारत का सबसे बड़ा टैली है, हांगझोऊ 2022 के 111 पदकों से आगे।"
    },
    "mcq": {
     "answer_index": 0,
@@ -17740,21 +20341,21 @@
       "✓ 30 gold, with 35 silver and 49 bronze making 114.",
       "✗ 35: that is the silver count.",
       "✗ 49: that is the bronze count.",
-      "✗ 27: that was India's gold count at Hangzhou 2022.",
+      "✗ 27: not the Hangzhou gold count either — India won 29 gold there.",
       "★ Extra: para-athletics alone contributed 22 of the 30 gold medals."
      ],
      "hg": [
       "✓ 30 sone, 35 chandi aur 49 kansya milakar 114 bante hain.",
       "✗ 35: ye chandi ke padakon ki sankhya hai.",
       "✗ 49: ye kansya padakon ki sankhya hai.",
-      "✗ 27: ye Hangzhou 2022 me Bharat ke sone ke padak the.",
+      "✗ 27: ye Hangzhou ke sone ke padak bhi nahi hain — wahan Bharat ne 29 sone jeete the.",
       "★ Extra: 30 sone ke padakon me se 22 akele para-athletics se aaye."
      ],
      "hi": [
       "✓ 30 सोने, 35 चाँदी और 49 काँस्य मिलाकर 114 बनते हैं।",
       "✗ 35: यह चाँदी के पदकों की संख्या है।",
       "✗ 49: यह काँस्य पदकों की संख्या है।",
-      "✗ 27: यह हांगझोऊ 2022 में भारत के सोने के पदक थे।",
+      "✗ 27: यह हांगझोऊ के सोने के पदक भी नहीं हैं — वहाँ भारत ने 29 सोने जीते थे।",
       "★ अतिरिक्त: 30 सोने के पदकों में से 22 अकेले पैरा-एथलेटिक्स से आए।"
      ]
     },
@@ -17838,9 +20439,9 @@
         "hi": "पिछला सर्वश्रेष्ठ"
        },
        "value": {
-        "en": "108 medals at Hangzhou 2022",
-        "hg": "Hangzhou 2022 me 108 padak",
-        "hi": "हांगझोऊ 2022 में 108 पदक"
+        "en": "111 medals at Hangzhou 2022 (29 gold, 31 silver, 51 bronze)",
+        "hg": "Hangzhou 2022 me 111 padak (29 sone, 31 chandi, 51 kansya)",
+        "hi": "हांगझोऊ 2022 में 111 पदक (29 सोने, 31 चाँदी, 51 काँस्य)"
        }
       },
       {
@@ -17923,6 +20524,54 @@
         "hg": "Doha, Qatar me 2030 (6th sanskarna)",
         "hi": "दोहा, क़तर में 2030 (6वाँ संस्करण)"
        }
+      },
+      {
+       "name": {
+        "en": "First Asian Para Games",
+        "hg": "Pehle Asian Para Games",
+        "hi": "पहले एशियाई पैरा खेल"
+       },
+       "value": {
+        "en": "Guangzhou, China in 2010",
+        "hg": "Guangzhou, China me 2010",
+        "hi": "ग्वांगझोऊ, चीन में 2010"
+       }
+      },
+      {
+       "name": {
+        "en": "Asian Paralympic Committee",
+        "hg": "Asian Paralympic Committee",
+        "hi": "एशियाई पैरालंपिक समिति"
+       },
+       "value": {
+        "en": "Headquarters Dubai; President Majid Rashed (as of Jan 2027)",
+        "hg": "Mukhyalaya Dubai; Adhyaksh Majid Rashed (Jan 2027 tak)",
+        "hi": "मुख्यालय दुबई; अध्यक्ष माजिद राशेद (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Union Sports Minister",
+        "hg": "Kendriya Khel Mantri",
+        "hi": "केंद्रीय खेल मंत्री"
+       },
+       "value": {
+        "en": "Mansukh Mandaviya — Ministry of Youth Affairs and Sports (as of Jan 2027)",
+        "hg": "Mansukh Mandaviya — Yuva Mamle aur Khel Mantralaya (Jan 2027 tak)",
+        "hi": "मनसुख मांडविया — युवा मामले और खेल मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Paralympic Committee of India President",
+        "hg": "Paralympic Committee of India ke Adhyaksh",
+        "hi": "भारतीय पैरालंपिक समिति के अध्यक्ष"
+       },
+       "value": {
+        "en": "Devendra Jhajharia (as of Jan 2027)",
+        "hg": "Devendra Jhajharia (Jan 2027 tak)",
+        "hi": "देवेंद्र झाझरिया (जनवरी 2027 तक)"
+       }
       }
      ]
     }
@@ -17932,19 +20581,19 @@
      "India: 114 medals (30-35-49), 4th place, best-ever tally.",
      "5th Asian Para Games, Aichi-Nagoya, 18–24 October 2026.",
      "Para-athletics gave 65 medals including 22 gold.",
-     "Previous best was 108 medals at Hangzhou 2022."
+     "Previous best was 111 medals at Hangzhou 2022."
     ],
     "hg": [
      "Bharat: 114 padak (30-35-49), 4th sthan, sabse bada tally.",
      "5th Asian Para Games, Aichi-Nagoya, 18–24 October 2026.",
      "Para-athletics se 65 padak mile, jinme 22 sone.",
-     "Pichla sarvashreshth Hangzhou 2022 me 108 padak tha."
+     "Pichla sarvashreshth Hangzhou 2022 me 111 padak tha."
     ],
     "hi": [
      "भारत: 114 पदक (30-35-49), चौथा स्थान, सबसे बड़ा टैली।",
      "5वाँ एशियाई पैरा खेल, आइची-नागोया, 18–24 अक्टूबर 2026।",
      "पैरा-एथलेटिक्स से 65 पदक मिले, जिनमें 22 सोने।",
-     "पिछला सर्वश्रेष्ठ हांगझोऊ 2022 में 108 पदक था।"
+     "पिछला सर्वश्रेष्ठ हांगझोऊ 2022 में 111 पदक था।"
     ]
    },
    "title": {
@@ -18079,6 +20728,42 @@
         "en": "Process reform: registration, returns, refunds, ITC, enforcement",
         "hg": "Prakriya sudhar: registration, return, refund, ITC, pravartan",
         "hi": "प्रक्रिया सुधार: पंजीकरण, रिटर्न, रिफ़ंड, ITC, प्रवर्तन"
+       }
+      },
+      {
+       "name": {
+        "en": "Constitutional basis",
+        "hg": "Samvaidhanik aadhar",
+        "hi": "संवैधानिक आधार"
+       },
+       "value": {
+        "en": "Article 279A, inserted by the Constitution (101st Amendment) Act, 2016",
+        "hg": "Article 279A, Samvidhan (101st Sanshodhan) Act, 2016 se joda gaya",
+        "hi": "अनुच्छेद 279A, संविधान (101वाँ संशोधन) अधिनियम, 2016 से जोड़ा गया"
+       }
+      },
+      {
+       "name": {
+        "en": "First meeting",
+        "hg": "Pehli baithak",
+        "hi": "पहली बैठक"
+       },
+       "value": {
+        "en": "22–23 September 2016, New Delhi",
+        "hg": "22–23 September 2016, New Delhi",
+        "hi": "22–23 सितंबर 2016, नई दिल्ली"
+       }
+      },
+      {
+       "name": {
+        "en": "Voting weight",
+        "hg": "Matdan ka bhaar",
+        "hi": "मतदान का भार"
+       },
+       "value": {
+        "en": "Centre 1/3, all States together 2/3; decisions need at least 3/4 weighted votes",
+        "hg": "Kendra 1/3, sab Rajya milkar 2/3; faisle ke liye kam se kam 3/4 bharit vote chahiye",
+        "hi": "केंद्र 1/3, सभी राज्य मिलकर 2/3; निर्णय के लिए कम से कम 3/4 भारित वोट चाहिए"
        }
       }
      ]
@@ -18329,6 +21014,42 @@
         "en": "Integrate transport modes into one multimodal network; cut fragmented planning",
         "hg": "Parivahan madhyamon ko ek multimodal network me jodna; bikhri yojana khatm karna",
         "hi": "परिवहन माध्यमों को एक मल्टीमोडल नेटवर्क में जोड़ना; बिखरी योजना ख़त्म करना"
+       }
+      },
+      {
+       "name": {
+        "en": "Nodal ministry",
+        "hg": "Nodal mantralaya",
+        "hi": "नोडल मंत्रालय"
+       },
+       "value": {
+        "en": "Ministry of Commerce & Industry, under DPIIT (Department for Promotion of Industry and Internal Trade)",
+        "hg": "Vanijya aur Udyog Mantralaya, DPIIT (Department for Promotion of Industry and Internal Trade) ke under",
+        "hi": "वाणिज्य और उद्योग मंत्रालय, DPIIT (उद्योग और आंतरिक व्यापार संवर्धन विभाग) के अंतर्गत"
+       }
+      },
+      {
+       "name": {
+        "en": "Commerce & Industry Minister",
+        "hg": "Vanijya aur Udyog Mantri",
+        "hi": "वाणिज्य और उद्योग मंत्री"
+       },
+       "value": {
+        "en": "Piyush Goyal (as of Jan 2027)",
+        "hg": "Piyush Goyal (Jan 2027 tak)",
+        "hi": "पीयूष गोयल (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Linked frameworks",
+        "hg": "Jude hue framework",
+        "hi": "जुड़े हुए फ्रेमवर्क"
+       },
+       "value": {
+        "en": "PM GatiShakti National Master Plan (Oct 2021) and National Logistics Policy (Sep 2022), both under DPIIT",
+        "hg": "PM GatiShakti National Master Plan (Oct 2021) aur National Logistics Policy (Sep 2022), dono DPIIT ke under",
+        "hi": "PM गतिशक्ति राष्ट्रीय मास्टर प्लान (अक्टूबर 2021) और राष्ट्रीय लॉजिस्टिक्स नीति (सितंबर 2022), दोनों DPIIT के अंतर्गत"
        }
       }
      ]
@@ -18637,6 +21358,42 @@
         "hg": "Online aavedan, user manual, FAQ aur nirdesh video",
         "hi": "ऑनलाइन आवेदन, यूज़र मैनुअल, FAQ और निर्देश वीडियो"
        }
+      },
+      {
+       "name": {
+        "en": "PRAVAAH full form",
+        "hg": "PRAVAAH ka full form",
+        "hi": "PRAVAAH का पूरा नाम"
+       },
+       "value": {
+        "en": "Platform for Regulatory Application, Validation and Authorisation; launched 28 May 2024",
+        "hg": "Platform for Regulatory Application, Validation and Authorisation; 28 May 2024 ko launch",
+        "hi": "Platform for Regulatory Application, Validation and Authorisation; 28 मई 2024 को लॉन्च"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI Governor",
+        "hg": "RBI Governor",
+        "hi": "RBI गवर्नर"
+       },
+       "value": {
+        "en": "Sanjay Malhotra (as of Jan 2027)",
+        "hg": "Sanjay Malhotra (Jan 2027 tak)",
+        "hi": "संजय मल्होत्रा (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI basics",
+        "hg": "RBI ki buniyadi jaankari",
+        "hi": "RBI की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "Established 1 April 1935; headquarters Mumbai",
+        "hg": "1 April 1935 ko sthapit; mukhyalaya Mumbai",
+        "hi": "1 अप्रैल 1935 को स्थापित; मुख्यालय मुंबई"
+       }
       }
      ]
     }
@@ -18931,6 +21688,42 @@
         "en": "Karnataka scored 97 in Charging Infrastructure Readiness — highest in India, ahead of Goa (92) and Maharashtra (91).",
         "hg": "Karnataka ne Charging Infrastructure Readiness me 97 score kiya — Bharat me sabse zyada, Goa (92) aur Maharashtra (91) se aage.",
         "hi": "कर्नाटक ने चार्जिंग अवसंरचना तैयारी में 97 स्कोर किया — भारत में सबसे अधिक, गोवा (92) और महाराष्ट्र (91) से आगे।"
+       }
+      },
+      {
+       "name": {
+        "en": "NITI Aayog basics",
+        "hg": "NITI Aayog ki buniyadi jaankari",
+        "hi": "नीति आयोग की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "National Institution for Transforming India; formed 1 January 2015 replacing the Planning Commission; HQ New Delhi",
+        "hg": "National Institution for Transforming India; 1 January 2015 ko Planning Commission ki jagah bana; mukhyalaya New Delhi",
+        "hi": "National Institution for Transforming India; 1 जनवरी 2015 को योजना आयोग की जगह बना; मुख्यालय नई दिल्ली"
+       }
+      },
+      {
+       "name": {
+        "en": "NITI Aayog Vice-Chairperson",
+        "hg": "NITI Aayog ke Upadhyaksh",
+        "hi": "नीति आयोग के उपाध्यक्ष"
+       },
+       "value": {
+        "en": "Suman Bery (as of Jan 2027); Chairperson is the Prime Minister",
+        "hg": "Suman Bery (Jan 2027 tak); Adhyaksh Pradhan Mantri hote hain",
+        "hi": "सुमन बेरी (जनवरी 2027 तक); अध्यक्ष प्रधानमंत्री होते हैं"
+       }
+      },
+      {
+       "name": {
+        "en": "Delhi leadership (top-ranked)",
+        "hg": "Delhi ka netritva (top rank)",
+        "hi": "दिल्ली का नेतृत्व (शीर्ष रैंक)"
+       },
+       "value": {
+        "en": "Chief Minister Rekha Gupta and Lt. Governor Taranjit Singh Sandhu (as of Jan 2027)",
+        "hg": "Mukhyamantri Rekha Gupta aur Up-Rajyapal Taranjit Singh Sandhu (Jan 2027 tak)",
+        "hi": "मुख्यमंत्री रेखा गुप्ता और उपराज्यपाल तरणजीत सिंह संधू (जनवरी 2027 तक)"
        }
       }
      ]
@@ -19251,6 +22044,42 @@
         "hg": "Ranking kiye gaye kaam (dhool, vahan, udyog) ko inaam deti hai, isliye top sheher bhi PM10 ke 60 µg/m³ manak se peeche ho sakta hai.",
         "hi": "रैंकिंग किए गए कार्य (धूल, वाहन, उद्योग) को पुरस्कृत करती है, इसलिए शीर्ष शहर भी PM10 के 60 µg/m³ मानक से पीछे हो सकता है।"
        }
+      },
+      {
+       "name": {
+        "en": "Environment Minister",
+        "hg": "Paryavaran Mantri",
+        "hi": "पर्यावरण मंत्री"
+       },
+       "value": {
+        "en": "Bhupender Yadav, Ministry of Environment, Forest and Climate Change (as of Jan 2027)",
+        "hg": "Bhupender Yadav, Paryavaran, Van aur Jalvayu Parivartan Mantralaya (Jan 2027 tak)",
+        "hi": "भूपेंद्र यादव, पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "NCAP launch and target",
+        "hg": "NCAP launch aur lakshya",
+        "hi": "NCAP लॉन्च और लक्ष्य"
+       },
+       "value": {
+        "en": "Launched January 2019; target up to 40% PM10 reduction by 2025–26 against the 2017–18 baseline",
+        "hg": "January 2019 me launch; 2017–18 ke aadhar par 2025–26 tak PM10 me 40% tak kami ka lakshya",
+        "hi": "जनवरी 2019 में लॉन्च; 2017–18 के आधार पर 2025–26 तक PM10 में 40% तक कमी का लक्ष्य"
+       }
+      },
+      {
+       "name": {
+        "en": "CPCB basics",
+        "hg": "CPCB ki buniyadi jaankari",
+        "hi": "CPCB की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "Central Pollution Control Board; established 22 September 1974; HQ New Delhi",
+        "hg": "Central Pollution Control Board; 22 September 1974 ko sthapit; mukhyalaya New Delhi",
+        "hi": "केंद्रीय प्रदूषण नियंत्रण बोर्ड; 22 सितंबर 1974 को स्थापित; मुख्यालय नई दिल्ली"
+       }
       }
      ]
     }
@@ -19546,6 +22375,42 @@
         "hg": "Quality of Life sabse kamzor stambh hai — beech wala Bharatiya sheher wahan lagbhag 850th hai.",
         "hi": "जीवन गुणवत्ता सबसे कमज़ोर स्तंभ है — बीच वाला भारतीय शहर वहाँ लगभग 850वाँ है।"
        }
+      },
+      {
+       "name": {
+        "en": "Publisher basics",
+        "hg": "Prakashak ki jaankari",
+        "hi": "प्रकाशक की जानकारी"
+       },
+       "value": {
+        "en": "Oxford Economics, founded 1981; headquarters Oxford, United Kingdom",
+        "hg": "Oxford Economics, 1981 me sthapit; mukhyalaya Oxford, United Kingdom",
+        "hi": "Oxford Economics, 1981 में स्थापित; मुख्यालय ऑक्सफ़ोर्ड, यूनाइटेड किंगडम"
+       }
+      },
+      {
+       "name": {
+        "en": "Delhi — previous rank",
+        "hg": "Delhi — pichhli rank",
+        "hi": "दिल्ली — पिछली रैंक"
+       },
+       "value": {
+        "en": "273rd last year; rose 5 places to 268, and ranks 13th globally in Human Capital",
+        "hg": "Pichhle saal 273vi; 5 sthan badhkar 268vi, aur Human Capital me duniya me 13vi",
+        "hi": "पिछले वर्ष 273वीं; 5 स्थान बढ़कर 268वीं, और मानव पूंजी में विश्व में 13वीं"
+       }
+      },
+      {
+       "name": {
+        "en": "Growth leaders",
+        "hg": "Growth leaders",
+        "hi": "ग्रोथ लीडर"
+       },
+       "value": {
+        "en": "55 Indian cities are among the world's top 100 growth leaders in the 2026 index",
+        "hg": "2026 index me 55 Bharatiya sheher duniya ke top 100 growth leaders me hain",
+        "hi": "2026 सूचकांक में 55 भारतीय शहर विश्व के शीर्ष 100 ग्रोथ लीडरों में हैं"
+       }
       }
      ]
     }
@@ -19807,6 +22672,42 @@
         "en": "Gujarat has two mega ports (Deendayal + Mundra); three of four are on the west coast.",
         "hg": "Gujarat me do mega port hain (Deendayal + Mundra); chaar me se teen pashchimi tat par hain.",
         "hi": "गुजरात में दो मेगा पोर्ट हैं (दीनदयाल + मुंद्रा); चार में से तीन पश्चिमी तट पर हैं।"
+       }
+      },
+      {
+       "name": {
+        "en": "Ports Minister",
+        "hg": "Bandargah Mantri",
+        "hi": "बंदरगाह मंत्री"
+       },
+       "value": {
+        "en": "Sarbananda Sonowal, Ministry of Ports, Shipping and Waterways (as of Jan 2027)",
+        "hg": "Sarbananda Sonowal, Bandargah, Jahajrani aur Jal Marg Mantralaya (Jan 2027 tak)",
+        "hi": "सर्बानंद सोनोवाल, बंदरगाह, पोत परिवहन और जलमार्ग मंत्रालय (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "India's ports",
+        "hg": "Bharat ke bandargah",
+        "hi": "भारत के बंदरगाह"
+       },
+       "value": {
+        "en": "12 functional Major Ports and 217 Non-Major Ports",
+        "hg": "12 karyarat Major Ports aur 217 Non-Major Ports",
+        "hi": "12 कार्यरत प्रमुख बंदरगाह और 217 गैर-प्रमुख बंदरगाह"
+       }
+      },
+      {
+       "name": {
+        "en": "TEU full form",
+        "hg": "TEU ka full form",
+        "hi": "TEU का पूरा नाम"
+       },
+       "value": {
+        "en": "Twenty-foot Equivalent Unit — the standard measure of container capacity",
+        "hg": "Twenty-foot Equivalent Unit — container kshamata napne ki manak ikai",
+        "hi": "Twenty-foot Equivalent Unit — कंटेनर क्षमता मापने की मानक इकाई"
        }
       }
      ]
@@ -20070,6 +22971,42 @@
         "hg": "L&T ka Kattupalli shipyard paanch-jahaz programme me HSL ka sahyog karta hai.",
         "hi": "L&T का कट्टुपल्ली शिपयार्ड पाँच-जहाज़ कार्यक्रम में HSL का सहयोग करता है।"
        }
+      },
+      {
+       "name": {
+        "en": "HSL basics",
+        "hg": "HSL ki buniyadi jaankari",
+        "hi": "HSL की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "Founded in 1941 as Scindia Shipyard by Walchand Hirachand; under the Ministry of Defence since 2010",
+        "hg": "1941 me Walchand Hirachand dwara Scindia Shipyard ke roop me sthapit; 2010 se Raksha Mantralaya ke under",
+        "hi": "1941 में वालचंद हीराचंद द्वारा सिंधिया शिपयार्ड के रूप में स्थापित; 2010 से रक्षा मंत्रालय के अंतर्गत"
+       }
+      },
+      {
+       "name": {
+        "en": "Chief of the Naval Staff",
+        "hg": "Naussena Pramukh",
+        "hi": "नौसेना प्रमुख"
+       },
+       "value": {
+        "en": "Admiral Krishna Swaminathan, since 31 May 2026 (as of Jan 2027)",
+        "hg": "Admiral Krishna Swaminathan, 31 May 2026 se (Jan 2027 tak)",
+        "hi": "एडमिरल कृष्णा स्वामीनाथन, 31 मई 2026 से (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Eastern Naval Command",
+        "hg": "Purvi Naussena Command",
+        "hi": "पूर्वी नौसेना कमान"
+       },
+       "value": {
+        "en": "Headquartered at Visakhapatnam, Andhra Pradesh",
+        "hg": "Mukhyalaya Visakhapatnam, Andhra Pradesh me hai",
+        "hi": "मुख्यालय विशाखापत्तनम, आंध्र प्रदेश में है"
+       }
       }
      ]
     }
@@ -20331,6 +23268,42 @@
         "en": "$3.00 and $4.20 lines use 2021 PPP — they are World Bank lines, not India's official poverty line.",
         "hg": "$3.00 aur $4.20 rekhaen 2021 PPP par hain — ye World Bank ki rekhaen hain, Bharat ki aadhikarik garibi rekha nahi.",
         "hi": "$3.00 और $4.20 रेखाएँ 2021 PPP पर हैं — ये विश्व बैंक की रेखाएँ हैं, भारत की आधिकारिक गरीबी रेखा नहीं।"
+       }
+      },
+      {
+       "name": {
+        "en": "World Bank basics",
+        "hg": "World Bank ki buniyadi jaankari",
+        "hi": "विश्व बैंक की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "Created at Bretton Woods in 1944; HQ Washington, D.C.; President Ajay Banga (as of Jan 2027)",
+        "hg": "1944 me Bretton Woods me bana; mukhyalaya Washington, D.C.; Adhyaksh Ajay Banga (Jan 2027 tak)",
+        "hi": "1944 में ब्रेटन वुड्स में बना; मुख्यालय वाशिंगटन, डी.सी.; अध्यक्ष अजय बंगा (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "OPHI and PPP full forms",
+        "hg": "OPHI aur PPP ke full form",
+        "hi": "OPHI और PPP के पूरे नाम"
+       },
+       "value": {
+        "en": "OPHI = Oxford Poverty and Human Development Initiative; PPP = Purchasing Power Parity",
+        "hg": "OPHI = Oxford Poverty and Human Development Initiative; PPP = Purchasing Power Parity (kray shakti samanta)",
+        "hi": "OPHI = ऑक्सफ़ोर्ड पॉवर्टी एंड ह्यूमन डेवलपमेंट इनिशिएटिव; PPP = क्रय शक्ति समानता"
+       }
+      },
+      {
+       "name": {
+        "en": "Previous poverty line",
+        "hg": "Pichhli garibi rekha",
+        "hi": "पिछली गरीबी रेखा"
+       },
+       "value": {
+        "en": "$2.15/day at 2017 PPP, replaced by $3.00/day at 2021 PPP in June 2025",
+        "hg": "2017 PPP par $2.15/day, June 2025 me 2021 PPP par $3.00/day se badli gayi",
+        "hi": "2017 PPP पर $2.15/दिन, जून 2025 में 2021 PPP पर $3.00/दिन से बदली गई"
        }
       }
      ]
@@ -20603,6 +23576,54 @@
         "hg": "Bharat ka sabse bada small finance bank; ek dashak se zyada me pehla jise universal bank banne ki saiddhantik manzoori mili.",
         "hi": "भारत का सबसे बड़ा स्मॉल फाइनेंस बैंक; एक दशक से अधिक में पहला जिसे यूनिवर्सल बैंक बनने की सैद्धांतिक मंज़ूरी मिली।"
        }
+      },
+      {
+       "name": {
+        "en": "AU SFB basics",
+        "hg": "AU SFB ki buniyadi jaankari",
+        "hi": "AU SFB की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "HQ Jaipur, Rajasthan; founded 1996 as AU Financiers; banking operations began 19 April 2017",
+        "hg": "Mukhyalaya Jaipur, Rajasthan; 1996 me AU Financiers ke roop me sthapit; banking 19 April 2017 se shuru",
+        "hi": "मुख्यालय जयपुर, राजस्थान; 1996 में AU Financiers के रूप में स्थापित; बैंकिंग 19 अप्रैल 2017 से शुरू"
+       }
+      },
+      {
+       "name": {
+        "en": "AU SFB head",
+        "hg": "AU SFB ke pramukh",
+        "hi": "AU SFB के प्रमुख"
+       },
+       "value": {
+        "en": "Founder, MD & CEO Sanjay Agarwal (as of Jan 2027)",
+        "hg": "Sansthapak, MD & CEO Sanjay Agarwal (Jan 2027 tak)",
+        "hi": "संस्थापक, MD और CEO संजय अग्रवाल (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Paytm basics",
+        "hg": "Paytm ki buniyadi jaankari",
+        "hi": "Paytm की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "Parent One97 Communications, HQ Noida; founder Vijay Shekhar Sharma",
+        "hg": "Parent One97 Communications, mukhyalaya Noida; sansthapak Vijay Shekhar Sharma",
+        "hi": "पैरेंट One97 Communications, मुख्यालय नोएडा; संस्थापक विजय शेखर शर्मा"
+       }
+      },
+      {
+       "name": {
+        "en": "Universal bank approval date",
+        "hg": "Universal bank manjuri ki tareekh",
+        "hi": "यूनिवर्सल बैंक मंज़ूरी की तारीख़"
+       },
+       "value": {
+        "en": "In-principle approval from RBI on 7 August 2025",
+        "hg": "RBI se saiddhantik manjuri 7 August 2025 ko mili",
+        "hi": "RBI से सैद्धांतिक मंज़ूरी 7 अगस्त 2025 को मिली"
+       }
       }
      ]
     }
@@ -20783,6 +23804,42 @@
         "en": "Finance Minister Nirmala Sitharaman, RBI Governor Sanjay Malhotra and Odisha CM Mohan Charan Majhi.",
         "hg": "Vitt Mantri Nirmala Sitharaman, RBI Governor Sanjay Malhotra aur Odisha CM Mohan Charan Majhi.",
         "hi": "वित्त मंत्री निर्मला सीतारमण, RBI गवर्नर संजय मल्होत्रा और ओडिशा मुख्यमंत्री मोहन चरण माझी।"
+       }
+      },
+      {
+       "name": {
+        "en": "Odisha Governor",
+        "hg": "Odisha ke Rajyapal",
+        "hi": "ओडिशा के राज्यपाल"
+       },
+       "value": {
+        "en": "Braj Mohan Ram, since 18 October 2026 (as of Jan 2027)",
+        "hg": "Braj Mohan Ram, 18 October 2026 se (Jan 2027 tak)",
+        "hi": "ब्रज मोहन राम, 18 अक्टूबर 2026 से (जनवरी 2027 तक)"
+       }
+      },
+      {
+       "name": {
+        "en": "Odisha capital",
+        "hg": "Odisha ki rajdhani",
+        "hi": "ओडिशा की राजधानी"
+       },
+       "value": {
+        "en": "Bhubaneswar",
+        "hg": "Bhubaneswar",
+        "hi": "भुवनेश्वर"
+       }
+      },
+      {
+       "name": {
+        "en": "RBI basics",
+        "hg": "RBI ki buniyadi jaankari",
+        "hi": "RBI की बुनियादी जानकारी"
+       },
+       "value": {
+        "en": "Established 1 April 1935; headquarters Mumbai",
+        "hg": "1 April 1935 ko sthapit; mukhyalaya Mumbai",
+        "hi": "1 अप्रैल 1935 को स्थापित; मुख्यालय मुंबई"
        }
       }
      ]
